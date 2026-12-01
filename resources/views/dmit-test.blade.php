@@ -1,5 +1,5 @@
 <x-frontend-header />
-<x-study-india-header/>
+<x-study-india-header />
 
 
 {{-- @section('title', 'DMIT Test – Dermatoglyphics Multiple Intelligence Test | Ignition Edutech')
@@ -48,7 +48,7 @@
                     <div class="age-pill">Suitable for <strong>all ages, 3 years and above</strong></div>
                     <div class="hero-cta">
                         <a href="#" class="btn-dmit ign-enquiry-popup-trigger"
-                    data-source="DMIT - Hero Banner">Book a DMIT Session</a>
+                            data-source="DMIT - Hero Banner">Book a DMIT Session</a>
                         <a href="#dmit-params" class="btn-outline-dmit">See what it measures</a>
                     </div>
                 </div>
@@ -412,10 +412,18 @@
                 <article class="gives-card">
                     <div class="card-icon" aria-hidden="true">
 
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#f5820b"
+                        {{-- <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#f5820b"
                             stroke-width="2">
                             <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
+                        </svg> --}}
+
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#f5820b"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="2" />
+                            <path d="M12 2c3.5 0 6 4.5 6 10s-2.5 10-6 10-6-4.5-6-10 2.5-10 6-10z" />
+                            <path d="M2 12c0-3.5 4.5-6 10-6s10 2.5 10 6-4.5 6-10 6S2 15.5 2 12z" />
                         </svg>
+                        
                     </div>
                     <h4>Scientific Foundations</h4>
                     <p>
@@ -845,8 +853,7 @@
                     </p>
                 </div>
 
-                <a href="#" class="dmit-cta-btn ign-enquiry-popup-trigger"
-                    data-source="DMIT - Hero Banner">
+                <a href="#" class="dmit-cta-btn ign-enquiry-popup-trigger" data-source="DMIT - Hero Banner">
                     Understand Your Child
                     <span>→</span>
                 </a>
@@ -1043,8 +1050,8 @@
                         abilities — covering all 10 abilities, brain dominance, multiple quotients, learning styles,
                         personality, multiple intelligences, extra-curricular guidance and career options.</p>
                 </div>
-                <a href="#" class="btn-dmit ign-enquiry-popup-trigger"
-                    data-source="DMIT - Hero Banner">Book Free Counselling</a>
+                <a href="#" class="btn-dmit ign-enquiry-popup-trigger" data-source="DMIT - Hero Banner">Book
+                    Free Counselling</a>
             </div>
         </div>
     </section>

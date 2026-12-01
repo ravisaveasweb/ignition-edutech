@@ -151,6 +151,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
         const link = document.createElement('a');
         link.className = 'ign-ee-exam-link';
+        link.setAttribute('data-ignitionedutech-ee-details-link', 'true');
 
         // const slug = text(exam.slug);
         // link.href = slug
@@ -384,3 +385,136 @@ document.addEventListener('DOMContentLoaded', function () {
     renderPopularExams();
     renderExams();
 });
+
+
+/* Entrance Exam Authentication Gate */
+document.addEventListener('DOMContentLoaded', function () {
+
+    const modal = document.getElementById('ignitionedutechEeGateModal');
+    const closeButton = document.getElementById('ignitionedutechEeGateClose');
+
+    const overlay = modal?.querySelector(
+        '[data-ignitionedutech-ee-gate-close]'
+    );
+
+    const loginButton = document.getElementById(
+        'ignitionedutechEeGateLogin'
+    );
+
+    const registerButton = document.getElementById(
+        'ignitionedutechEeGateRegister'
+    );
+
+    if (!modal) {
+        return;
+    }
+
+    let requestedExamUrl = '';
+
+    function openEntranceExamAuthGate(url) {
+        requestedExamUrl = url || '';
+
+        modal.classList.add('is-open');
+        modal.setAttribute('aria-hidden', 'false');
+
+        document.body.classList.add(
+            'ignitionedutech-ee-gate-body-lock'
+        );
+    }
+
+    function closeEntranceExamAuthGate() {
+        modal.classList.remove('is-open');
+        modal.setAttribute('aria-hidden', 'true');
+
+        document.body.classList.remove(
+            'ignitionedutech-ee-gate-body-lock'
+        );
+
+        requestedExamUrl = '';
+    }
+
+    function buildAuthUrl(baseUrl) {
+
+        if (!requestedExamUrl) {
+            return baseUrl;
+        }
+
+        const separator = baseUrl.includes('?') ? '&' : '?';
+
+        return baseUrl +
+            separator +
+            'redirect=' +
+            encodeURIComponent(requestedExamUrl);
+    }
+
+    closeButton?.addEventListener(
+        'click',
+        closeEntranceExamAuthGate
+    );
+
+    overlay?.addEventListener(
+        'click',
+        closeEntranceExamAuthGate
+    );
+
+    document.addEventListener('keydown', function (event) {
+
+        if (
+            event.key === 'Escape' &&
+            modal.classList.contains('is-open')
+        ) {
+            closeEntranceExamAuthGate();
+        }
+    });
+
+    loginButton?.addEventListener('click', function (event) {
+
+        if (!requestedExamUrl) {
+            return;
+        }
+
+        event.preventDefault();
+
+        window.location.href = buildAuthUrl(
+            this.href
+        );
+    });
+
+    registerButton?.addEventListener('click', function (event) {
+
+        if (!requestedExamUrl) {
+            return;
+        }
+
+        event.preventDefault();
+
+        window.location.href = buildAuthUrl(
+            this.href
+        );
+    });
+
+    document.addEventListener('click', function (event) {
+
+        const examLink = event.target.closest(
+            'a[data-ignitionedutech-ee-details-link]'
+        );
+
+        if (!examLink) {
+            return;
+        }
+
+        if (
+            window.ignitionedutechEntranceExamIsLoggedIn
+        ) {
+            return;
+        }
+
+        event.preventDefault();
+
+        openEntranceExamAuthGate(
+            examLink.href
+        );
+    });
+});
+
+/* Entrance Exam Authentication Gate End */

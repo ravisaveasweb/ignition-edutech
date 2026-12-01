@@ -704,7 +704,7 @@
 <section class="help-section">
     <div class="container help-wrapper">
         <div class="help-image">
-            <img src="{{ asset('img/about/still-confused-image.png') }}" alt="Student Guidance">
+            <img src="{{ asset('img/about/still-confused-image2.png') }}" alt="Student Guidance">
         </div>
         <div class="help-content">
             <h2>Still Confused? Let Our Experts Help You!</h2>
@@ -1268,7 +1268,7 @@
         track.dataset.infiniteInitialized = "true";
 
         const scrollAmount = 200;
-        const autoScrollSpeed = 2;
+        const autoScrollSpeed = 0.8;
         const originalItems = Array.from(track.children);
 
         let loopWidth = 0,

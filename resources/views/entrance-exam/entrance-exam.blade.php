@@ -302,6 +302,77 @@ $exams = collect(config('entrance_exam', []))->values()->all();
     </section>
 </main>
 
+
+<!-- Entrance Exam Authentication Gate -->
+<div
+    class="ignitionedutech-ee-gate-modal"
+    id="ignitionedutechEeGateModal"
+    aria-hidden="true">
+
+    <div
+        class="ignitionedutech-ee-gate-overlay"
+        data-ignitionedutech-ee-gate-close>
+    </div>
+
+    <div
+        class="ignitionedutech-ee-gate-dialog"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="ignitionedutechEeGateTitle">
+
+        <button
+            type="button"
+            class="ignitionedutech-ee-gate-close"
+            id="ignitionedutechEeGateClose"
+            aria-label="Close">
+            &times;
+        </button>
+
+        <div class="ignitionedutech-ee-gate-icon">
+            <i class="bi bi-lock-fill"></i>
+        </div>
+
+        <h3
+            class="ignitionedutech-ee-gate-title"
+            id="ignitionedutechEeGateTitle">
+            Login Required
+        </h3>
+
+        <p class="ignitionedutech-ee-gate-text">
+            Please login or register to view the complete entrance exam details.
+        </p>
+
+        <div class="ignitionedutech-ee-gate-actions">
+
+            <a
+                href="{{ route('study-india.login') }}"
+                class="ignitionedutech-ee-gate-login"
+                id="ignitionedutechEeGateLogin">
+                Login
+            </a>
+
+            <a
+                href="{{ route('study-india.register') }}"
+                class="ignitionedutech-ee-gate-register"
+                id="ignitionedutechEeGateRegister">
+                Register
+            </a>
+
+        </div>
+
+        <div class="ignitionedutech-ee-gate-note">
+            Access exam dates, eligibility, syllabus, exam pattern and more.
+        </div>
+
+    </div>
+</div>
+
+
+<script>
+    window.ignitionedutechEntranceExamIsLoggedIn =
+        @json(session()->has('study_india_user_id'));
+</script>
+
 <script>
     window.entranceExamData = @json($exams);
 </script>

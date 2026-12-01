@@ -17,7 +17,7 @@
                     </svg>
                     <span class="ignft-cta-btn-call-label">Call us</span>
                 </a>
-                <a class="ignft-cta-btn-whatsapp" href="https://wa.me/918655055150">
+                <a class="ignft-cta-btn-whatsapp" href="https://wa.me/918655055150" target="_blank">
                     <svg class="ignft-cta-btn-whatsapp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                         stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                         <path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 20.5l1.7-5.4A8.5 8.5 0 1 1 21 11.5z" />

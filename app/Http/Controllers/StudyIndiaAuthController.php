@@ -22,7 +22,7 @@ class StudyIndiaAuthController extends Controller
 
  
     
-public function showRegister()
+public function showRegister(Request $request)
 {
     $cities = [
         'Agra',
@@ -83,7 +83,11 @@ public function showRegister()
 
     sort($cities);
 
-    return view('study-india.auth.register', compact('cities'));
+    return view('study-india.auth.register', [
+    'cities' => $cities,
+    'redirect' => $request->query('redirect'),
+]);
+
 }
 
 
@@ -159,12 +163,18 @@ public function showRegister()
             self::FLOW => 'register',
         ]);
 
+        if ($request->filled('redirect')) {
+    session(['study_india_auth_redirect' => $request->input('redirect')]);
+}
+
         return $this->sendOtp($request, $user);
     }
 
-    public function showLogin()
+    public function showLogin(Request $request)
     {
-        return view('study-india.auth.login');
+        return view('study-india.auth.login', [
+        'redirect' => $request->query('redirect'),
+    ]);
     }
 
     public function sendLoginOtp(Request $request)
@@ -199,6 +209,10 @@ public function showRegister()
             self::PENDING_EMAIL => $user->email,
             self::FLOW => 'login',
         ]);
+
+        if ($request->filled('redirect')) {
+    session(['study_india_auth_redirect' => $request->input('redirect')]);
+}
 
         return $this->sendOtp($request, $user);
     }
@@ -375,6 +389,19 @@ public function showRegister()
 
         $request->session()->regenerate();
         session([self::USER_ID => $user->id]);
+
+        $redirectUrl = session('study_india_auth_redirect');
+
+session()->forget('study_india_auth_redirect');
+
+if ($redirectUrl) {
+    return redirect($redirectUrl)->with(
+        'study_india_auth_success',
+        $flow === 'register'
+            ? 'Your Study India account has been created successfully. Welcome to Ignition Edutech!'
+            : 'Welcome back, ' . $user->full_name . '! You have logged in successfully.'
+    );
+}
 
         return redirect('/')->with(
             'study_india_auth_success',

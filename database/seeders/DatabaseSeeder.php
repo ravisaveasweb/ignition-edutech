@@ -22,6 +22,7 @@ class DatabaseSeeder extends Seeder
             ExamSectionSeeder::class,
             WorldUniversityRankingSeeder::class,
              AllMiscellaneousDataSeeder::class,
+              CommonUniversitySeeder::class,
 
         ]);
     }

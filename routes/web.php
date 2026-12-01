@@ -20,6 +20,7 @@ use App\Http\Controllers\StudyAbroadReviewController;
 use App\Http\Controllers\StudyIndiaController;
 use App\Http\Controllers\SuccessStoryController;
 use App\Http\Controllers\EntranceExamController;
+use App\Http\Controllers\CommonUniversityController;
 
 
 
@@ -478,3 +479,9 @@ Route::get('/success-stories', [SuccessStoryController::class, 'index'])
 
 
 // success-stories End
+
+
+Route::get(
+    '/universities/{slug}',
+    [CommonUniversityController::class, 'show']
+)->name('common-universities.show');

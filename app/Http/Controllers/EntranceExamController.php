@@ -15,6 +15,14 @@ class EntranceExamController extends Controller
 
     public function details($slug)
     {
+
+    /* Check Study India login */
+        if (!session()->has('study_india_user_id')) {
+            return redirect()->route('study-india.login', [
+                'redirect' => url()->current(),
+            ]);
+        }
+        
         $exams = collect(config('entrance_exam', []));
 
         $exam = $exams->firstWhere('slug', $slug);

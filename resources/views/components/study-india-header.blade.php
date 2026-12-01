@@ -662,6 +662,20 @@
                     Read College Reviews
                 </a>
 
+                  <a href="{{ route('study-abroad.global-scholarships') }}">
+                    <span>
+                      <i class="bi bi-patch-check"></i>
+                    </span>
+                     Global Scholarships
+                </a>
+
+                 <a href="{{ route('study-abroad.visa-process') }}">
+                    <span>
+                       <i class="bi bi-passport"></i>
+                    </span>
+                    Visa Process
+                </a>
+
                 <a href="{{ route('questions.index') }}">
                     <span>
                         <i class="bi bi-question-circle"></i>
