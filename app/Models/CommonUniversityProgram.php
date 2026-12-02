@@ -20,6 +20,7 @@ class CommonUniversityProgram extends Model
         'description',
         'url',
         'status',
+        'image',
         'sort_order',
     ];
 

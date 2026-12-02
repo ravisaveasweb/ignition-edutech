@@ -20,11 +20,7 @@ class CommonUniversitySeeder extends Seeder
 {
     public function run(): void
     {
-        /*
-        |--------------------------------------------------------------------------
-        | NMIMS University
-        |--------------------------------------------------------------------------
-        */
+        // NMIMS University
 
         $university = CommonUniversity::updateOrCreate(
             ['slug' => 'nmims'],
@@ -54,16 +50,16 @@ class CommonUniversitySeeder extends Seeder
                 'about_intro' => 'NMIMS CDOE offers distance and online education opportunities for students and working professionals.',
 
                 'about_content' => <<<'TEXT'
-NMIMS CDOE, the Centre for Distance and Online Education under SVKM’s Narsee Monjee Institute of Management Studies, offers academic programs to students and working professionals. Its online learning approach enables learners to access study materials, attend classes and pursue their education while balancing personal and professional commitments.
-TEXT,
+                    NMIMS CDOE, the Centre for Distance and Online Education under SVKM’s Narsee Monjee Institute of Management Studies, offers academic programs to students and working professionals. Its online learning approach enables learners to access study materials, attend classes and pursue their education while balancing personal and professional commitments.
+                TEXT,
 
                 'why_title' => 'Why Choose NMIMS CDOE for Distance Education?',
 
                 'why_intro' => 'Explore flexible learning, industry-oriented curriculum, experienced faculty, academic support and career development opportunities.',
 
                 'guide_content' => <<<'TEXT'
-NMIMS CDOE provides flexible online learning with digital study resources, academic guidance, program options and admission assistance. Program eligibility, fees, duration and recognition should be confirmed against the current official university information.
-TEXT,
+                    NMIMS CDOE provides flexible online learning with digital study resources, academic guidance, program options and admission assistance. Program eligibility, fees, duration and recognition should be confirmed against the current official university information.
+                TEXT,
 
                 'seo_title' => 'NMIMS Distance Education and Online Degree Programs',
 
@@ -76,17 +72,14 @@ TEXT,
         );
 
 
-        /*
-        |--------------------------------------------------------------------------
-        | Programs
-        |--------------------------------------------------------------------------
-        */
+        // Programs
 
         $programs = [
 
             [
                 'name' => 'BBA',
                 'slug' => 'bba',
+                'image' => 'img/programs-universities/project_management_business_analytics.png',
                 'category' => 'Undergraduate',
                 'level' => 'Undergraduate',
                 'mode' => 'Online',
@@ -102,6 +95,7 @@ TEXT,
             [
                 'name' => 'B.Com',
                 'slug' => 'bcom',
+                'image' => 'img/programs-universities/bcom.png',
                 'category' => 'Undergraduate',
                 'level' => 'Undergraduate',
                 'mode' => 'Online',
@@ -117,6 +111,7 @@ TEXT,
             [
                 'name' => 'MBA (Finance, Marketing, HR, Operations, Business Analytics)',
                 'slug' => 'mba-finance-marketing-hr-operations-business-analytics',
+                'image' => 'img/programs-universities/mba.png',
                 'category' => 'Postgraduate',
                 'level' => 'Postgraduate',
                 'mode' => 'Online',
@@ -132,6 +127,7 @@ TEXT,
             [
                 'name' => 'MBA WX',
                 'slug' => 'mba-wx',
+                'image' => 'img/programs-universities/mba_wx.png',
                 'category' => 'Postgraduate',
                 'level' => 'Postgraduate',
                 'mode' => 'Online',
@@ -147,6 +143,7 @@ TEXT,
             [
                 'name' => 'MBA Executive in Business Analytics',
                 'slug' => 'mba-executive-business-analytics',
+                'image' => 'img/programs-universities/mba_executive_in_business_analytics.png',
                 'category' => 'Postgraduate',
                 'level' => 'Postgraduate',
                 'mode' => 'Online',
@@ -162,6 +159,7 @@ TEXT,
             [
                 'name' => 'M.Sc Applied Finance',
                 'slug' => 'msc-applied-finance',
+                'image' => 'img/programs-universities/mba_wx.png',
                 'category' => 'Postgraduate',
                 'level' => 'Postgraduate',
                 'mode' => 'Online',
@@ -177,6 +175,7 @@ TEXT,
             [
                 'name' => 'M.Sc Artificial Intelligence',
                 'slug' => 'msc-artificial-intelligence',
+                'image' => 'img/programs-universities/m_sc_artificial_intelligence.png',
                 'category' => 'Postgraduate',
                 'level' => 'Postgraduate',
                 'mode' => 'Online',
@@ -192,6 +191,7 @@ TEXT,
             [
                 'name' => 'Digital Marketing Certificate',
                 'slug' => 'digital-marketing-certificate',
+                'image' => 'img/programs-universities/digital_marketing_certificate.png',
                 'category' => 'Certificate',
                 'level' => 'Certificate',
                 'mode' => 'Online',
@@ -207,6 +207,7 @@ TEXT,
             [
                 'name' => 'Project Management / Business Analytics',
                 'slug' => 'project-management-business-analytics',
+                'image' => 'img/programs-universities/project_management_business_analytics.png',
                 'category' => 'Certificate',
                 'level' => 'Certificate',
                 'mode' => 'Online',
@@ -222,6 +223,7 @@ TEXT,
             [
                 'name' => 'Diploma in Management / Data Science',
                 'slug' => 'diploma-management-data-science',
+                'image' => 'img/programs-universities/diploma_management_data_science.png',
                 'category' => 'Diploma',
                 'level' => 'Diploma',
                 'mode' => 'Online',
@@ -700,7 +702,7 @@ TEXT,
 
         $benefits = [
             [
-                'icon' => 'img/icon/verified.png',
+                'icon' => 'img/icon/ugc_entitled_online_degree_programs.png',
                 'title' => 'UGC Entitled Online Degree Programs',
                 'description' => 'Access eligible online degree programs offered under the applicable UGC recognition framework.',
                 'status' => true,
@@ -714,33 +716,788 @@ TEXT,
                 'sort_order' => 2,
             ],
             [
-                'icon' => 'img/icon/educational-programs.png',
+                'icon' => 'img/icon/industry_relevant_curriculum.png',
                 'title' => 'Industry Relevant Curriculum',
                 'description' => 'Programs are designed around practical knowledge and skills relevant to modern professional environments.',
                 'status' => true,
                 'sort_order' => 3,
             ],
             [
-                'icon' => 'img/icon/book.png',
+                'icon' => 'img/icon/experienced_faculty_from_top_institutes.png',
                 'title' => 'Experienced Faculty From Top Institutes',
                 'description' => 'Learn through structured academic content and guidance from experienced faculty and subject experts.',
                 'status' => true,
                 'sort_order' => 4,
             ],
             [
-                'icon' => 'img/icon/career.png',
+                'icon' => 'img/icon/placement_and_career_support.png',
                 'title' => 'Placement and Career Support',
                 'description' => 'Access career-oriented guidance and support designed to help learners plan their professional growth.',
                 'status' => true,
                 'sort_order' => 5,
             ],
             [
-                'icon' => 'img/icon/online-support.png',
+                'icon' => 'img/icon/flexible_learning_options.png',
                 'title' => 'Flexible Learning Options',
                 'description' => 'Pursue your education through flexible online and distance learning options suitable for different learner needs.',
                 'status' => true,
                 'sort_order' => 6,
             ],
+        ];
+
+        foreach ($benefits as $benefit) {
+            CommonUniversityBenefit::updateOrCreate(
+                [
+                    'common_university_id' => $university->id,
+                    'title' => $benefit['title'],
+                ],
+                $benefit
+            );
+        }
+
+
+
+        // VIT Online Learning
+
+        $university = CommonUniversity::updateOrCreate(
+            ['slug' => 'vit-online'],
+            [
+                'name' => 'Vellore Institute of Technology (VIT)',
+
+                'logo' => null,
+
+                'hero_image' => 'img/campus/VIT-chennai-university.jpg',
+
+                'about_image' => 'img/campus/VIT-chennai-university.jpg',
+
+                'education_type' => 'Online Education',
+
+                'short_description' => 'Established in 2019, VIT Online Learning (VITOL) is the digital education initiative of Vellore Institute of Technology, delivering UGC approved online degree courses and certificate programs with flexibility, accessibility and academic excellence.',
+
+                'established_year' => 2019,
+
+                'location' => 'Vellore, Tamil Nadu',
+
+                'mode' => 'Online Learning',
+
+                'program_count' => '5',
+
+                'about_title' => 'About VIT Online Learning',
+
+                'about_intro' => 'VIT Online Learning (VITOL) is the digital education initiative of Vellore Institute of Technology, extending VIT’s academic excellence through fully online degree programs.',
+
+                'about_content' => <<<'TEXT'
+VIT Online Learning (VITOL) is the digital education initiative of Vellore Institute of Technology, one of India's leading private universities. Established in 2019, VITOL extends VIT's academic excellence in engineering, management, and technology through fully online degree programs that allow students and working professionals to study from anywhere in India.
+
+VITOL delivers UGC approved online postgraduate degrees and professional certificate programs through an advanced digital learning platform. Students benefit from experienced faculty, live online classes, recorded lectures, industry-focused curriculum and flexible learning schedules.
+TEXT,
+
+                'why_title' => 'Education That Empowers Your Future',
+
+                'why_intro' => 'VIT Online Learning combines accredited education, flexible learning, experienced faculty, structured curriculum and ongoing student support to help learners advance their careers.',
+
+                'guide_content' => <<<'TEXT'
+VITOL offers flexible online learning through weekend live classes, recorded lectures, online assignments and digital assessments. Students can select postgraduate degree programs or short-term certificate programs according to their academic background and career goals.
+TEXT,
+
+                'seo_title' => 'VIT Online Learning Programs, UGC Approved VIT Online Degree Courses',
+
+                'seo_description' => 'Explore VIT Online Learning programs including MBA, MCA, M.Sc Data Science and certificate courses, along with eligibility, admission process, learning features and career opportunities.',
+
+                'status' => true,
+
+                'sort_order' => 2,
+            ]
+        );
+
+
+        // VIT Programs
+
+        $programs = [
+
+            [
+                'name' => 'Master of Business Administration (MBA)',
+                'slug' => 'mba',
+                'image' => 'img/campus/master-business-01.jpg',
+                'category' => 'Postgraduate',
+                'level' => 'Postgraduate',
+                'mode' => 'Online',
+                'duration' => '2 Years',
+                'eligibility' => "Bachelor's degree with at least 50% marks.",
+                'fee' => null,
+                'description' => 'Focuses on developing leadership and managerial skills for students and working professionals.',
+                'url' => null,
+                'status' => true,
+                'sort_order' => 1,
+            ],
+
+            [
+                'name' => 'Master of Computer Application (MCA)',
+                'slug' => 'mca',
+                'image' => 'img/campus/master-business-02.jpg',
+                'category' => 'Postgraduate',
+                'level' => 'Postgraduate',
+                'mode' => 'Online',
+                'duration' => '2 Years',
+                'eligibility' => "Bachelor's degree with 50% marks and usually Mathematics at 10+2 or graduation level.",
+                'fee' => null,
+                'description' => 'Focuses on advanced computing and application development for graduates and working professionals moving into software and IT roles.',
+                'url' => null,
+                'status' => true,
+                'sort_order' => 2,
+            ],
+
+            [
+                'name' => 'Master of Science in Data Science',
+                'slug' => 'msc-data-science',
+                'image' => 'img/campus/master-business-03.jpg',
+                'category' => 'Postgraduate',
+                'level' => 'Postgraduate',
+                'mode' => 'Online',
+                'duration' => '2 Years',
+                'eligibility' => 'Engineering degree or a STEM-based B.Sc with 50% marks.',
+                'fee' => null,
+                'description' => 'Focuses on data analytics, machine learning and statistical modeling for data-driven careers.',
+                'url' => null,
+                'status' => true,
+                'sort_order' => 3,
+            ],
+
+            [
+                'name' => 'Certificate in Data Science and AI',
+                'slug' => 'certificate-data-science-ai',
+                'image' => 'img/campus/data-science-and-AI.jpg',
+                'category' => 'Certificate',
+                'level' => 'Certificate',
+                'mode' => 'Online',
+                'duration' => '16 Weeks',
+                'eligibility' => 'Generally open to graduates and professionals.',
+                'fee' => null,
+                'description' => 'A short-term certificate program covering foundational concepts in data science and artificial intelligence through live and recorded learning.',
+                'url' => null,
+                'status' => true,
+                'sort_order' => 4,
+            ],
+
+            [
+                'name' => 'Certificate in Artificial Intelligence and Machine Learning',
+                'slug' => 'certificate-ai-machine-learning',
+                'image' => 'img/campus/machine-learning.jpg',
+                'category' => 'Certificate',
+                'level' => 'Certificate',
+                'mode' => 'Online',
+                'duration' => '16 Weeks',
+                'eligibility' => 'Generally open to graduates and professionals.',
+                'fee' => null,
+                'description' => 'Focuses on artificial intelligence principles and machine learning techniques through live and recorded learning in collaboration with Emeritus.',
+                'url' => null,
+                'status' => true,
+                'sort_order' => 5,
+            ],
+
+        ];
+
+        foreach ($programs as $program) {
+            CommonUniversityProgram::updateOrCreate(
+                [
+                    'common_university_id' => $university->id,
+                    'slug' => $program['slug'],
+                ],
+                $program
+            );
+        }
+
+
+        // VIT Recognitions
+
+        $recognitions = [
+
+            [
+                'title' => 'UGC Entitled',
+                'description' => 'VIT Online Learning offers UGC entitled online degree programs.',
+                'logo' => 'img/icon/UGC-approved.png',
+                'status' => true,
+                'sort_order' => 1,
+            ],
+
+            [
+                'title' => 'NAAC A++ Grade',
+                'description' => 'VIT is accredited with the prestigious NAAC A++ grade.',
+                'logo' => 'img/icon/NAAC-A-grade.png',
+                'status' => true,
+                'sort_order' => 2,
+            ],
+
+            [
+                'title' => 'AICTE Approved',
+                'description' => 'VIT online programs follow the applicable AICTE approval requirements.',
+                'logo' => 'img/icon/AICTE-approved.png',
+                'status' => true,
+                'sort_order' => 3,
+            ],
+
+            [
+                'title' => 'Member of AIU',
+                'description' => 'VIT is a member of the Association of Indian Universities.',
+                'logo' => 'img/icon/AIU-member.png',
+                'status' => true,
+                'sort_order' => 4,
+            ],
+
+        ];
+
+        foreach ($recognitions as $recognition) {
+            CommonUniversityRecognition::updateOrCreate(
+                [
+                    'common_university_id' => $university->id,
+                    'title' => $recognition['title'],
+                ],
+                $recognition
+            );
+        }
+
+
+        // VIT Specializations
+
+        $specializations = [
+
+            [
+                'name' => 'Management',
+                'description' => 'Develop leadership, managerial and business skills through VIT online management education.',
+                'status' => true,
+                'sort_order' => 1,
+            ],
+
+            [
+                'name' => 'Computer Applications',
+                'description' => 'Build advanced computing and application development skills through the online MCA program.',
+                'status' => true,
+                'sort_order' => 2,
+            ],
+
+            [
+                'name' => 'Data Science',
+                'description' => 'Develop skills in data analytics, machine learning and statistical modeling.',
+                'status' => true,
+                'sort_order' => 3,
+            ],
+
+            [
+                'name' => 'Artificial Intelligence',
+                'description' => 'Explore artificial intelligence concepts, technologies and practical applications.',
+                'status' => true,
+                'sort_order' => 4,
+            ],
+
+            [
+                'name' => 'Machine Learning',
+                'description' => 'Learn machine learning principles and techniques through specialized certificate learning.',
+                'status' => true,
+                'sort_order' => 5,
+            ],
+
+        ];
+
+        foreach ($specializations as $specialization) {
+            CommonUniversitySpecialization::updateOrCreate(
+                [
+                    'common_university_id' => $university->id,
+                    'name' => $specialization['name'],
+                ],
+                $specialization
+            );
+        }
+
+
+        // VIT Admission Steps
+
+        $admissionSteps = [
+
+            [
+                'title' => 'Register on VITOL Admission Portal',
+                'description' => 'Register on the VITOL admission portal to begin the online admission process.',
+                'sort_order' => 1,
+                'status' => true,
+            ],
+
+            [
+                'title' => 'Select Preferred Program',
+                'description' => 'Choose your preferred VIT online degree or certificate program.',
+                'sort_order' => 2,
+                'status' => true,
+            ],
+
+            [
+                'title' => 'Fill Academic Details',
+                'description' => 'Complete the application by providing the required academic details.',
+                'sort_order' => 3,
+                'status' => true,
+            ],
+
+            [
+                'title' => 'Upload Required Documents',
+                'description' => 'Upload the required academic and identity documents.',
+                'sort_order' => 4,
+                'status' => true,
+            ],
+
+            [
+                'title' => 'Pay Registration Fee',
+                'description' => 'Pay the applicable registration fee through the admission process.',
+                'sort_order' => 5,
+                'status' => true,
+            ],
+
+            [
+                'title' => 'Complete Document Verification',
+                'description' => 'Complete the required document verification process.',
+                'sort_order' => 6,
+                'status' => true,
+            ],
+
+            [
+                'title' => 'Pay Program Fee and Start Learning',
+                'description' => 'Pay the applicable program fee, secure your admission and begin your learning journey.',
+                'sort_order' => 7,
+                'status' => true,
+            ],
+
+        ];
+
+        foreach ($admissionSteps as $step) {
+            CommonUniversityAdmissionStep::updateOrCreate(
+                [
+                    'common_university_id' => $university->id,
+                    'title' => $step['title'],
+                ],
+                $step
+            );
+        }
+
+
+        // VIT Documents
+
+        $documents = [
+
+            [
+                'title' => 'Passport Size Photograph',
+                'description' => 'A recent passport-size photograph required for the admission application.',
+                'status' => true,
+                'sort_order' => 1,
+            ],
+
+            [
+                'title' => 'Aadhaar / PAN / Passport',
+                'description' => 'A valid identity document for applicant verification.',
+                'status' => true,
+                'sort_order' => 2,
+            ],
+
+            [
+                'title' => '10th & 12th Mark Sheets',
+                'description' => 'Academic mark sheets or certificates required for verification.',
+                'status' => true,
+                'sort_order' => 3,
+            ],
+
+            [
+                'title' => 'Graduation Mark Sheets & Degree Certificate',
+                'description' => 'Graduation mark sheets and degree certificate required for applicable postgraduate programs.',
+                'status' => true,
+                'sort_order' => 4,
+            ],
+
+            [
+                'title' => 'Work Experience Certificate (If Applicable)',
+                'description' => 'Work experience proof where applicable for the selected program.',
+                'status' => true,
+                'sort_order' => 5,
+            ],
+
+        ];
+
+        foreach ($documents as $document) {
+            CommonUniversityDocument::updateOrCreate(
+                [
+                    'common_university_id' => $university->id,
+                    'title' => $document['title'],
+                ],
+                $document
+            );
+        }
+
+
+        // VIT Learning Features
+
+        $learningFeatures = [
+
+            [
+                'number' => '01',
+                'title' => 'Interactive Live Sessions',
+                'description' => 'Attend live lectures and interact with faculty through question and answer sessions.',
+                'icon' => 'img/icon/interactive-session.png',
+                'status' => true,
+                'sort_order' => 1,
+            ],
+
+            [
+                'number' => '02',
+                'title' => 'Rich Learning Resources',
+                'description' => 'Access e-books, recorded lectures and structured study material to support your learning.',
+                'icon' => 'img/icon/resources.png',
+                'status' => true,
+                'sort_order' => 2,
+            ],
+
+            [
+                'number' => '03',
+                'title' => 'Dedicated Support',
+                'description' => 'Receive support from mentors and advisors throughout your learning journey.',
+                'icon' => 'img/icon/online-support.png',
+                'status' => true,
+                'sort_order' => 3,
+            ],
+
+            [
+                'number' => '04',
+                'title' => 'Career Advancement',
+                'description' => 'Develop skills and credentials that can support professional growth and career advancement.',
+                'icon' => 'img/icon/exceptional.png',
+                'status' => true,
+                'sort_order' => 4,
+            ],
+
+        ];
+
+        foreach ($learningFeatures as $feature) {
+            CommonUniversityLearningFeature::updateOrCreate(
+                [
+                    'common_university_id' => $university->id,
+                    'title' => $feature['title'],
+                ],
+                $feature
+            );
+        }
+
+
+        // VIT Career Roles
+
+        $careerRoles = [
+
+            [
+                'role' => 'Information Technology',
+                'status' => true,
+                'sort_order' => 1,
+            ],
+
+            [
+                'role' => 'Software Development',
+                'status' => true,
+                'sort_order' => 2,
+            ],
+
+            [
+                'role' => 'Data Science',
+                'status' => true,
+                'sort_order' => 3,
+            ],
+
+            [
+                'role' => 'Banking',
+                'status' => true,
+                'sort_order' => 4,
+            ],
+
+            [
+                'role' => 'Analytics',
+                'status' => true,
+                'sort_order' => 5,
+            ],
+
+            [
+                'role' => 'Business Management',
+                'status' => true,
+                'sort_order' => 6,
+            ],
+
+        ];
+
+        foreach ($careerRoles as $careerRole) {
+            CommonUniversityCareerRole::updateOrCreate(
+                [
+                    'common_university_id' => $university->id,
+                    'role' => $careerRole['role'],
+                ],
+                $careerRole
+            );
+        }
+
+
+        // VIT Statistics
+
+        $statistics = [
+
+            [
+                'value' => '10,000+',
+                'label' => 'Happy Learners',
+                'icon' => 'img/icon/student.png',
+                'status' => true,
+                'sort_order' => 1,
+            ],
+
+            [
+                'value' => '500+',
+                'label' => 'Hiring Partners',
+                'icon' => 'img/icon/onboarding.png',
+                'status' => true,
+                'sort_order' => 2,
+            ],
+
+            [
+                'value' => '40+',
+                'label' => 'Years of Academic Excellence',
+                'icon' => 'img/icon/educational-programs.png',
+                'status' => true,
+                'sort_order' => 3,
+            ],
+
+            [
+                'value' => '77%',
+                'label' => 'Higher Salary',
+                'icon' => 'img/icon/customer-satisfaction.png',
+                'status' => true,
+                'sort_order' => 4,
+            ],
+
+            [
+                'value' => '91%',
+                'label' => 'MBA Hiring',
+                'icon' => 'img/icon/exceptional.png',
+                'status' => true,
+                'sort_order' => 5,
+            ],
+
+        ];
+
+        foreach ($statistics as $statistic) {
+            CommonUniversityStatistic::updateOrCreate(
+                [
+                    'common_university_id' => $university->id,
+                    'label' => $statistic['label'],
+                ],
+                $statistic
+            );
+        }
+
+
+        // VIT Reviews
+
+        $reviews = [
+
+            [
+                'student_name' => 'Rohan Mehta',
+                'program' => 'MBA (Marketing)',
+                'review' => "VITOL's MBA program gave me the confidence and skills to take on leadership roles at my workplace.",
+                'rating' => 5.0,
+                'student_image' => 'img/live/review-01.jpg',
+                'status' => true,
+                'sort_order' => 1,
+            ],
+
+            [
+                'student_name' => 'Priya Deshmukh',
+                'program' => 'MCA',
+                'review' => 'The flexibility of online classes and recorded sessions helped me balance work and study effortlessly.',
+                'rating' => 5.0,
+                'student_image' => 'img/live/review-03.jpg',
+                'status' => true,
+                'sort_order' => 2,
+            ],
+
+            [
+                'student_name' => 'Ankit Verma',
+                'program' => 'Data Science',
+                'review' => 'The faculty support and structured content made learning engaging and effective.',
+                'rating' => 5.0,
+                'student_image' => 'img/live/review-02.jpg',
+                'status' => true,
+                'sort_order' => 3,
+            ],
+
+        ];
+
+        foreach ($reviews as $review) {
+            CommonUniversityReview::updateOrCreate(
+                [
+                    'common_university_id' => $university->id,
+                    'student_name' => $review['student_name'],
+                ],
+                $review
+            );
+        }
+
+
+        // VIT FAQs
+
+        $faqs = [
+
+            [
+                'question' => 'What is VIT Online Learning (VITOL)?',
+                'answer' => 'VITOL is the digital education arm of Vellore Institute of Technology, launched in 2019 to deliver UGC approved VIT online degree courses and certificate programs to students and working professionals across India.',
+                'status' => true,
+                'sort_order' => 1,
+            ],
+
+            [
+                'question' => 'What VIT online learning programs are available?',
+                'answer' => 'VITOL currently offers three postgraduate degrees, MBA, MCA and M.Sc Data Science, along with two certificate programs, Certificate in Data Science and AI and Certificate in Artificial Intelligence and Machine Learning.',
+                'status' => true,
+                'sort_order' => 2,
+            ],
+
+            [
+                'question' => 'Are VIT online classes suitable for working professionals?',
+                'answer' => 'Yes. Live weekend sessions and recorded lectures allow working professionals to balance their studies with their professional responsibilities.',
+                'status' => true,
+                'sort_order' => 3,
+            ],
+
+            [
+                'question' => 'What is the eligibility for VIT online degree courses?',
+                'answer' => "MBA requires a bachelor's degree with at least 50% marks. MCA requires a bachelor's degree with 50% marks and usually Mathematics at 10+2 or graduation level. M.Sc Data Science requires an engineering degree or a STEM-based B.Sc with 50% marks. Certificate programs are generally open to graduates and professionals.",
+                'status' => true,
+                'sort_order' => 4,
+            ],
+
+            [
+                'question' => 'Do VIT online courses with certificate hold real value?',
+                'answer' => 'The certificate programs are delivered with VIT faculty involvement in partnership with Emeritus, and the completion certificate states the university and program name.',
+                'status' => true,
+                'sort_order' => 5,
+            ],
+
+            [
+                'question' => 'How do I apply now for VIT online degree?',
+                'answer' => 'Register on the VITOL admission portal, select your preferred program, upload the required documents, pay the registration fee, complete document verification and then pay the program fee after admission confirmation.',
+                'status' => true,
+                'sort_order' => 6,
+            ],
+
+            [
+                'question' => 'Is there an entrance exam for VIT online degree courses?',
+                'answer' => 'No. Most VIT online learning programs do not require a separate entrance exam. Admission is based on academic records and document verification.',
+                'status' => true,
+                'sort_order' => 7,
+            ],
+
+            [
+                'question' => 'What is the fee for VIT online degree courses?',
+                'answer' => 'Fees vary by program and are payable according to the applicable fee schedule. Students should verify the current fee figures through counselling.',
+                'status' => true,
+                'sort_order' => 8,
+            ],
+
+            [
+                'question' => 'How long does a VIT online degree take to complete?',
+                'answer' => 'The MBA, MCA and M.Sc Data Science programs are 2 years in duration. The certificate programs in Data Science and AI and Artificial Intelligence and Machine Learning are 16 weeks long.',
+                'status' => true,
+                'sort_order' => 9,
+            ],
+
+            [
+                'question' => 'Is a VIT online degree valid for government jobs?',
+                'answer' => 'The page states that VIT online degree courses are UGC approved and NAAC A++ accredited and describes them as valid for government jobs, private sector roles and further academic study.',
+                'status' => true,
+                'sort_order' => 10,
+            ],
+
+            [
+                'question' => 'Does VITOL offer scholarships?',
+                'answer' => 'VITOL offers fee concessions in select categories, including defence personnel and VIT alumni. Eligibility should be confirmed during counselling.',
+                'status' => true,
+                'sort_order' => 11,
+            ],
+
+            [
+                'question' => 'Who delivers the VIT online certificate programs?',
+                'answer' => 'The Data Science and AI and Artificial Intelligence and Machine Learning certificate programs are delivered in partnership with Emeritus, with VIT content and faculty involvement.',
+                'status' => true,
+                'sort_order' => 12,
+            ],
+
+        ];
+
+        foreach ($faqs as $faq) {
+            CommonUniversityFaq::updateOrCreate(
+                [
+                    'common_university_id' => $university->id,
+                    'question' => $faq['question'],
+                ],
+                $faq
+            );
+        }
+
+
+        // VIT Benefits
+
+        $benefits = [
+
+            [
+                'icon' => 'img/icon/ugc_entitled_online_degree_programs.png',
+                'title' => 'UGC Entitled Online Degree Programs',
+                'description' => 'Access VIT online degree programs offered under the applicable UGC framework.',
+                'status' => true,
+                'sort_order' => 1,
+            ],
+
+            [
+                'icon' => 'img/icon/NAAC-A-grade.png',
+                'title' => 'NAAC A++ Accredited University',
+                'description' => 'Study through VIT, an institution accredited with the prestigious NAAC A++ grade.',
+                'status' => true,
+                'sort_order' => 2,
+            ],
+
+            [
+                'icon' => 'img/icon/AICTE-approved.png',
+                'title' => 'AICTE Approved Curriculum',
+                'description' => 'Study through curriculum aligned with the applicable AICTE approval requirements.',
+                'status' => true,
+                'sort_order' => 3,
+            ],
+
+            [
+                'icon' => 'img/icon/industry_relevant_curriculum.png',
+                'title' => 'Industry Relevant Curriculum',
+                'description' => 'Learn through career-focused programs designed around industry-relevant skills and knowledge.',
+                'status' => true,
+                'sort_order' => 4,
+            ],
+
+            [
+                'icon' => 'img/icon/experienced_faculty_from_top_institutes.png',
+                'title' => 'Experienced Faculty',
+                'description' => 'Learn through experienced faculty and structured academic content.',
+                'status' => true,
+                'sort_order' => 5,
+            ],
+
+            [
+                'icon' => 'img/icon/flexible_learning_options.png',
+                'title' => 'Flexible Learning Options',
+                'description' => 'Study through live sessions, recorded lectures and flexible online learning schedules.',
+                'status' => true,
+                'sort_order' => 6,
+            ],
+
+            [
+                'icon' => 'img/icon/placement_and_career_support.png',
+                'title' => 'Dedicated Student Support',
+                'description' => 'Receive mentor guidance and student support throughout your learning journey.',
+                'status' => true,
+                'sort_order' => 7,
+            ],
+
         ];
 
         foreach ($benefits as $benefit) {
