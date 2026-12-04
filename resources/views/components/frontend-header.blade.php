@@ -193,7 +193,7 @@
                                     <li class="has-dropdown ign-header-horizontal-dropdown">
                                         <a href="{{ route('study-india.universities-courses') }}">Universities</a>
                                         <ul class="tp-submenu ign-header-horizontal-menu">
-                                            <li><a
+                                            {{-- <li><a
                                                     href="{{ route('nmims-distance-education-online-degree-programs') }}">NMIMS
                                                     CDOE</a>
                                             </li>
@@ -219,6 +219,80 @@
                                                     Massachusetts Global Online</a></li>
                                             <li><a href="{{ route('bennett-university') }}">Bennett University</a>
 
+                                            </li> --}}
+
+
+                                            <li>
+                                                <a
+                                                    href="{{ route('common-universities.show', ['slug' => 'nmims']) }}">
+                                                    NMIMS CDOE
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a
+                                                    href="{{ route('common-universities.show', ['slug' => 'vit-online']) }}">
+                                                    Vellore Institute Of Technology
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a
+                                                    href="{{ route('common-universities.show', ['slug' => 'amity-online']) }}">
+                                                    Amity University Online
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a
+                                                    href="{{ route('common-universities.show', ['slug' => 'manipal-online-course']) }}">
+                                                    Manipal Online
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a
+                                                    href="{{ route('common-universities.show', ['slug' => 'sikkim-manipal-university-online']) }}">
+                                                    Sikkim Manipal University
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a
+                                                    href="{{ route('common-universities.show', ['slug' => 'dpu-col']) }}">
+                                                    DY Patil Pune
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a
+                                                    href="{{ route('common-universities.show', ['slug' => 'jain-university']) }}">
+                                                    Jain Online
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a
+                                                    href="{{ route('common-universities.show', ['slug' => 'nld-online']) }}">
+                                                    N.L Dalmia Online
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a
+                                                    href="{{ route('common-universities.show', ['slug' => 'vgu-online']) }}">
+                                                    VGU Online
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a
+                                                    href="{{ route('common-universities.show', ['slug' => 'gla-online']) }}">
+                                                    GLA University Online
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a
+                                                    href="{{ route('common-universities.show', ['slug' => 'umass-online']) }}">
+                                                    University of Massachusetts Global Online
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a
+                                                    href="{{ route('common-universities.show', ['slug' => 'bennett-university-online']) }}">
+                                                    Bennett University
+                                                </a>
                                             </li>
                                         </ul>
                                     </li>
