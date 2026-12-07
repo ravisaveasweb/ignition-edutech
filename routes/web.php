@@ -21,7 +21,7 @@ use App\Http\Controllers\StudyIndiaController;
 use App\Http\Controllers\SuccessStoryController;
 use App\Http\Controllers\EntranceExamController;
 use App\Http\Controllers\CommonUniversityController;
-
+use App\Http\Controllers\IndiaScholarshipController;
 
 
 
@@ -480,8 +480,19 @@ Route::get('/success-stories', [SuccessStoryController::class, 'index'])
 
 // success-stories End
 
-
+//  Common universities start here 
 Route::get(
     '/universities/{slug}',
     [CommonUniversityController::class, 'show']
 )->name('common-universities.show');
+
+
+//  Common universities End here 
+
+
+
+
+// india scholarships start here 
+Route::get('/india-scholarships', [IndiaScholarshipController::class, 'index'])
+    ->name('study-india.india-scholarships.index');
+// india-scholarships End here 

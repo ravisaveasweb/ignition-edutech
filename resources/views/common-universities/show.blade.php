@@ -71,7 +71,7 @@
                     <a
                         href="javascript:void(0)"
                         class="cu-profile-btn cu-profile-btn-outline ign-enquiry-popup-trigger"
-                        data-source="University Page"
+                       data-source="{{ $university->name }}"
                         data-enquiry-type="Counselling"
                     >
                         Get Free Counselling
@@ -102,7 +102,7 @@
                     <a
                         href="javascript:void(0)"
                         class="cu-profile-btn cu-profile-btn-primary cu-profile-btn-full ign-enquiry-popup-trigger"
-                        data-source="University Page"
+                      data-source="{{ $university->name }}"
                         data-enquiry-type="Counselling"
                     >
                         Get Free Counselling
@@ -1222,6 +1222,11 @@
     @endif
 
 </main>
+
+<x-university-enquiry-popup
+    :courses="$courses"
+    :university="$university"
+/>
 
 <x-new-footer />
 

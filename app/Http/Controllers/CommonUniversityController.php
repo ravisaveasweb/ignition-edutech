@@ -3,6 +3,7 @@
 namespace App\Http\Controllers;
 
 use App\Models\CommonUniversity;
+use App\Models\ApplicationMasterData;
 
 class CommonUniversityController extends Controller
 {
@@ -26,6 +27,11 @@ class CommonUniversityController extends Controller
             ])
             ->firstOrFail();
 
-        return view('common-universities.show', compact('university'));
+        $courses = ApplicationMasterData::where('type', 'course')
+            ->where('status', 1)
+            ->pluck('name')
+            ->toArray();
+
+        return view('common-universities.show', compact('university', 'courses'));
     }
 }

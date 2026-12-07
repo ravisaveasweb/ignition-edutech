@@ -1,4 +1,4 @@
-@props(['courses' => []])
+@props(['courses' => [], 'university' => null])
 
 <div id="ignUniversityEnquiryPopup" class="ign-enquiry-popup-overlay" aria-hidden="true">
 
@@ -23,8 +23,15 @@
 
             @csrf
             <input type="hidden" name="enquiry_type" id="ignEnquiryType" value="Counselling">
+            {{-- 
+            <input type="hidden" name="source" id="ignEnquirySource"  value="{{ $university?->name ?? 'University Popup' }}"> --}}
 
-            <input type="hidden" name="source" id="ignEnquirySource" value="University Popup">
+            <input type="hidden" name="source" id="ignEnquirySource"
+                value="{{ $university?->name ?? 'University Popup' }}">
+
+            @if ($university)
+                <input type="hidden" name="university_slug" value="{{ $university->slug }}">
+            @endif
 
             {{-- Full Name --}}
             <div class="ign-enquiry-popup-field">

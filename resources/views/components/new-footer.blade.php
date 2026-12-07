@@ -241,12 +241,13 @@
     </div>
 </footer>
 
+<x-university-enquiry-popup :courses="$courses ?? []" />
 
 </body>
 
 </html>
 
-<x-university-enquiry-popup :courses="$courses ?? []" />
+
 
 
 <!-- footer-area-end -->
@@ -289,6 +290,7 @@
 <script src="{{ asset('js/ign-university-enquiry-popup.js') }}?v=1"></script>
 <script src="{{ asset('js/success-stories.js') }}?v=1" defer></script>
 <script src="{{ asset('js/new-footer.js') }}?v=1" defer></script>
+
 
 
 

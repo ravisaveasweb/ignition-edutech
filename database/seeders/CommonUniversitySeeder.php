@@ -535,7 +535,7 @@ class CommonUniversitySeeder extends Seeder
                 [
                     'value' => '2+',
                     'label' => 'Decades Legacy of Excellence',
-                    'icon' => 'img/icon/exceptional.png',
+                    'icon' => 'img/icon/grade.png',
                     'status' => true,
                     'sort_order' => 5,
                 ],
@@ -1079,11 +1079,11 @@ class CommonUniversitySeeder extends Seeder
 
             // Statistics
             $statistics = [
-                ['value' => '10,000+', 'label' => 'Happy Learners', 'icon' => 'img/icon/student.png', 'status' => true, 'sort_order' => 1],
-                ['value' => '500+', 'label' => 'Hiring Partners', 'icon' => 'img/icon/onboarding.png', 'status' => true, 'sort_order' => 2],
+                ['value' => '12,000+', 'label' => 'Happy Learners', 'icon' => 'img/icon/student.png', 'status' => true, 'sort_order' => 1],
+                ['value' => '600+', 'label' => 'Hiring Partners', 'icon' => 'img/icon/onboarding.png', 'status' => true, 'sort_order' => 2],
                 ['value' => '100+', 'label' => 'Programs Offered', 'icon' => 'img/icon/educational-programs.png', 'status' => true, 'sort_order' => 3],
-                ['value' => '95%', 'label' => 'Learner Satisfaction', 'icon' => 'img/icon/customer-satisfaction.png', 'status' => true, 'sort_order' => 4],
-                ['value' => '2+', 'label' => 'Decades Legacy of Excellence', 'icon' => 'img/icon/exceptional.png', 'status' => true, 'sort_order' => 5],
+                ['value' => '96%', 'label' => 'Learner Satisfaction', 'icon' => 'img/icon/customer-satisfaction.png', 'status' => true, 'sort_order' => 4],
+                ['value' => '10', 'label' => 'Years of Excellence', 'icon' => 'img/icon/grade.png', 'status' => true, 'sort_order' => 5],
             ];
 
             foreach ($statistics as $statistic) {
@@ -1678,11 +1678,11 @@ class CommonUniversitySeeder extends Seeder
             }
 
             $statistics = [
-                ['value' => '10,000+', 'label' => 'Happy Learners', 'icon' => 'img/icon/student.png', 'status' => true, 'sort_order' => 1],
-                ['value' => '500+', 'label' => 'Hiring Partners', 'icon' => 'img/icon/onboarding.png', 'status' => true, 'sort_order' => 2],
-                ['value' => '100+', 'label' => 'Programs Offered', 'icon' => 'img/icon/educational-programs.png', 'status' => true, 'sort_order' => 3],
-                ['value' => '95%', 'label' => 'Learner Satisfaction', 'icon' => 'img/icon/customer-satisfaction.png', 'status' => true, 'sort_order' => 4],
-                ['value' => '2+', 'label' => 'Decades Legacy of Excellence', 'icon' => 'img/icon/exceptional.png', 'status' => true, 'sort_order' => 5],
+                ['value' => '15,000+', 'label' => 'Happy Learners', 'icon' => 'img/icon/student.png', 'status' => true, 'sort_order' => 1],
+                ['value' => '300+', 'label' => 'Hiring Partners', 'icon' => 'img/icon/onboarding.png', 'status' => true, 'sort_order' => 2],
+                ['value' => '120+', 'label' => 'Programs Offered', 'icon' => 'img/icon/educational-programs.png', 'status' => true, 'sort_order' => 3],
+                ['value' => '94%', 'label' => 'Learner Satisfaction', 'icon' => 'img/icon/customer-satisfaction.png', 'status' => true, 'sort_order' => 4],
+                ['value' => '15+', 'label' => 'Years of Excellence', 'icon' => 'img/icon/grade.png', 'status' => true, 'sort_order' => 5],
             ];
 
             foreach ($statistics as $statistic) {
@@ -1788,18 +1788,18 @@ class CommonUniversitySeeder extends Seeder
             $university = CommonUniversity::updateOrCreate(
                 ['slug' => 'manipal-online-course'],
                 [
-                    'name' => 'Manipal Online',
+                    'name' => 'Manipal Online ',
                     'logo' => 'img/brand/university-04.png',
                     'hero_image' => 'img/campus/new-hd-images/manipal_hd.png',
                     'about_image' => 'img/campus/new-hd-images/manipal_hd.png',
-                    'education_type' => 'Manipal Online learning',
+                    'education_type' => 'Learning',
                     'short_description' => 'Explore UGC-entitled online programs from the Manipal ecosystem with flexible schedules, academic support, and counselling-led guidance designed for working professionals, graduates, and career switchers.',
                     'established_year' => null,
                     'location' => null,
                     'mode' => 'Online Learning',
                     'program_count' => '5',
                     'about_title' => 'About Manipal Online',
-                    'about_intro' => 'Manipal Online provides flexible online learning pathways designed around career growth, academic progression and professional development.',
+                    'about_intro' => 'Manipal Online provides flexible learning pathways designed around career growth, academic progression and professional development.',
                     'about_content' => <<<'TEXT'
                     Manipal Online offers UGC-entitled online programs through a flexible digital learning environment designed for working professionals, graduates, ambitious career switchers and learners seeking structured higher education. The learning journey combines academic support, digital resources, structured programs and counselling-led guidance to help learners choose qualifications aligned with their career goals.
                 TEXT,
@@ -2087,11 +2087,11 @@ class CommonUniversitySeeder extends Seeder
             }
 
             $statistics = [
-                ['value' => '10,000+', 'label' => 'Happy Learners', 'icon' => 'img/icon/student.png', 'status' => true, 'sort_order' => 1],
-                ['value' => '500+', 'label' => 'Hiring Partners', 'icon' => 'img/icon/onboarding.png', 'status' => true, 'sort_order' => 2],
-                ['value' => '100+', 'label' => 'Programs Offered', 'icon' => 'img/icon/educational-programs.png', 'status' => true, 'sort_order' => 3],
-                ['value' => '95%', 'label' => 'Learner Satisfaction', 'icon' => 'img/icon/customer-satisfaction.png', 'status' => true, 'sort_order' => 4],
-                ['value' => '2+', 'label' => 'Decades Legacy of Excellence', 'icon' => 'img/icon/exceptional.png', 'status' => true, 'sort_order' => 5],
+                ['value' => '13,000+', 'label' => 'Happy Learners', 'icon' => 'img/icon/student.png', 'status' => true, 'sort_order' => 1],
+                ['value' => '1k+', 'label' => 'Hiring Partners', 'icon' => 'img/icon/onboarding.png', 'status' => true, 'sort_order' => 2],
+                ['value' => '80+', 'label' => 'Programs Offered', 'icon' => 'img/icon/educational-programs.png', 'status' => true, 'sort_order' => 3],
+                ['value' => '93%', 'label' => 'Learner Satisfaction', 'icon' => 'img/icon/customer-satisfaction.png', 'status' => true, 'sort_order' => 4],
+                ['value' => '9+', 'label' => 'Years of Excellence', 'icon' => 'img/icon/grade.png', 'status' => true, 'sort_order' => 5],
             ];
 
             foreach ($statistics as $statistic) {
@@ -2224,6 +2224,24 @@ class CommonUniversitySeeder extends Seeder
         DB::transaction(function () {
             // sikkim-manipal- University
 
+             $oldUniversity = CommonUniversity::whereIn('slug', ['sikkim-manipal-university-online'])->first();
+
+            if ($oldUniversity) {
+                $universityId = $oldUniversity->id;
+                CommonUniversityProgram::where('common_university_id', $universityId)->delete();
+                CommonUniversityRecognition::where('common_university_id', $universityId)->delete();
+                CommonUniversitySpecialization::where('common_university_id', $universityId)->delete();
+                CommonUniversityAdmissionStep::where('common_university_id', $universityId)->delete();
+                CommonUniversityDocument::where('common_university_id', $universityId)->delete();
+                CommonUniversityLearningFeature::where('common_university_id', $universityId)->delete();
+                CommonUniversityCareerRole::where('common_university_id', $universityId)->delete();
+                CommonUniversityStatistic::where('common_university_id', $universityId)->delete();
+                CommonUniversityReview::where('common_university_id', $universityId)->delete();
+                CommonUniversityFaq::where('common_university_id', $universityId)->delete();
+                CommonUniversityBenefit::where('common_university_id', $universityId)->delete();
+                $oldUniversity->delete();
+            }
+
             $university = CommonUniversity::updateOrCreate(
                 ['slug' => 'sikkim-manipal-university-online'],
                 [
@@ -2327,28 +2345,28 @@ class CommonUniversitySeeder extends Seeder
             $recognitions = [
                 [
                     'title' => 'UGC Entitled',
-                    'description' => 'NMIMS Online Learning offers UGC entitled online degree programs.',
+                    'description' => 'SMU Online Learning offers UGC entitled online degree programs.',
                     'logo' => 'img/icon/UGC-approved.png',
                     'status' => true,
                     'sort_order' => 1,
                 ],
                 [
                     'title' => 'NAAC A++ Grade',
-                    'description' => 'NMIMS is accredited with the prestigious NAAC A++ grade.',
+                    'description' => 'SMU Online Learning is accredited with the prestigious NAAC A++ grade.',
                     'logo' => 'img/icon/NAAC-A-grade.png',
                     'status' => true,
                     'sort_order' => 2,
                 ],
                 [
                     'title' => 'AICTE Approved',
-                    'description' => 'NMIMS online programs follow the applicable AICTE approval.',
+                    'description' => 'SMU Online Learning programs follow the applicable AICTE approval.',
                     'logo' => 'img/icon/AICTE-approved.png',
                     'status' => true,
                     'sort_order' => 3,
                 ],
                 [
                     'title' => 'Member of AIU',
-                    'description' => 'NMIMS is a member of the Association of Indian Universities.',
+                    'description' => 'SMU Online Learning is a member of the Association of Indian Universities.',
                     'logo' => 'img/icon/AIU-member.png',
                     'status' => true,
                     'sort_order' => 4,
@@ -2403,7 +2421,7 @@ class CommonUniversitySeeder extends Seeder
             $admissionSteps = [
                 [
                     'title' => 'Register on Admission Portal',
-                    'description' => 'Register on the applicable NMIMS admission portal using your basic personal and contact details.',
+                    'description' => 'Register on the applicable SMU Online Learning admission portal using your basic personal and contact details.',
                     'sort_order' => 1,
                     'status' => true,
                 ],
@@ -2590,37 +2608,37 @@ class CommonUniversitySeeder extends Seeder
 
             $statistics = [
                 [
-                    'value' => '10,000+',
+                    'value' => '16,000+',
                     'label' => 'Happy Learners',
                     'icon' => 'img/icon/student.png',
                     'status' => true,
                     'sort_order' => 1,
                 ],
                 [
-                    'value' => '500+',
+                    'value' => '700+',
                     'label' => 'Hiring Partners',
                     'icon' => 'img/icon/onboarding.png',
                     'status' => true,
                     'sort_order' => 2,
                 ],
                 [
-                    'value' => '100+',
+                    'value' => '120+',
                     'label' => 'Programs Offered',
                     'icon' => 'img/icon/educational-programs.png',
                     'status' => true,
                     'sort_order' => 3,
                 ],
                 [
-                    'value' => '95%',
+                    'value' => '98%',
                     'label' => 'Learner Satisfaction',
                     'icon' => 'img/icon/customer-satisfaction.png',
                     'status' => true,
                     'sort_order' => 4,
                 ],
                 [
-                    'value' => '2+',
-                    'label' => 'Decades Legacy of Excellence',
-                    'icon' => 'img/icon/exceptional.png',
+                    'value' => '16+',
+                    'label' => 'Years of Excellence',
+                    'icon' => 'img/icon/grade.png',
                     'status' => true,
                     'sort_order' => 5,
                 ],
@@ -3102,21 +3120,21 @@ TEXT,
                     'sort_order' => 1,
                 ],
                 [
-                    'value' => '500+',
+                    'value' => '400+',
                     'label' => 'Hiring Partners',
                     'icon' => 'img/icon/onboarding.png',
                     'status' => true,
                     'sort_order' => 2,
                 ],
                 [
-                    'value' => '100+',
+                    'value' => '99+',
                     'label' => 'Programs Offered',
                     'icon' => 'img/icon/educational-programs.png',
                     'status' => true,
                     'sort_order' => 3,
                 ],
                 [
-                    'value' => '95%',
+                    'value' => '92%',
                     'label' => 'Learner Satisfaction',
                     'icon' => 'img/icon/customer-satisfaction.png',
                     'status' => true,
@@ -3125,7 +3143,7 @@ TEXT,
                 [
                     'value' => '2+',
                     'label' => 'Decades Legacy of Excellence',
-                    'icon' => 'img/icon/exceptional.png',
+                    'icon' => 'img/icon/grade.png',
                     'status' => true,
                     'sort_order' => 5,
                 ],
@@ -3286,7 +3304,7 @@ TEXT,
                     'logo' => 'img/brand/university03.jpg',
                     'hero_image' => 'img/campus/new-hd-images/jain_hd.png',
                     'about_image' => 'img/campus/new-hd-images/jain_hd.png',
-                    'education_type' => 'Online Education',
+                    'education_type' => 'Education',
                     'short_description' => 'JAIN Online delivers UGC-entitled, NAAC A++ accredited higher education with flexible digital learning, career-focused specializations, and industry-oriented programs for working professionals.',
                     'established_year' => '1990',
                     'location' => 'Bengaluru, Karnataka',
@@ -3632,21 +3650,21 @@ TEXT,
 
             $statistics = [
                 [
-                    'value' => '10,000+',
+                    'value' => '9,000+',
                     'label' => 'Happy Learners',
                     'icon' => 'img/icon/student.png',
                     'status' => true,
                     'sort_order' => 1,
                 ],
                 [
-                    'value' => '500+',
+                    'value' => '200+',
                     'label' => 'Hiring Partners',
                     'icon' => 'img/icon/onboarding.png',
                     'status' => true,
                     'sort_order' => 2,
                 ],
                 [
-                    'value' => '100+',
+                    'value' => '120+',
                     'label' => 'Programs Offered',
                     'icon' => 'img/icon/educational-programs.png',
                     'status' => true,
@@ -3660,9 +3678,9 @@ TEXT,
                     'sort_order' => 4,
                 ],
                 [
-                    'value' => '2+',
-                    'label' => 'Decades Legacy of Excellence',
-                    'icon' => 'img/icon/exceptional.png',
+                    'value' => '25+',
+                    'label' => 'Years of Excellence',
+                    'icon' => 'img/icon/grade.png',
                     'status' => true,
                     'sort_order' => 5,
                 ],
@@ -3811,7 +3829,7 @@ TEXT,
                     'logo' => 'img/brand/nl-dalmia.png',
                     'hero_image' => 'img/campus/new-hd-images/dalmia.png',
                     'about_image' => 'img/campus/new-hd-images/dalmia.png',
-                    'education_type' => 'Online Education',
+                    'education_type' => 'Education',
                     'short_description' => 'Master next-generation competencies with university degrees built for ambitious digital-era careers.',
                     'established_year' => '2000',
                     'location' => 'India',
@@ -4156,37 +4174,37 @@ TEXT,
 
             $statistics = [
                 [
-                    'value' => '10,000+',
+                    'value' => '7,000+',
                     'label' => 'Happy Learners',
                     'icon' => 'img/icon/student.png',
                     'status' => true,
                     'sort_order' => 1,
                 ],
                 [
-                    'value' => '500+',
+                    'value' => '800+',
                     'label' => 'Hiring Partners',
                     'icon' => 'img/icon/onboarding.png',
                     'status' => true,
                     'sort_order' => 2,
                 ],
                 [
-                    'value' => '100+',
+                    'value' => '110+',
                     'label' => 'Programs Offered',
                     'icon' => 'img/icon/educational-programs.png',
                     'status' => true,
                     'sort_order' => 3,
                 ],
                 [
-                    'value' => '95%',
+                    'value' => '90%',
                     'label' => 'Learner Satisfaction',
                     'icon' => 'img/icon/customer-satisfaction.png',
                     'status' => true,
                     'sort_order' => 4,
                 ],
                 [
-                    'value' => '2+',
-                    'label' => 'Decades Legacy of Excellence',
-                    'icon' => 'img/icon/exceptional.png',
+                    'value' => '15+',
+                    'label' => 'Years of Excellence',
+                    'icon' => 'img/icon/grade.png',
                     'status' => true,
                     'sort_order' => 5,
                 ],
@@ -4709,37 +4727,37 @@ TEXT,
             // Statistics
             $statistics = [
                 [
-                    'value' => '10,000+',
+                    'value' => '8,000+',
                     'label' => 'Happy Learners',
                     'icon' => 'img/icon/student.png',
                     'status' => true,
                     'sort_order' => 1,
                 ],
                 [
-                    'value' => '500+',
+                    'value' => '600+',
                     'label' => 'Hiring Partners',
                     'icon' => 'img/icon/onboarding.png',
                     'status' => true,
                     'sort_order' => 2,
                 ],
                 [
-                    'value' => '100+',
+                    'value' => '130+',
                     'label' => 'Programs Offered',
                     'icon' => 'img/icon/educational-programs.png',
                     'status' => true,
                     'sort_order' => 3,
                 ],
                 [
-                    'value' => '95%',
+                    'value' => '96%',
                     'label' => 'Learner Satisfaction',
                     'icon' => 'img/icon/customer-satisfaction.png',
                     'status' => true,
                     'sort_order' => 4,
                 ],
                 [
-                    'value' => '2+',
-                    'label' => 'Decades Legacy of Excellence',
-                    'icon' => 'img/icon/exceptional.png',
+                    'value' => '10+',
+                    'label' => 'Years of Excellence',
+                    'icon' => 'img/icon/grade.png',
                     'status' => true,
                     'sort_order' => 5,
                 ],
@@ -4877,7 +4895,7 @@ TEXT,
             $university = CommonUniversity::updateOrCreate(
                 ['slug' => 'gla-online'],
                 [
-                    'name' => 'GLA University Online',
+                    'name' => 'GLA University',
                     'logo' => 'img/brand/gla-university_logo.png',
                     'hero_image' => 'img/campus/new-hd-images/gla_hd.png',
                     'about_image' => 'img/campus/new-hd-images/gla_hd.png',
@@ -5244,11 +5262,11 @@ TEXT,
 
             // Statistics
             $statistics = [
-                ['value' => '10,000+', 'label' => 'Happy Learners', 'icon' => 'img/icon/student.png', 'status' => true, 'sort_order' => 1],
-                ['value' => '500+', 'label' => 'Hiring Partners', 'icon' => 'img/icon/onboarding.png', 'status' => true, 'sort_order' => 2],
-                ['value' => '100+', 'label' => 'Programs Offered', 'icon' => 'img/icon/educational-programs.png', 'status' => true, 'sort_order' => 3],
-                ['value' => '95%', 'label' => 'Learner Satisfaction', 'icon' => 'img/icon/customer-satisfaction.png', 'status' => true, 'sort_order' => 4],
-                ['value' => '2+', 'label' => 'Decades Legacy of Excellence', 'icon' => 'img/icon/exceptional.png', 'status' => true, 'sort_order' => 5],
+                ['value' => '5,000+', 'label' => 'Happy Learners', 'icon' => 'img/icon/student.png', 'status' => true, 'sort_order' => 1],
+                ['value' => '250+', 'label' => 'Hiring Partners', 'icon' => 'img/icon/onboarding.png', 'status' => true, 'sort_order' => 2],
+                ['value' => '110+', 'label' => 'Programs Offered', 'icon' => 'img/icon/educational-programs.png', 'status' => true, 'sort_order' => 3],
+                ['value' => '92%', 'label' => 'Learner Satisfaction', 'icon' => 'img/icon/customer-satisfaction.png', 'status' => true, 'sort_order' => 4],
+                ['value' => '17+', 'label' => 'Years of Excellence', 'icon' => 'img/icon/grade.png', 'status' => true, 'sort_order' => 5],
             ];
             foreach ($statistics as $statistic) {
                 CommonUniversityStatistic::updateOrCreate(
@@ -5708,11 +5726,11 @@ TEXT,
 
             // Statistics
             $statistics = [
-                ['value' => '10,000+', 'label' => 'Happy Learners', 'icon' => 'img/icon/student.png', 'status' => true, 'sort_order' => 1],
-                ['value' => '500+', 'label' => 'Hiring Partners', 'icon' => 'img/icon/onboarding.png', 'status' => true, 'sort_order' => 2],
-                ['value' => '100+', 'label' => 'Programs Offered', 'icon' => 'img/icon/educational-programs.png', 'status' => true, 'sort_order' => 3],
-                ['value' => '95%', 'label' => 'Learner Satisfaction', 'icon' => 'img/icon/customer-satisfaction.png', 'status' => true, 'sort_order' => 4],
-                ['value' => '2+', 'label' => 'Decades Legacy of Excellence', 'icon' => 'img/icon/exceptional.png', 'status' => true, 'sort_order' => 5],
+                ['value' => '13,000+', 'label' => 'Happy Learners', 'icon' => 'img/icon/student.png', 'status' => true, 'sort_order' => 1],
+                ['value' => '350+', 'label' => 'Hiring Partners', 'icon' => 'img/icon/onboarding.png', 'status' => true, 'sort_order' => 2],
+                ['value' => '120+', 'label' => 'Programs Offered', 'icon' => 'img/icon/educational-programs.png', 'status' => true, 'sort_order' => 3],
+                ['value' => '93%', 'label' => 'Learner Satisfaction', 'icon' => 'img/icon/customer-satisfaction.png', 'status' => true, 'sort_order' => 4],
+                ['value' => '12+', 'label' => 'Years of Excellence', 'icon' => 'img/icon/grade.png', 'status' => true, 'sort_order' => 5],
             ];
 
             foreach ($statistics as $statistic) {
@@ -6192,11 +6210,11 @@ TEXT,
 
             // Statistics
             $statistics = [
-                ['value' => '10,000+', 'label' => 'Happy Learners', 'icon' => 'img/icon/student.png', 'status' => true, 'sort_order' => 1],
-                ['value' => '500+', 'label' => 'Hiring Partners', 'icon' => 'img/icon/onboarding.png', 'status' => true, 'sort_order' => 2],
-                ['value' => '100+', 'label' => 'Programs Offered', 'icon' => 'img/icon/educational-programs.png', 'status' => true, 'sort_order' => 3],
-                ['value' => '95%', 'label' => 'Learner Satisfaction', 'icon' => 'img/icon/customer-satisfaction.png', 'status' => true, 'sort_order' => 4],
-                ['value' => '2+', 'label' => 'Decades Legacy of Excellence', 'icon' => 'img/icon/exceptional.png', 'status' => true, 'sort_order' => 5],
+                ['value' => '85,00+', 'label' => 'Happy Learners', 'icon' => 'img/icon/student.png', 'status' => true, 'sort_order' => 1],
+                ['value' => '480+', 'label' => 'Hiring Partners', 'icon' => 'img/icon/onboarding.png', 'status' => true, 'sort_order' => 2],
+                ['value' => '105+', 'label' => 'Programs Offered', 'icon' => 'img/icon/educational-programs.png', 'status' => true, 'sort_order' => 3],
+                ['value' => '90%', 'label' => 'Learner Satisfaction', 'icon' => 'img/icon/customer-satisfaction.png', 'status' => true, 'sort_order' => 4],
+                ['value' => '30+', 'label' => 'Years of Excellence', 'icon' => 'img/icon/grade.png', 'status' => true, 'sort_order' => 5],
             ];
             foreach ($statistics as $statistic) {
                 CommonUniversityStatistic::updateOrCreate(['common_university_id' => $university->id, 'label' => $statistic['label']], array_merge($statistic, ['common_university_id' => $university->id]));
