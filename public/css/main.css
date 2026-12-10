@@ -329,7 +329,7 @@ textarea {
     color: var(--tp-common-black);
     padding-left: 24px;
     padding-right: 24px;
-    border: 1px solid #e4e2dc;
+    /* border: 1px solid #e4e2dc; */
 }
 
 input[type="text"]::-webkit-input-placeholder,
@@ -39101,7 +39101,7 @@ ul.why-collect {
     font-weight: 600;
     margin: 0 0 10px;
     color: #fff;
-     line-height: 1.2;
+    line-height: 1.2;
     letter-spacing: -.3px;
     animation: whyTitleIn .5s ease-out both
 }
@@ -41179,8 +41179,7 @@ ul.why-collect {
         filter 0.35s ease;
 }
 
-.ign-home-success-stories-item:hover
-.ign-home-success-stories-photo {
+.ign-home-success-stories-item:hover .ign-home-success-stories-photo {
     transform: scale(1.06);
     filter: saturate(1.08);
 }
@@ -41881,7 +41880,7 @@ ul.why-collect {
     position: relative;
     isolation: isolate;
     width: 100%;
-    padding: 2px 24px 82px;
+    padding: 2px 24px 50px;
     background: radial-gradient(circle at 8% 12%, rgba(235, 147, 58, .075), transparent 25%), radial-gradient(circle at 95% 75%, rgba(10, 37, 64, .045), transparent 27%), #fff;
     overflow: hidden;
     font-family: inherit
@@ -43009,139 +43008,557 @@ ul.why-collect {
 
 /* Online Education Section End */
 
-.faq-section {
-    padding: 60px 20px;
-    background: #f5f6f8;
-    font-family: "Segoe UI", sans-serif;
-    justify-content: center;
-    align-content: center;
+
+/* Home Page FAQ Sections Start */
+
+.ign-home-faq-section {
+    position: relative;
+    padding: 13px 20px 70px;
+    background: #f7f9fc;
+    overflow: hidden;
 }
 
-.container-faq-section {
-    margin: auto;
+.ign-home-faq-container {
+    width: 100%;
+    max-width: 1240px;
+    padding: 0 20px;
+    margin: 0 auto;
+}
+
+.ign-home-faq-layout {
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 30px;
+    grid-template-columns: minmax(0, 1.15fr) minmax(300px, 0.85fr);
     align-items: center;
+    gap: 35px;
 }
 
-.faq-left h2 {
-    font-size: 24px;
-    font-weight: 700;
-    margin-bottom: 20px;
-    color: #0b2a4a;
+/* LEFT:FAQ CONTENT */
+.ign-home-faq-left {
+    width: 100%;
 }
 
-.faq-item {
-    background: #fff;
-    border-radius: 6px;
-    margin-bottom: 10px;
-    overflow: hidden;
-    border: 1px solid #e5e5e5;
-}
-
-.faq-question {
-    padding: 15px;
-    font-size: 16px;
-    font-weight: 700;
-    padding: 10px 20px;
-    display: flex;
-    justify-content: space-between;
+.ign-home-faq-eyebrow {
+    display: inline-flex;
     align-items: center;
-    color: #0b2a4a;
+    gap: 9px;
+    margin-bottom: 11px;
+    color: #d7791f;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.6px;
+    text-transform: uppercase;
 }
 
-.faq-answer {
-    padding: 0 15px 15px;
-    font-size: 14px;
-    color: #555;
-    display: none;
-}
-
-.faq-item.active .faq-answer {
-    display: block;
-}
-
-.faq-item.active .faq-question span {
-    content: "−";
-}
-
-.cta-card-right {
-    background: linear-gradient(135deg, #0b1d3a, #1e3a8a);
-    color: #fff;
-    padding: 30px 30px;
-    border-radius: 10px;
-    text-align: left;
-    position: relative;
-    overflow: hidden;
-}
-
-/* Right CTA */
-.cta-card {
-    display: flex;
-}
-
-.cta-card h3 {
-    font-size: 18px;
-    margin-bottom: 10px;
-    color: #fff;
-}
-
-.cta-card p {
-    font-size: 13px;
-    margin-bottom: 20px;
-    color: #d6dde9;
-}
-
-.btn {
-    display: block;
-    text-align: center;
-    padding: 10px;
-    margin-bottom: 10px;
+.ign-home-faq-eyebrow::before {
+    content: "";
+    width: 23px;
+    height: 2px;
+    background: #d7791f;
     border-radius: 5px;
-    text-decoration: none;
-    font-size: 14px;
 }
 
-.btn.primary {
-    background: #ff7a00;
-    color: #fff;
+.ign-home-faq-heading {
+    margin: 0 0 10px;
+    color: #102b49;
+    font-size: clamp(27px, 2.8vw, 36px);
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: -1px;
 }
 
-.btn.outline {
-    border: 1px solid #fff;
-    color: #fff;
-}
-
-.or {
+.ign-home-faq-heading span {
     display: block;
-    text-align: center;
-    margin: 5px 0;
-    font-size: 12px;
+    color: #d7791f;
 }
 
-.cta-card img {
+.ign-home-faq-description {
+    max-width: 610px;
+    margin: 0 0 20px;
+    color: #68788a;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* FAQ:ACCORDION LIST */
+.ign-home-faq-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.ign-home-faq-item {
     position: relative;
-    /*right: -38px;*/
-    /*top: 8px;*/
+    background: #ffffff;
+    border: 1px solid #e7ecf2;
+    border-radius: 9px;
+    overflow: hidden;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.ign-home-faq-item:hover {
+    border-color: #e5c29f;
+    box-shadow: 0 4px 14px rgba(16, 43, 73, 0.05);
+}
+
+.ign-home-faq-item.active {
+    border-color: #e7c39e;
+    box-shadow: 0 4px 15px rgba(16, 43, 73, 0.05);
+}
+
+.ign-home-faq-question {
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 13px 17px;
+    border: 0;
+    background: transparent;
+    color: #102b49;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.45;
+    text-align: left;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.ign-home-faq-question:hover {
+    color: #d7791f;
+}
+
+.ign-home-faq-question:focus-visible {
+    outline: 2px solid #d7791f;
+    outline-offset: -4px;
+    border-radius: 8px;
+}
+
+.ign-home-faq-icon {
+    display: flex;
+    flex: 0 0 25px;
+    width: 25px;
+    height: 25px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #f3f6fa;
+    color: #102b49;
+    font-size: 17px;
+    font-weight: 500;
+    line-height: 1;
+    transition: all 0.3s ease;
+}
+
+.ign-home-faq-item.active .ign-home-faq-icon {
+    background: #d7791f;
+    color: #ffffff;
+}
+
+/* Accordion animation */
+.ign-home-faq-answer {
+    display: grid;
+    grid-template-rows: 0fr;
+    transition: grid-template-rows 0.35s ease;
+}
+
+.ign-home-faq-item.active .ign-home-faq-answer {
+    grid-template-rows: 1fr;
+}
+
+.ign-home-faq-answer-inner {
+    min-height: 0;
+    overflow: hidden;
+    padding: 0 17px;
+    color: #68788a;
+    font-size: 13px;
+    line-height: 1.6;
+    transition: padding 0.3s ease;
+}
+
+.ign-home-faq-item.active .ign-home-faq-answer-inner {
+    padding: 0 17px 13px;
+}
+
+/* BOTTOM:CONTACT LINK */
+.ign-home-faq-bottom {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 7px;
+    margin-top: 18px;
+    color: #68788a;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.ign-home-faq-contact {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    color: #d7791f;
+    font-weight: 700;
+    text-decoration: none;
+    transition: color 0.3s ease, gap 0.3s ease;
+}
+
+.ign-home-faq-contact:hover {
+    gap: 10px;
+    color: #102b49;
+}
+
+.ign-home-faq-contact span {
+    font-size: 17px;
+    line-height: 1;
+}
+
+/* RIGHT:CTA CARD */
+.ign-home-faq-right {
+    width: 100%;
+}
+
+.ign-home-faq-cta {
+    position: relative;
+    isolation: isolate;
+    padding: 23px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 13px;
+    background: #102b49;
+    box-shadow: 0 12px 32px rgba(16, 43, 73, 0.12);
+    overflow: hidden;
+}
+
+/* Decorative background */
+.ign-home-faq-cta-decoration {
+    position: absolute;
+    z-index: -1;
+    top: -90px;
+    right: -85px;
     width: 210px;
+    height: 210px;
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    border-radius: 50%;
+    pointer-events: none;
 }
 
-/* Responsive */
-@media (max-width: 992px) {
-    .container {
+.ign-home-faq-cta-decoration::before,
+.ign-home-faq-cta-decoration::after {
+    position: absolute;
+    content: "";
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    border-radius: 50%;
+}
+
+.ign-home-faq-cta-decoration::before {
+    inset: 20px;
+}
+
+.ign-home-faq-cta-decoration::after {
+    inset: 42px;
+}
+
+/* CTA label */
+.ign-home-faq-cta-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 9px;
+    color: #f0b36f;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+.ign-home-faq-cta-label::before {
+    content: "";
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #e9933b;
+}
+
+/* CTA heading */
+.ign-home-faq-cta h3 {
+    max-width: 390px;
+    margin: 0 0 9px;
+    color: #ffffff;
+    font-size: 24px;
+    font-weight: 750;
+    line-height: 1.25;
+    letter-spacing: -0.4px;
+}
+
+.ign-home-faq-cta p {
+    margin: 0 0 14px;
+    color: #c5d1de;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+/* CTA IMAGE */
+.ign-home-faq-cta-image {
+    width: 100%;
+    height: 125px;
+    margin: 0 0 14px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 9px;
+    background: #eaf0f6;
+    overflow: hidden;
+}
+
+.ign-home-faq-cta-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 45%;
+    transition: transform 0.4s ease;
+}
+
+.ign-home-faq-cta:hover .ign-home-faq-cta-image img {
+    transform: scale(1.04);
+}
+
+/* CTA BUTTONS */
+.ign-home-faq-cta-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.ign-home-faq-apply-btn,
+.ign-home-faq-counsellor-btn {
+    display: inline-flex;
+    min-height: 40px;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 9px 13px;
+    border: 1px solid transparent;
+    border-radius: 7px;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1.3;
+    text-align: center;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.ign-home-faq-apply-btn {
+    background: #e9933b;
+    color: #102b49;
+}
+
+.ign-home-faq-apply-btn:hover {
+    background: #ffffff;
+    color: #102b49;
+    transform: translateY(-2px);
+}
+
+.ign-home-faq-apply-btn span {
+    font-size: 16px;
+    line-height: 1;
+}
+
+.ign-home-faq-counsellor-btn {
+    border-color: rgba(255, 255, 255, 0.35);
+    background: transparent;
+    color: #ffffff;
+}
+
+.ign-home-faq-counsellor-btn:hover {
+    border-color: #ffffff;
+    background: #ffffff;
+    color: #102b49;
+    transform: translateY(-2px);
+}
+
+/* CTA FOOTER */
+.ign-home-faq-cta-footer {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 14px;
+    margin-top: 14px;
+    padding-top: 11px;
+    border-top: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.ign-home-faq-cta-footer span {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    color: #c5d1de;
+    font-size: 10px;
+    font-weight: 500;
+}
+
+.ign-home-faq-cta-footer span::before {
+    content: "✓";
+    display: inline-flex;
+    width: 16px;
+    height: 16px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: rgba(233, 147, 59, 0.16);
+    color: #f0b36f;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+/* RESPONSIVE:TABLET */
+@media (max-width:991px) {
+    .ign-home-faq-section {
+        padding: 45px 0;
+    }
+
+    .ign-home-faq-layout {
         grid-template-columns: 1fr;
+        gap: 25px;
     }
 
-    .cta-card {
-        text-align: center;
+    .ign-home-faq-description {
+        max-width: 700px;
     }
 
-    .cta-card img {
-        position: static;
-        margin-top: 15px;
+    .ign-home-faq-right {
+        max-width: 600px;
     }
 }
+
+/* RESPONSIVE:MOBILE */
+@media (max-width:575px) {
+    .ign-home-faq-section {
+        padding: 4px 0 29px;
+    }
+
+    .ign-home-faq-container {
+        padding: 0 15px;
+    }
+
+    .ign-home-faq-layout {
+        gap: 24px;
+    }
+
+    .ign-home-faq-eyebrow {
+        margin-bottom: 10px;
+        font-size: 10px;
+        letter-spacing: 1.3px;
+    }
+
+    .ign-home-faq-heading {
+        margin-bottom: 9px;
+        font-size: 27px;
+        letter-spacing: -0.7px;
+    }
+
+    .ign-home-faq-description {
+        margin-bottom: 17px;
+        font-size: 13px;
+        line-height: 1.6;
+    }
+
+    .ign-home-faq-list {
+        gap: 8px;
+    }
+
+    .ign-home-faq-question {
+        gap: 10px;
+        padding: 12px 13px;
+        font-size: 13px;
+    }
+
+    .ign-home-faq-icon {
+        flex-basis: 24px;
+        width: 24px;
+        height: 24px;
+        font-size: 16px;
+    }
+
+    .ign-home-faq-answer-inner {
+        padding-right: 13px;
+        padding-left: 13px;
+        font-size: 12px;
+        line-height: 1.6;
+    }
+
+    .ign-home-faq-item.active .ign-home-faq-answer-inner {
+        padding: 0 13px 12px;
+    }
+
+    .ign-home-faq-bottom {
+        margin-top: 15px;
+        font-size: 12px;
+    }
+
+    .ign-home-faq-cta {
+        padding: 19px 16px;
+        border-radius: 11px;
+    }
+
+    .ign-home-faq-cta-label {
+        margin-bottom: 8px;
+        font-size: 9px;
+    }
+
+    .ign-home-faq-cta h3 {
+        margin-bottom: 8px;
+        font-size: 21px;
+    }
+
+    .ign-home-faq-cta p {
+        margin-bottom: 12px;
+        font-size: 12px;
+    }
+
+    .ign-home-faq-cta-image {
+        height: 115px;
+        margin-bottom: 12px;
+    }
+
+    .ign-home-faq-cta-actions {
+        flex-direction: row;
+        gap: 7px;
+    }
+
+    .ign-home-faq-apply-btn,
+    .ign-home-faq-counsellor-btn {
+        flex: 1;
+        min-height: 39px;
+        padding: 8px 7px;
+        font-size: 11px;
+    }
+
+    .ign-home-faq-cta-footer {
+        gap: 8px 12px;
+        margin-top: 12px;
+        padding-top: 10px;
+    }
+
+    .ign-home-faq-cta-footer span {
+        font-size: 9px;
+    }
+}
+
+/* ACCESSIBILITY:REDUCED MOTION */
+@media (prefers-reduced-motion:reduce) {
+
+    .ign-home-faq-section *,
+    .ign-home-faq-section *::before,
+    .ign-home-faq-section *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+    }
+}
+
+
+/* Home Page FAQ Sections End  */
+
 
 .tp-event-inner-content-ul {
     padding: 0 20px;

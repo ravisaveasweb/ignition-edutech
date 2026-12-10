@@ -86,8 +86,23 @@ document.addEventListener('DOMContentLoaded', function () {
             const track = slider.querySelector('.ign-univ-directory-slider-track');
             if (!track) return;
 
-            const cards = track.querySelectorAll('.ign-univ-directory-card');
+            // const cards = track.querySelectorAll('.ign-univ-directory-card');
+            // let visibleCount = 0;
+
+            // added
+            // Hide all duplicate cloned cards during search.
+            track.querySelectorAll('.ign-univ-directory-card-clone').forEach(function (clone) {
+                clone.classList.add('ign-univ-directory-search-hidden');
+            });
+
+            // Search only original university cards.
+            const cards = track.querySelectorAll(
+                '.ign-univ-directory-card:not(.ign-univ-directory-card-clone)'
+            );
+
             let visibleCount = 0;
+
+            // added
 
             cards.forEach(function (card) {
                 const cardText = card.textContent.toLowerCase();

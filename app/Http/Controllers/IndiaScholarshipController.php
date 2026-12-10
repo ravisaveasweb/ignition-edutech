@@ -4,6 +4,8 @@ namespace App\Http\Controllers;
 
 use App\Models\IndiaScholarshipDataset;
 use Illuminate\Http\Request;
+use App\Models\ApplicationMasterData;
+
 
 class IndiaScholarshipController extends Controller
 {
@@ -16,6 +18,9 @@ class IndiaScholarshipController extends Controller
             'exservice_men', 'india',
         ];
 
+          $courses = $this->getActiveCourses();
+
+       
         // Build the main scholarship query
         $query = IndiaScholarshipDataset::query();
 
@@ -91,7 +96,16 @@ class IndiaScholarshipController extends Controller
             'scholarships',
             'filters',
             'selectedScholarship',
-            'eligibilityRecords'
+            'eligibilityRecords' , 'courses'
         ));
+    }
+
+
+    private function getActiveCourses()
+    {
+        return ApplicationMasterData::where('type', 'course')
+            ->where('status', 1)
+            ->orderBy('name')
+            ->pluck('name');
     }
 }

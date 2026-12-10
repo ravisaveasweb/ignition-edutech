@@ -427,7 +427,7 @@
             </div>
 
             <div class="sa-header-actions">
-                <a href="{{ route('study-abroad.reviews.index') }}" class="sa-review">
+                <a href="{{ route('study-abroad.reviews.create') }}" class="sa-review">
                     ✎ Write a Review
                 </a>
                 <a href="#" class="si-counselling-link ign-enquiry-popup-trigger"
@@ -904,6 +904,13 @@
                         <i class="bi bi-laptop"></i>
                     </span>
                     Online university
+                </a>
+
+                  <a href="{{ route('study-india.india-scholarships.index') }}#ign-univ-directory-online ">
+                    <span>
+                        <i class="bi bi-laptop"></i>
+                    </span>
+                  Scholarships In India
                 </a>
 
                 <a href="{{ route('success-stories.index') }}">

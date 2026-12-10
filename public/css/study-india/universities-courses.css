@@ -963,3 +963,12 @@
 }
 
 /* CTA SECTION START END */
+
+
+
+
+/* Hide duplicate cards while searching */
+.ign-univ-directory-slider-track.ign-univ-directory-search-active
+.ign-univ-directory-card-clone {
+    display: none !important;
+}

@@ -17710,7 +17710,7 @@ class  WorldUniversityRankingSeeder extends Seeder
         ],
             [
                 'rank_2026' => '609',
-                'previous_rank' => '741-750',
+                'previous_rank' => '741',
                 'institution_name' => 'Universiti Malaysia Pahang Al-Sultan Abdullah (UMPSA)',
                 'country' => 'Malaysia',
                 'region' => 'Asia',
@@ -17797,7 +17797,7 @@ class  WorldUniversityRankingSeeder extends Seeder
         ],
             [
                 'rank_2026' => '613',
-                'previous_rank' => '661-670',
+                'previous_rank' => '660',
                 'institution_name' => 'City University of New York',
                 'country' => 'United States of America',
                 'region' => 'Americas',
@@ -17826,7 +17826,7 @@ class  WorldUniversityRankingSeeder extends Seeder
         ],
             [
                 'rank_2026' => '613',
-                'previous_rank' => '661-670',
+                'previous_rank' => '662',
                 'institution_name' => 'International Islamic University Malaysia (IIUM)',
                 'country' => 'Malaysia',
                 'region' => 'Asia',
@@ -17884,7 +17884,7 @@ class  WorldUniversityRankingSeeder extends Seeder
         ],
             [
                 'rank_2026' => '613',
-                'previous_rank' => '661-670',
+                'previous_rank' => '663',
                 'institution_name' => 'University of Plymouth',
                 'country' => 'United Kingdom',
                 'region' => 'Europe',
@@ -17913,7 +17913,7 @@ class  WorldUniversityRankingSeeder extends Seeder
         ],
             [
                 'rank_2026' => '618',
-                'previous_rank' => '611-620',
+                'previous_rank' => '614',
                 'institution_name' => 'Christian-Albrechts-Universität zu Kiel',
                 'country' => 'Germany',
                 'region' => 'Europe',
@@ -18290,7 +18290,7 @@ class  WorldUniversityRankingSeeder extends Seeder
         ],
             [
                 'rank_2026' => '628',
-                'previous_rank' => '661-670',
+                'previous_rank' => '663',
                 'institution_name' => 'National Chung Hsing University',
                 'country' => 'Taiwan',
                 'region' => 'Asia',
@@ -18348,7 +18348,7 @@ class  WorldUniversityRankingSeeder extends Seeder
         ],
             [
                 'rank_2026' => '628',
-                'previous_rank' => '601-610',
+                'previous_rank' => '666',
                 'institution_name' => 'University of Crete',
                 'country' => 'Greece',
                 'region' => 'Europe',
@@ -18377,7 +18377,7 @@ class  WorldUniversityRankingSeeder extends Seeder
         ],
             [
                 'rank_2026' => '628',
-                'previous_rank' => '601-610',
+                'previous_rank' => '667',
                 'institution_name' => 'University of South Carolina',
                 'country' => 'United States of America',
                 'region' => 'Americas',
@@ -18435,7 +18435,7 @@ class  WorldUniversityRankingSeeder extends Seeder
         ],
             [
                 'rank_2026' => '635',
-                'previous_rank' => '601-610',
+                'previous_rank' => '668',
                 'institution_name' => 'Universität des Saarlandes',
                 'country' => 'Germany',
                 'region' => 'Europe',
@@ -18696,7 +18696,7 @@ class  WorldUniversityRankingSeeder extends Seeder
         ],
             [
                 'rank_2026' => '643',
-                'previous_rank' => '661-670',
+                'previous_rank' => '669',
                 'institution_name' => 'Libera Universita\' di Bolzano',
                 'country' => 'Italy',
                 'region' => 'Europe',
@@ -18725,7 +18725,7 @@ class  WorldUniversityRankingSeeder extends Seeder
         ],
             [
                 'rank_2026' => '643',
-                'previous_rank' => '601-610',
+                'previous_rank' => '682',
                 'institution_name' => 'Manchester Metropolitan University',
                 'country' => 'United Kingdom',
                 'region' => 'Europe',
@@ -18754,7 +18754,7 @@ class  WorldUniversityRankingSeeder extends Seeder
         ],
             [
                 'rank_2026' => '643',
-                'previous_rank' => '661-670',
+                'previous_rank' => '684',
                 'institution_name' => 'University of Manitoba',
                 'country' => 'Canada',
                 'region' => 'Americas',
@@ -18870,7 +18870,7 @@ class  WorldUniversityRankingSeeder extends Seeder
         ],
             [
                 'rank_2026' => '650',
-                'previous_rank' => '601-610',
+                'previous_rank' => '678',
                 'institution_name' => 'Paris Lodron University of Salzburg',
                 'country' => 'Austria',
                 'region' => 'Europe',
@@ -18899,7 +18899,7 @@ class  WorldUniversityRankingSeeder extends Seeder
         ],
             [
                 'rank_2026' => '650',
-                'previous_rank' => '661-670',
+                'previous_rank' => '641',
                 'institution_name' => 'Universidad de la República (UdelaR)',
                 'country' => 'Uruguay',
                 'region' => 'Americas',
@@ -18928,7 +18928,7 @@ class  WorldUniversityRankingSeeder extends Seeder
         ],
             [
                 'rank_2026' => '650',
-                'previous_rank' => '691-700',
+                'previous_rank' => '691',
                 'institution_name' => 'University of Brescia',
                 'country' => 'Italy',
                 'region' => 'Europe',
@@ -19160,7 +19160,7 @@ class  WorldUniversityRankingSeeder extends Seeder
         ],
             [
                 'rank_2026' => '660',
-                'previous_rank' => '601-610',
+                'previous_rank' => '601',
                 'institution_name' => 'Ca\' Foscari University of Venice',
                 'country' => 'Italy',
                 'region' => 'Europe',
@@ -19189,7 +19189,7 @@ class  WorldUniversityRankingSeeder extends Seeder
         ],
             [
                 'rank_2026' => '660',
-                'previous_rank' => '601-610',
+                'previous_rank' => '605',
                 'institution_name' => 'Kingston University, London',
                 'country' => 'United Kingdom',
                 'region' => 'Europe',
@@ -19218,7 +19218,7 @@ class  WorldUniversityRankingSeeder extends Seeder
         ],
             [
                 'rank_2026' => '660',
-                'previous_rank' => '661-670',
+                'previous_rank' => '662',
                 'institution_name' => 'Memorial University of Newfoundland',
                 'country' => 'Canada',
                 'region' => 'Americas',
@@ -19479,7 +19479,7 @@ class  WorldUniversityRankingSeeder extends Seeder
         ],
             [
                 'rank_2026' => '668',
-                'previous_rank' => '651-660',
+                'previous_rank' => '655',
                 'institution_name' => 'Palacký University in Olomouc',
                 'country' => 'Czechia',
                 'region' => 'Europe',
@@ -19711,7 +19711,7 @@ class  WorldUniversityRankingSeeder extends Seeder
         ],
             [
                 'rank_2026' => '680',
-                'previous_rank' => '651-660',
+                'previous_rank' => '651',
                 'institution_name' => 'HUFS - Hankuk (Korea) University of Foreign Studies',
                 'country' => 'Republic of Korea',
                 'region' => 'Asia',
@@ -19827,7 +19827,7 @@ class  WorldUniversityRankingSeeder extends Seeder
         ],
             [
                 'rank_2026' => '684',
-                'previous_rank' => '661-670',
+                'previous_rank' => '661',
                 'institution_name' => 'Comenius University Bratislava',
                 'country' => 'Slovakia',
                 'region' => 'Europe',
@@ -20001,7 +20001,7 @@ class  WorldUniversityRankingSeeder extends Seeder
         ],
             [
                 'rank_2026' => '688',
-                'previous_rank' => '731-740',
+                'previous_rank' => '731',
                 'institution_name' => 'Université Côte d’Azur',
                 'country' => 'France',
                 'region' => 'Europe',
@@ -20030,7 +20030,7 @@ class  WorldUniversityRankingSeeder extends Seeder
         ],
             [
                 'rank_2026' => '691',
-                'previous_rank' => '611-620',
+                'previous_rank' => '611',
                 'institution_name' => 'Eastern Mediterranean University',
                 'country' => 'Northern Cyprus',
                 'region' => 'Asia',
@@ -20059,7 +20059,7 @@ class  WorldUniversityRankingSeeder extends Seeder
         ],
             [
                 'rank_2026' => '691',
-                'previous_rank' => '691-700',
+                'previous_rank' => '691',
                 'institution_name' => 'Universidade Federal do Rio Grande Do Sul',
                 'country' => 'Brazil',
                 'region' => 'Americas',
@@ -20088,7 +20088,7 @@ class  WorldUniversityRankingSeeder extends Seeder
         ],
             [
                 'rank_2026' => '691',
-                'previous_rank' => '741-750',
+                'previous_rank' => '741',
                 'institution_name' => 'Universität Regensburg',
                 'country' => 'Germany',
                 'region' => 'Europe',
@@ -20117,7 +20117,7 @@ class  WorldUniversityRankingSeeder extends Seeder
         ],
             [
                 'rank_2026' => '691',
-                'previous_rank' => '791-800',
+                'previous_rank' => '791',
                 'institution_name' => 'Vellore Institute of Technology (VIT), Vellore, India',
                 'country' => 'India',
                 'region' => 'Asia',
@@ -20146,7 +20146,7 @@ class  WorldUniversityRankingSeeder extends Seeder
         ],
             [
                 'rank_2026' => '695',
-                'previous_rank' => '601-610',
+                'previous_rank' => '601',
                 'institution_name' => 'Rensselaer Polytechnic Institute',
                 'country' => 'United States of America',
                 'region' => 'Americas',
@@ -20291,7 +20291,7 @@ class  WorldUniversityRankingSeeder extends Seeder
         ],
             [
                 'rank_2026' => '697',
-                'previous_rank' => '661-670',
+                'previous_rank' => '661',
                 'institution_name' => 'Tokyo Medical and Dental University',
                 'country' => 'Japan',
                 'region' => 'Asia',
@@ -20349,7 +20349,7 @@ class  WorldUniversityRankingSeeder extends Seeder
         ],
             [
                 'rank_2026' => '697',
-                'previous_rank' => '611-620',
+                'previous_rank' => '611',
                 'institution_name' => 'University of Klagenfurt',
                 'country' => 'Austria',
                 'region' => 'Europe',
@@ -20523,7 +20523,7 @@ class  WorldUniversityRankingSeeder extends Seeder
         ],
             [
                 'rank_2026' => '706',
-                'previous_rank' => '691-700',
+                'previous_rank' => '691',
                 'institution_name' => 'Shiraz University',
                 'country' => 'Iran (Islamic Republic of)',
                 'region' => 'Asia',
@@ -20552,7 +20552,7 @@ class  WorldUniversityRankingSeeder extends Seeder
         ],
             [
                 'rank_2026' => '706',
-                'previous_rank' => '691-700',
+                'previous_rank' => '691',
                 'institution_name' => 'Universidad Panamericana (UP)',
                 'country' => 'Mexico',
                 'region' => 'Americas',
@@ -20581,7 +20581,7 @@ class  WorldUniversityRankingSeeder extends Seeder
         ],
             [
                 'rank_2026' => '706',
-                'previous_rank' => '741-750',
+                'previous_rank' => '741',
                 'institution_name' => 'University of Central Florida',
                 'country' => 'United States of America',
                 'region' => 'Americas',
@@ -20610,7 +20610,7 @@ class  WorldUniversityRankingSeeder extends Seeder
         ],
             [
                 'rank_2026' => '706',
-                'previous_rank' => '651-660',
+                'previous_rank' => '651',
                 'institution_name' => 'University of Zagreb',
                 'country' => 'Croatia',
                 'region' => 'Europe',
@@ -20755,7 +20755,7 @@ class  WorldUniversityRankingSeeder extends Seeder
         ],
             [
                 'rank_2026' => '721',
-                'previous_rank' => '661-670',
+                'previous_rank' => '670',
                 'institution_name' => 'ISCTE - Instituto Universitario de Lisboa',
                 'country' => 'Portugal',
                 'region' => 'Europe',
@@ -20813,7 +20813,7 @@ class  WorldUniversityRankingSeeder extends Seeder
         ],
             [
                 'rank_2026' => '721',
-                'previous_rank' => '751-760',
+                'previous_rank' => '751',
                 'institution_name' => 'Technische Universität Braunschweig',
                 'country' => 'Germany',
                 'region' => 'Europe',
@@ -20871,7 +20871,7 @@ class  WorldUniversityRankingSeeder extends Seeder
         ],
             [
                 'rank_2026' => '721',
-                'previous_rank' => '601-610',
+                'previous_rank' => '601',
                 'institution_name' => 'Universität Hohenheim',
                 'country' => 'Germany',
                 'region' => 'Europe',
@@ -21016,7 +21016,7 @@ class  WorldUniversityRankingSeeder extends Seeder
         ],
             [
                 'rank_2026' => '722',
-                'previous_rank' => '691-700',
+                'previous_rank' => '691',
                 'institution_name' => 'Pakistan Institute of Engineering and Applied Sciences (PIEAS)',
                 'country' => 'Pakistan',
                 'region' => 'Asia',
@@ -21190,7 +21190,7 @@ class  WorldUniversityRankingSeeder extends Seeder
         ],
             [
                 'rank_2026' => '722',
-                'previous_rank' => '741-750',
+                'previous_rank' => '741',
                 'institution_name' => 'UWE Bristol (University of the West of England)',
                 'country' => 'United Kingdom',
                 'region' => 'Europe',
@@ -21218,7 +21218,7 @@ class  WorldUniversityRankingSeeder extends Seeder
                 'overall_score' => null
         ],
             [
-                'rank_2026' => '731-740',
+                'rank_2026' => '731',
                 'previous_rank' => '629',
                 'institution_name' => 'Auezov South Kazakhstan State University (SKSU)',
                 'country' => 'Kazakhstan',
@@ -21247,7 +21247,7 @@ class  WorldUniversityRankingSeeder extends Seeder
                 'overall_score' => null
         ],
             [
-                'rank_2026' => '731-740',
+                'rank_2026' => '731',
                 'previous_rank' => '634',
                 'institution_name' => 'Far Eastern Federal University',
                 'country' => 'Russian Federation',
@@ -21276,7 +21276,7 @@ class  WorldUniversityRankingSeeder extends Seeder
                 'overall_score' => null
         ],
             [
-                'rank_2026' => '731-740',
+                'rank_2026' => '731',
                 'previous_rank' => '706',
                 'institution_name' => 'National Institute of Technology Tiruchirappalli',
                 'country' => 'India',
@@ -21305,7 +21305,7 @@ class  WorldUniversityRankingSeeder extends Seeder
                 'overall_score' => null
         ],
             [
-                'rank_2026' => '731-740',
+                'rank_2026' => '731',
                 'previous_rank' => '689',
                 'institution_name' => 'Princess Nourah bint Abdulrahman University',
                 'country' => 'Saudi Arabia',
@@ -21334,7 +21334,7 @@ class  WorldUniversityRankingSeeder extends Seeder
                 'overall_score' => null
         ],
             [
-                'rank_2026' => '731-740',
+                'rank_2026' => '731',
                 'previous_rank' => null,
                 'institution_name' => 'SEGi University',
                 'country' => 'Malaysia',
@@ -21363,8 +21363,8 @@ class  WorldUniversityRankingSeeder extends Seeder
                 'overall_score' => null
         ],
             [
-                'rank_2026' => '731-740',
-                'previous_rank' => '661-670',
+                'rank_2026' => '731',
+                'previous_rank' => '661',
                 'institution_name' => 'Sofia University "St. Kliment Ohridski"',
                 'country' => 'Bulgaria',
                 'region' => 'Europe',
@@ -21392,7 +21392,7 @@ class  WorldUniversityRankingSeeder extends Seeder
                 'overall_score' => null
         ],
             [
-                'rank_2026' => '731-740',
+                'rank_2026' => '731',
                 'previous_rank' => '785',
                 'institution_name' => 'Texas Tech University',
                 'country' => 'United States of America',
@@ -21421,8 +21421,8 @@ class  WorldUniversityRankingSeeder extends Seeder
                 'overall_score' => null
         ],
             [
-                'rank_2026' => '731-740',
-                'previous_rank' => '691-700',
+                'rank_2026' => '731',
+                'previous_rank' => '691',
                 'institution_name' => 'Universidad Central de Venezuela - UCV',
                 'country' => 'Venezuela (Bolivarian Republic of)',
                 'region' => 'Americas',
@@ -21450,8 +21450,8 @@ class  WorldUniversityRankingSeeder extends Seeder
                 'overall_score' => null
         ],
             [
-                'rank_2026' => '731-740',
-                'previous_rank' => '771-780',
+                'rank_2026' => '731',
+                'previous_rank' => '771',
                 'institution_name' => 'Université de Tunis El Manar',
                 'country' => 'Tunisia',
                 'region' => 'Africa',
@@ -21479,7 +21479,7 @@ class  WorldUniversityRankingSeeder extends Seeder
                 'overall_score' => null
         ],
             [
-                'rank_2026' => '731-740',
+                'rank_2026' => '731',
                 'previous_rank' => '867',
                 'institution_name' => 'Yildiz Technical University',
                 'country' => 'Türkiye',
@@ -21508,8 +21508,8 @@ class  WorldUniversityRankingSeeder extends Seeder
                 'overall_score' => null
         ],
             [
-                'rank_2026' => '741-750',
-                'previous_rank' => '661-670',
+                'rank_2026' => '741',
+                'previous_rank' => '661',
                 'institution_name' => 'Aberystwyth University',
                 'country' => 'United Kingdom',
                 'region' => 'Europe',
@@ -21537,7 +21537,7 @@ class  WorldUniversityRankingSeeder extends Seeder
                 'overall_score' => null
         ],
             [
-                'rank_2026' => '741-750',
+                'rank_2026' => '741',
                 'previous_rank' => '759',
                 'institution_name' => 'Adam Mickiewicz University',
                 'country' => 'Poland',
@@ -21566,7 +21566,7 @@ class  WorldUniversityRankingSeeder extends Seeder
                 'overall_score' => null
         ],
             [
-                'rank_2026' => '741-750',
+                'rank_2026' => '741',
                 'previous_rank' => '722',
                 'institution_name' => 'Brandeis University',
                 'country' => 'United States of America',
@@ -21595,8 +21595,8 @@ class  WorldUniversityRankingSeeder extends Seeder
                 'overall_score' => null
         ],
             [
-                'rank_2026' => '741-750',
-                'previous_rank' => '751-760',
+                'rank_2026' => '741',
+                'previous_rank' => '751',
                 'institution_name' => 'Kaunas University of Technology',
                 'country' => 'Lithuania',
                 'region' => 'Europe',
@@ -21624,7 +21624,7 @@ class  WorldUniversityRankingSeeder extends Seeder
                 'overall_score' => null
         ],
             [
-                'rank_2026' => '741-750',
+                'rank_2026' => '741',
                 'previous_rank' => '721',
                 'institution_name' => 'Plekhanov Russian University of Economics',
                 'country' => 'Russian Federation',
@@ -21653,7 +21653,7 @@ class  WorldUniversityRankingSeeder extends Seeder
                 'overall_score' => null
         ],
             [
-                'rank_2026' => '741-750',
+                'rank_2026' => '741',
                 'previous_rank' => '867',
                 'institution_name' => 'Shahid Beheshti University (SBU)',
                 'country' => 'Iran (Islamic Republic of)',
@@ -21682,7 +21682,7 @@ class  WorldUniversityRankingSeeder extends Seeder
                 'overall_score' => null
         ],
             [
-                'rank_2026' => '741-750',
+                'rank_2026' => '741',
                 'previous_rank' => '843',
                 'institution_name' => 'Syracuse University',
                 'country' => 'United States of America',
@@ -21711,7 +21711,7 @@ class  WorldUniversityRankingSeeder extends Seeder
                 'overall_score' => null
         ],
             [
-                'rank_2026' => '741-750',
+                'rank_2026' => '741',
                 'previous_rank' => '843',
                 'institution_name' => 'The Catholic University of Korea',
                 'country' => 'Republic of Korea',
@@ -21740,7 +21740,7 @@ class  WorldUniversityRankingSeeder extends Seeder
                 'overall_score' => null
         ],
             [
-                'rank_2026' => '741-750',
+                'rank_2026' => '741',
                 'previous_rank' => '843',
                 'institution_name' => 'University of Baghdad',
                 'country' => 'Iraq',
@@ -21772,8 +21772,8 @@ class  WorldUniversityRankingSeeder extends Seeder
 
         DB::table('world_university_rankings')->insert([
             [
-                'rank_2026' => '741-750',
-                'previous_rank' => '751-760',
+                'rank_2026' => '741',
+                'previous_rank' => '751',
                 'institution_name' => 'University of Malta',
                 'country' => 'Malta',
                 'region' => 'Europe',
@@ -21801,8 +21801,8 @@ class  WorldUniversityRankingSeeder extends Seeder
                 'overall_score' => null
         ],
             [
-                'rank_2026' => '741-750',
-                'previous_rank' => '751-760',
+                'rank_2026' => '741',
+                'previous_rank' => '751',
                 'institution_name' => 'University of Messina',
                 'country' => 'Italy',
                 'region' => 'Europe',
@@ -21830,8 +21830,8 @@ class  WorldUniversityRankingSeeder extends Seeder
                 'overall_score' => null
         ],
             [
-                'rank_2026' => '741-750',
-                'previous_rank' => '771-780',
+                'rank_2026' => '741',
+                'previous_rank' => '771',
                 'institution_name' => 'University of Pecs',
                 'country' => 'Hungary',
                 'region' => 'Europe',
@@ -21859,8 +21859,8 @@ class  WorldUniversityRankingSeeder extends Seeder
                 'overall_score' => null
         ],
             [
-                'rank_2026' => '741-750',
-                'previous_rank' => '741-750',
+                'rank_2026' => '741',
+                'previous_rank' => '741',
                 'institution_name' => 'Victoria University',
                 'country' => 'Australia',
                 'region' => 'Oceania',
@@ -21888,8 +21888,8 @@ class  WorldUniversityRankingSeeder extends Seeder
                 'overall_score' => null
         ],
             [
-                'rank_2026' => '741-750',
-                'previous_rank' => '741-750',
+                'rank_2026' => '741',
+                'previous_rank' => '741',
                 'institution_name' => 'Vytautas Magnus University',
                 'country' => 'Lithuania',
                 'region' => 'Europe',
@@ -21917,7 +21917,7 @@ class  WorldUniversityRankingSeeder extends Seeder
                 'overall_score' => null
         ],
             [
-                'rank_2026' => '751-760',
+                'rank_2026' => '751',
                 'previous_rank' => '670',
                 'institution_name' => 'Martin-Luther-Universität Halle-Wittenberg',
                 'country' => 'Germany',
@@ -21946,7 +21946,7 @@ class  WorldUniversityRankingSeeder extends Seeder
                 'overall_score' => null
         ],
             [
-                'rank_2026' => '751-760',
+                'rank_2026' => '751',
                 'previous_rank' => '843',
                 'institution_name' => 'Université de Lorraine',
                 'country' => 'France',
@@ -21975,8 +21975,8 @@ class  WorldUniversityRankingSeeder extends Seeder
                 'overall_score' => null
         ],
             [
-                'rank_2026' => '751-760',
-                'previous_rank' => '791-800',
+                'rank_2026' => '751',
+                'previous_rank' => '791',
                 'institution_name' => 'University of New Mexico',
                 'country' => 'United States of America',
                 'region' => 'Americas',
@@ -22004,7 +22004,7 @@ class  WorldUniversityRankingSeeder extends Seeder
                 'overall_score' => null
         ],
             [
-                'rank_2026' => '751-760',
+                'rank_2026' => '751',
                 'previous_rank' => '843',
                 'institution_name' => 'University of Oregon',
                 'country' => 'United States of America',
@@ -22033,7 +22033,7 @@ class  WorldUniversityRankingSeeder extends Seeder
                 'overall_score' => null
         ],
             [
-                'rank_2026' => '751-760',
+                'rank_2026' => '751',
                 'previous_rank' => '722',
                 'institution_name' => 'University of Trieste',
                 'country' => 'Italy',
@@ -22266,7 +22266,7 @@ class  WorldUniversityRankingSeeder extends Seeder
         ],
             [
                 'rank_2026' => '759',
-                'previous_rank' => '791-800',
+                'previous_rank' => '791',
                 'institution_name' => 'New Jersey Institute of Technology (NJIT)',
                 'country' => 'United States of America',
                 'region' => 'Americas',
@@ -22324,7 +22324,7 @@ class  WorldUniversityRankingSeeder extends Seeder
         ],
             [
                 'rank_2026' => '759',
-                'previous_rank' => '731-740',
+                'previous_rank' => '731',
                 'institution_name' => 'University of Belgrade',
                 'country' => 'Serbia',
                 'region' => 'Europe',
@@ -22439,8 +22439,8 @@ class  WorldUniversityRankingSeeder extends Seeder
                 'overall_score' => null
         ],
             [
-                'rank_2026' => '771-780',
-                'previous_rank' => '771-780',
+                'rank_2026' => '773',
+                'previous_rank' => '771',
                 'institution_name' => 'Holy Spirit University of Kaslik',
                 'country' => 'Lebanon',
                 'region' => 'Asia',
@@ -22468,7 +22468,7 @@ class  WorldUniversityRankingSeeder extends Seeder
                 'overall_score' => null
         ],
             [
-                'rank_2026' => '771-780',
+                'rank_2026' => '772',
                 'previous_rank' => '843',
                 'institution_name' => 'Philipps-Universität Marburg',
                 'country' => 'Germany',
@@ -22497,8 +22497,8 @@ class  WorldUniversityRankingSeeder extends Seeder
                 'overall_score' => null
         ],
             [
-                'rank_2026' => '771-780',
-                'previous_rank' => '731-740',
+                'rank_2026' => '771',
+                'previous_rank' => '731',
                 'institution_name' => 'Rovira i Virgili University',
                 'country' => 'Spain',
                 'region' => 'Europe',
@@ -22526,7 +22526,7 @@ class  WorldUniversityRankingSeeder extends Seeder
                 'overall_score' => null
         ],
             [
-                'rank_2026' => '771-780',
+                'rank_2026' => '773',
                 'previous_rank' => '843',
                 'institution_name' => 'Rutgers University - Newark',
                 'country' => 'United States of America',
@@ -22555,7 +22555,7 @@ class  WorldUniversityRankingSeeder extends Seeder
                 'overall_score' => null
         ],
             [
-                'rank_2026' => '771-780',
+                'rank_2026' => '774',
                 'previous_rank' => '867',
                 'institution_name' => 'Thapar Institute of Engineering & Technology',
                 'country' => 'India',
@@ -22584,7 +22584,7 @@ class  WorldUniversityRankingSeeder extends Seeder
                 'overall_score' => null
         ],
             [
-                'rank_2026' => '771-780',
+                'rank_2026' => '775',
                 'previous_rank' => '629',
                 'institution_name' => 'Universidad de Palermo',
                 'country' => 'Argentina',
@@ -22613,8 +22613,8 @@ class  WorldUniversityRankingSeeder extends Seeder
                 'overall_score' => null
         ],
             [
-                'rank_2026' => '771-780',
-                'previous_rank' => '751-760',
+                'rank_2026' => '776',
+                'previous_rank' => '751',
                 'institution_name' => 'University of Calcutta',
                 'country' => 'India',
                 'region' => 'Asia',
@@ -22642,7 +22642,7 @@ class  WorldUniversityRankingSeeder extends Seeder
                 'overall_score' => null
         ],
             [
-                'rank_2026' => '771-780',
+                'rank_2026' => '777',
                 'previous_rank' => '843',
                 'institution_name' => 'University of Maynooth',
                 'country' => 'Ireland',
@@ -22701,7 +22701,7 @@ class  WorldUniversityRankingSeeder extends Seeder
         ],
             [
                 'rank_2026' => '785',
-                'previous_rank' => '741-750',
+                'previous_rank' => '741',
                 'institution_name' => 'Carleton University',
                 'country' => 'Canada',
                 'region' => 'Americas',
@@ -22875,7 +22875,7 @@ class  WorldUniversityRankingSeeder extends Seeder
         ],
             [
                 'rank_2026' => '785',
-                'previous_rank' => '791-800',
+                'previous_rank' => '791',
                 'institution_name' => 'Universidad de Antioquia',
                 'country' => 'Colombia',
                 'region' => 'Americas',
@@ -22904,7 +22904,7 @@ class  WorldUniversityRankingSeeder extends Seeder
         ],
             [
                 'rank_2026' => '785',
-                'previous_rank' => '771-780',
+                'previous_rank' => '771',
                 'institution_name' => 'Universidad del Rosario',
                 'country' => 'Colombia',
                 'region' => 'Americas',
@@ -22962,7 +22962,7 @@ class  WorldUniversityRankingSeeder extends Seeder
         ],
             [
                 'rank_2026' => '785',
-                'previous_rank' => '791-800',
+                'previous_rank' => '791',
                 'institution_name' => 'University of Kentucky',
                 'country' => 'United States of America',
                 'region' => 'Americas',
@@ -23020,7 +23020,7 @@ class  WorldUniversityRankingSeeder extends Seeder
         ],
             [
                 'rank_2026' => '785',
-                'previous_rank' => '741-750',
+                'previous_rank' => '741',
                 'institution_name' => 'V.N. Karazin Kharkiv National University',
                 'country' => 'Ukraine',
                 'region' => 'Europe',
@@ -23049,7 +23049,7 @@ class  WorldUniversityRankingSeeder extends Seeder
         ],
             [
                 'rank_2026' => '785',
-                'previous_rank' => '791-800',
+                'previous_rank' => '791',
                 'institution_name' => 'Wayne State University',
                 'country' => 'United States of America',
                 'region' => 'Americas',
@@ -23077,7 +23077,7 @@ class  WorldUniversityRankingSeeder extends Seeder
                 'overall_score' => null
         ],
             [
-                'rank_2026' => '791-800',
+                'rank_2026' => '791',
                 'previous_rank' => '867',
                 'institution_name' => 'Applied Science Private University - Jordan',
                 'country' => 'Jordan',
@@ -23106,7 +23106,7 @@ class  WorldUniversityRankingSeeder extends Seeder
                 'overall_score' => null
         ],
             [
-                'rank_2026' => '791-800',
+                'rank_2026' => '791',
                 'previous_rank' => '843',
                 'institution_name' => 'Beijing University of Technology',
                 'country' => 'China (Mainland)',
@@ -23135,8 +23135,8 @@ class  WorldUniversityRankingSeeder extends Seeder
                 'overall_score' => null
         ],
             [
-                'rank_2026' => '791-800',
-                'previous_rank' => '771-780',
+                'rank_2026' => '791',
+                'previous_rank' => '771',
                 'institution_name' => 'Chiba University',
                 'country' => 'Japan',
                 'region' => 'Asia',
@@ -23164,7 +23164,7 @@ class  WorldUniversityRankingSeeder extends Seeder
                 'overall_score' => null
         ],
             [
-                'rank_2026' => '791-800',
+                'rank_2026' => '791',
                 'previous_rank' => '722',
                 'institution_name' => 'Lanzhou University',
                 'country' => 'China (Mainland)',
@@ -23193,8 +23193,8 @@ class  WorldUniversityRankingSeeder extends Seeder
                 'overall_score' => null
         ],
             [
-                'rank_2026' => '791-800',
-                'previous_rank' => '691-700',
+                'rank_2026' => '791',
+                'previous_rank' => '691',
                 'institution_name' => 'Norwegian University of Life Sciences (UMB)',
                 'country' => 'Norway',
                 'region' => 'Europe',
@@ -23222,7 +23222,7 @@ class  WorldUniversityRankingSeeder extends Seeder
                 'overall_score' => null
         ],
             [
-                'rank_2026' => '791-800',
+                'rank_2026' => '791',
                 'previous_rank' => '843',
                 'institution_name' => 'Pontificia Universidad Católica de Valparaíso',
                 'country' => 'Chile',
@@ -23251,7 +23251,7 @@ class  WorldUniversityRankingSeeder extends Seeder
                 'overall_score' => null
         ],
             [
-                'rank_2026' => '791-800',
+                'rank_2026' => '791',
                 'previous_rank' => '843',
                 'institution_name' => 'Universiti Tunku Abdul Rahman (UTAR)',
                 'country' => 'Malaysia',
@@ -23280,8 +23280,8 @@ class  WorldUniversityRankingSeeder extends Seeder
                 'overall_score' => null
         ],
             [
-                'rank_2026' => '791-800',
-                'previous_rank' => '741-750',
+                'rank_2026' => '791',
+                'previous_rank' => '741',
                 'institution_name' => 'Wake Forest University',
                 'country' => 'United States of America',
                 'region' => 'Americas',
@@ -23368,7 +23368,7 @@ class  WorldUniversityRankingSeeder extends Seeder
         ],
             [
                 'rank_2026' => '843',
-                'previous_rank' => '791-800',
+                'previous_rank' => '791',
                 'institution_name' => 'Alfaisal University',
                 'country' => 'Saudi Arabia',
                 'region' => 'Asia',
@@ -23426,7 +23426,7 @@ class  WorldUniversityRankingSeeder extends Seeder
         ],
             [
                 'rank_2026' => '843',
-                'previous_rank' => '771-780',
+                'previous_rank' => '771',
                 'institution_name' => 'Bournemouth University',
                 'country' => 'United Kingdom',
                 'region' => 'Europe',
@@ -23600,7 +23600,7 @@ class  WorldUniversityRankingSeeder extends Seeder
         ],
             [
                 'rank_2026' => '843',
-                'previous_rank' => '751-760',
+                'previous_rank' => '751',
                 'institution_name' => 'Instituto Tecnológico Autonomo de México (ITAM)',
                 'country' => 'Mexico',
                 'region' => 'Americas',
@@ -23629,7 +23629,7 @@ class  WorldUniversityRankingSeeder extends Seeder
         ],
             [
                 'rank_2026' => '843',
-                'previous_rank' => '791-800',
+                'previous_rank' => '791',
                 'institution_name' => 'Keele University',
                 'country' => 'United Kingdom',
                 'region' => 'Europe',
@@ -23919,7 +23919,7 @@ class  WorldUniversityRankingSeeder extends Seeder
         ],
             [
                 'rank_2026' => '843',
-                'previous_rank' => '751-760',
+                'previous_rank' => '751',
                 'institution_name' => 'Tokyo University of Science (RIKADAI)',
                 'country' => 'Japan',
                 'region' => 'Asia',
@@ -23948,7 +23948,7 @@ class  WorldUniversityRankingSeeder extends Seeder
         ],
             [
                 'rank_2026' => '843',
-                'previous_rank' => '691-700',
+                'previous_rank' => '691',
                 'institution_name' => 'Universidad de la Habana',
                 'country' => 'Cuba',
                 'region' => 'Americas',
@@ -23977,7 +23977,7 @@ class  WorldUniversityRankingSeeder extends Seeder
         ],
             [
                 'rank_2026' => '843',
-                'previous_rank' => '741-750',
+                'previous_rank' => '741',
                 'institution_name' => 'Universidad de Montevideo',
                 'country' => 'Uruguay',
                 'region' => 'Americas',
@@ -24035,7 +24035,7 @@ class  WorldUniversityRankingSeeder extends Seeder
         ],
             [
                 'rank_2026' => '843',
-                'previous_rank' => '751-760',
+                'previous_rank' => '751',
                 'institution_name' => 'Universidade de Brasilia (UnB)',
                 'country' => 'Brazil',
                 'region' => 'Americas',
@@ -24151,7 +24151,7 @@ class  WorldUniversityRankingSeeder extends Seeder
         ],
             [
                 'rank_2026' => '843',
-                'previous_rank' => '751-760',
+                'previous_rank' => '751',
                 'institution_name' => 'Universita\' Politecnica delle Marche - UNIVPM',
                 'country' => 'Italy',
                 'region' => 'Europe',
@@ -24325,7 +24325,7 @@ class  WorldUniversityRankingSeeder extends Seeder
         ],
             [
                 'rank_2026' => '843',
-                'previous_rank' => '751-760',
+                'previous_rank' => '751',
                 'institution_name' => 'University of Engineering & Technology (UET) Lahore',
                 'country' => 'Pakistan',
                 'region' => 'Asia',
@@ -24354,7 +24354,7 @@ class  WorldUniversityRankingSeeder extends Seeder
         ],
             [
                 'rank_2026' => '843',
-                'previous_rank' => '691-700',
+                'previous_rank' => '691',
                 'institution_name' => 'University of Greenwich',
                 'country' => 'United Kingdom',
                 'region' => 'Europe',
@@ -24499,7 +24499,7 @@ class  WorldUniversityRankingSeeder extends Seeder
         ],
             [
                 'rank_2026' => '843',
-                'previous_rank' => '771-780',
+                'previous_rank' => '771',
                 'institution_name' => 'University of Maryland, Baltimore County',
                 'country' => 'United States of America',
                 'region' => 'Americas',
@@ -24615,7 +24615,7 @@ class  WorldUniversityRankingSeeder extends Seeder
         ],
             [
                 'rank_2026' => '843',
-                'previous_rank' => '741-750',
+                'previous_rank' => '741',
                 'institution_name' => 'University of Westminster',
                 'country' => 'United Kingdom',
                 'region' => 'Europe',
@@ -24731,7 +24731,7 @@ class  WorldUniversityRankingSeeder extends Seeder
         ],
             [
                 'rank_2026' => '867',
-                'previous_rank' => '771-780',
+                'previous_rank' => '771',
                 'institution_name' => 'Addis Ababa University',
                 'country' => 'Ethiopia',
                 'region' => 'Africa',
@@ -24760,7 +24760,7 @@ class  WorldUniversityRankingSeeder extends Seeder
         ],
             [
                 'rank_2026' => '867',
-                'previous_rank' => '741-750',
+                'previous_rank' => '741',
                 'institution_name' => 'Altai State University',
                 'country' => 'Russian Federation',
                 'region' => 'Europe',
@@ -25021,7 +25021,7 @@ class  WorldUniversityRankingSeeder extends Seeder
         ],
             [
                 'rank_2026' => '867',
-                'previous_rank' => '771-780',
+                'previous_rank' => '771',
                 'institution_name' => 'China University of Geosciences',
                 'country' => 'China (Mainland)',
                 'region' => 'Asia',
@@ -25195,7 +25195,7 @@ class  WorldUniversityRankingSeeder extends Seeder
         ],
             [
                 'rank_2026' => '867',
-                'previous_rank' => '791-800',
+                'previous_rank' => '791',
                 'institution_name' => 'I.M. Sechenov First Moscow State Medical University',
                 'country' => 'Russian Federation',
                 'region' => 'Europe',
@@ -26065,7 +26065,7 @@ class  WorldUniversityRankingSeeder extends Seeder
         ],
             [
                 'rank_2026' => '867',
-                'previous_rank' => '771-780',
+                'previous_rank' => '771',
                 'institution_name' => 'Verona University',
                 'country' => 'Italy',
                 'region' => 'Europe',
@@ -26326,7 +26326,7 @@ class  WorldUniversityRankingSeeder extends Seeder
         ],
             [
                 'rank_2026' => '906',
-                'previous_rank' => '771-780',
+                'previous_rank' => '771',
                 'institution_name' => 'Colegio de México',
                 'country' => 'Mexico',
                 'region' => 'Americas',
@@ -26964,7 +26964,7 @@ class  WorldUniversityRankingSeeder extends Seeder
         ],
             [
                 'rank_2026' => '906',
-                'previous_rank' => '741-750',
+                'previous_rank' => '741',
                 'institution_name' => 'Universidad Católica Andrés Bello - UCAB',
                 'country' => 'Venezuela (Bolivarian Republic of)',
                 'region' => 'Americas',
@@ -28037,7 +28037,7 @@ class  WorldUniversityRankingSeeder extends Seeder
         ],
             [
                 'rank_2026' => '960',
-                'previous_rank' => '791-800',
+                'previous_rank' => '791',
                 'institution_name' => 'Ivane Javakhishvili Tbilisi State University',
                 'country' => 'Georgia',
                 'region' => 'Asia',

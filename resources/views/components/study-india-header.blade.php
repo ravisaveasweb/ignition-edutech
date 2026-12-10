@@ -86,9 +86,9 @@
     <link rel="stylesheet" href="{{ asset('css/study-india-header.css') }}">
     <link rel="stylesheet" href="{{ asset('css/entrance-exam.css') }}" />
     <link rel="stylesheet" href="{{ asset('css/study-india-auth.css?v=3') }}">
-        <link rel="stylesheet" href="{{ asset('css/success-stories.css') }}?v=1">
+    <link rel="stylesheet" href="{{ asset('css/success-stories.css') }}?v=1">
 
-     <link rel="stylesheet" href="{{ asset('css/new-footer.css') }}?v=1">
+    <link rel="stylesheet" href="{{ asset('css/new-footer.css') }}?v=1">
 
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 
@@ -198,7 +198,7 @@
 
             {{-- Header Actions --}}
             <div class="si-header-actions">
-                <a href="{{ route('study-india.reviews.index') }}" class="si-review-link">
+                <a href="{{ route('study-india.reviews.create') }}" class="si-review-link">
                     <i class="bi bi-pencil-square"></i>
                     Write a Review
                 </a>
@@ -235,7 +235,7 @@
             <div class="si-uni-scroll-wrapper">
                 <div class="si-uni-scroll-track">
 
-                    <a href="{{ route('nmims-distance-education-online-degree-programs') }}"
+                    {{-- <a href="{{ route('nmims-distance-education-online-degree-programs') }}"
                         class="si-uni-item">NMIMS CDOE</a>
                     <a href="{{ route('vit-online-degree-courses') }}" class="si-uni-item">VIT Online</a>
                     <a href="{{ route('amity-university-online-ug-pg-courses') }}" class="si-uni-item">Amity
@@ -252,6 +252,7 @@
                     <a href="{{ route('bennett-university') }}" class="si-uni-item">Bennett University</a>
 
                     <!-- Duplicate for seamless loop -->
+
                     <a href="{{ route('nmims-distance-education-online-degree-programs') }}"
                         class="si-uni-item">NMIMS CDOE</a>
                     <a href="{{ route('vit-online-degree-courses') }}" class="si-uni-item">VIT Online</a>
@@ -266,7 +267,84 @@
                     <a href="{{ route('gla-university-online') }}" class="si-uni-item">GLA University Online</a>
                     <a href="{{ route('university-of-massachusetts-global-online') }}" class="si-uni-item">UMass
                         Global Online</a>
-                    <a href="{{ route('bennett-university') }}" class="si-uni-item">Bennett University</a>
+                    <a href="{{ route('bennett-university') }}" class="si-uni-item">Bennett University</a> --}}
+
+
+
+                    <a href="{{ route('common-universities.show', ['slug' => 'nmims']) }}" class="si-uni-item">NMIMS
+                        CDOE</a>
+
+                    <a href="{{ route('common-universities.show', ['slug' => 'vit-online']) }}"
+                        class="si-uni-item">VIT Online</a>
+
+                    <a href="{{ route('common-universities.show', ['slug' => 'amity-online']) }}"
+                        class="si-uni-item">Amity University Online</a>
+
+                    <a href="{{ route('common-universities.show', ['slug' => 'manipal-online-course']) }}"
+                        class="si-uni-item">Manipal Online</a>
+
+                    <a href="{{ route('common-universities.show', ['slug' => 'sikkim-manipal-university-online']) }}"
+                        class="si-uni-item">Sikkim Manipal University</a>
+
+                    <a href="{{ route('common-universities.show', ['slug' => 'dpu-col']) }}" class="si-uni-item">DY
+                        Patil Pune</a>
+
+                    <a href="{{ route('common-universities.show', ['slug' => 'jain-university']) }}"
+                        class="si-uni-item">Jain Online</a>
+
+                    <a href="{{ route('common-universities.show', ['slug' => 'nld-online']) }}"
+                        class="si-uni-item">N.L Dalmia Online</a>
+
+                    <a href="{{ route('common-universities.show', ['slug' => 'vgu-online']) }}"
+                        class="si-uni-item">VGU Online</a>
+
+                    <a href="{{ route('common-universities.show', ['slug' => 'gla-online']) }}"
+                        class="si-uni-item">GLA University Online</a>
+
+                    <a href="{{ route('common-universities.show', ['slug' => 'umass-online']) }}"
+                        class="si-uni-item">UMass Global Online</a>
+
+                    <a href="{{ route('common-universities.show', ['slug' => 'bennett-university-online']) }}"
+                        class="si-uni-item">Bennett University</a>
+
+
+                    <!-- Duplicate for seamless loop -->
+
+                    <a href="{{ route('common-universities.show', ['slug' => 'nmims']) }}" class="si-uni-item">NMIMS
+                        CDOE</a>
+
+                    <a href="{{ route('common-universities.show', ['slug' => 'vit-online']) }}"
+                        class="si-uni-item">VIT Online</a>
+
+                    <a href="{{ route('common-universities.show', ['slug' => 'amity-online']) }}"
+                        class="si-uni-item">Amity University Online</a>
+
+                    <a href="{{ route('common-universities.show', ['slug' => 'manipal-online-course']) }}"
+                        class="si-uni-item">Manipal Online</a>
+
+                    <a href="{{ route('common-universities.show', ['slug' => 'sikkim-manipal-university-online']) }}"
+                        class="si-uni-item">Sikkim Manipal University</a>
+
+                    <a href="{{ route('common-universities.show', ['slug' => 'dpu-col']) }}" class="si-uni-item">DY
+                        Patil Pune</a>
+
+                    <a href="{{ route('common-universities.show', ['slug' => 'jain-university']) }}"
+                        class="si-uni-item">Jain Online</a>
+
+                    <a href="{{ route('common-universities.show', ['slug' => 'nld-online']) }}"
+                        class="si-uni-item">N.L Dalmia Online</a>
+
+                    <a href="{{ route('common-universities.show', ['slug' => 'vgu-online']) }}"
+                        class="si-uni-item">VGU Online</a>
+
+                    <a href="{{ route('common-universities.show', ['slug' => 'gla-online']) }}"
+                        class="si-uni-item">GLA University Online</a>
+
+                    <a href="{{ route('common-universities.show', ['slug' => 'umass-online']) }}"
+                        class="si-uni-item">UMass Global Online</a>
+
+                    <a href="{{ route('common-universities.show', ['slug' => 'bennett-university-online']) }}"
+                        class="si-uni-item">Bennett University</a>
 
                 </div>
             </div>
@@ -591,11 +669,18 @@
                     Online university
                 </a>
 
-                 <a href="{{ route('success-stories.index') }}">
+                <a href="{{ route('study-india.india-scholarships.index') }}#ign-univ-directory-online ">
                     <span>
-                       <i class="bi bi-trophy"></i>
+                        <i class="bi bi-laptop"></i>
                     </span>
-                   Success Stories
+                    Scholarships In India
+                </a>
+
+                <a href="{{ route('success-stories.index') }}">
+                    <span>
+                        <i class="bi bi-trophy"></i>
+                    </span>
+                    Success Stories
                 </a>
 
                 <a href="{{ route('college-news.index', ['section' => 'study-india']) }}">
@@ -648,11 +733,11 @@
                     College News
                 </a>
 
-                 <a href="{{ route('success-stories.index') }}">
+                <a href="{{ route('success-stories.index') }}">
                     <span>
-                       <i class="bi bi-trophy"></i>
+                        <i class="bi bi-trophy"></i>
                     </span>
-                   Success Stories
+                    Success Stories
                 </a>
 
                 <a href="{{ route('study-abroad.reviews.index') }}#viewReviewForAbroad">
@@ -662,16 +747,16 @@
                     Read College Reviews
                 </a>
 
-                  <a href="{{ route('study-abroad.global-scholarships') }}">
+                <a href="{{ route('study-abroad.global-scholarships') }}">
                     <span>
-                      <i class="bi bi-patch-check"></i>
+                        <i class="bi bi-patch-check"></i>
                     </span>
-                     Global Scholarships
+                    Global Scholarships
                 </a>
 
-                 <a href="{{ route('study-abroad.visa-process') }}">
+                <a href="{{ route('study-abroad.visa-process') }}">
                     <span>
-                       <i class="bi bi-passport"></i>
+                        <i class="bi bi-passport"></i>
                     </span>
                     Visa Process
                 </a>

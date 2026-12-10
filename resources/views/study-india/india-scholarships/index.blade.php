@@ -112,7 +112,8 @@
                     <h2>Find the Right Scholarship for You</h2>
                     <p>Confused about scholarship eligibility? Get expert guidance to explore the right opportunities
                         for your education.</p>
-                    <a href="{{ url('/contact') }}" class="india-scholarship-counselling-button">Get Free Counselling <i
+                    <a href="#" class="india-scholarship-counselling-button ign-enquiry-popup-trigger"
+                        data-source="India Scholarships - Online Education">Get Free Counselling <i
                             class="fas fa-arrow-right"></i></a>
                     <span class="india-scholarship-counselling-note"><i class="fas fa-check-circle"></i> Take the next
                         step towards your bright future</span>
@@ -293,9 +294,12 @@
                                     </table>
                                 </div>
 
+
                                 {{-- Eligibility Pagination --}}
                                 @if ($eligibilityRecords->hasPages())
-                                    <div class="india-scholarship-pagination">{{ $eligibilityRecords->links() }}</div>
+                                    <div class="isp-pagination">
+                                        {{ $eligibilityRecords->withQueryString()->links('vendor.pagination.india-scholarships') }}
+                                    </div>
                                 @endif
                             @else
                                 <div class="india-scholarship-empty">
@@ -355,7 +359,11 @@
                         </div>
 
                         {{-- Scholarship Pagination --}}
-                        <div class="india-scholarship-pagination">{{ $scholarships->links() }}</div>
+                        @if ($scholarships->hasPages())
+                            <div class="isp-pagination">
+                                {{ $scholarships->withQueryString()->links('vendor.pagination.india-scholarships') }}
+                            </div>
+                        @endif
                     @endif
                 </div>
             </div>
@@ -432,6 +440,8 @@
     </section>
 
 </div>
+
+<x-university-enquiry-popup :courses="$courses ?? []" />
 
 <script src="{{ asset('js/study-india/india-scholarships.js?v=5') }}"></script>
 

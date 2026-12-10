@@ -4,6 +4,8 @@ namespace App\Providers;
 
 use Illuminate\Support\ServiceProvider;
 use Illuminate\Pagination\Paginator;
+use Illuminate\Support\Facades\Mail;
+
 
 
 class AppServiceProvider extends ServiceProvider
@@ -23,6 +25,17 @@ class AppServiceProvider extends ServiceProvider
     {
         
             Paginator::useBootstrapFive();
+
+             // START: SMTP SSL Certificate Configuration
+        $streamOptions = config('mail.mailers.smtp.stream', []);
+
+        if (!empty($streamOptions)) {
+            Mail::mailer('smtp')
+                ->getSymfonyTransport()
+                ->getStream()
+                ->setStreamOptions($streamOptions);
+        }
+        // END: SMTP SSL Certificate Configuration
 
     }
 }

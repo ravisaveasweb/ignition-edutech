@@ -15,64 +15,71 @@
         [
             'name' => 'NMIMS CDOE',
             'short' => 'NMIMS',
-            'img' => 'img/campus/nimims-university.jpg',
-            'description' => 'Online Degree ProgramsOnline Degree ProgramNMIMS Distance Education Online Degree Programs
-',
-            'route' => 'nmims-distance-education-online-degree-programs',
+            'img' => 'img/campus/new-hd-images/nmims_hd.png',
+            'description' => 'Online Degree ProgramsOnline Degree ProgramNMIMS Distance Education Online Degree Programs',
+            'route' => 'common-universities.show',
+            'slug' => 'nmims',
         ],
 
         [
             'name' => 'Amity University Online',
             'short' => 'AMITY',
-            'img' => 'img/campus/amity-university.jpg',
+            'img' => 'img/campus/new-hd-images/amity_hd.png',
             'description' => 'Amity University Online UG Courses and PG Programs',
-            'route' => 'amity-university-online-ug-pg-courses',
+            'route' => 'common-universities.show',
+            'slug' => 'amity-online'
         ],
         [
             'name' => 'Manipal Online',
             'short' => 'MANIPAL',
-            'img' => 'img/campus/manipal-university.jpg',
+            'img' => 'img/campus/new-hd-images/manipal_hd.png',
             'description' =>
                 'Build your next qualification with a Manipal Online learning path that works around your life',
-            'route' => 'manipal-online',
+            'route' => 'common-universities.show',
+            'slug' => 'manipal-online-course',
         ],
 
         [
             'name' => 'Jain Online',
             'short' => 'JAIN',
-            'img' => 'img/campus/jain-university-online.jpg',
+            'img' => 'img/campus/new-hd-images/jain_hd.png',
             'description' =>
                 'Accelerate your career with a top-tier online degree built for the digital global economy.',
-            'route' => 'jain-online',
+            'route' => 'common-universities.show',
+            'slug' => 'jain-university',
         ],
         [
             'name' => 'N.L. Dalmia Online',
             'short' => 'NLD',
-            'img' => 'img/campus/nldalmia-online.jpg',
+            'img' => 'img/campus/new-hd-images/dalmia.png',
             'description' =>
                 'Master next-generation competencies with university degrees built for ambitious digital-era careers',
-            'route' => 'nldalmia-online',
+            'route' => 'common-universities.show',
+            'slug' => 'nld-online',
         ],
         [
             'name' => 'Vivekananda Global University',
             'short' => 'VGU',
-            'img' => 'img/campus/onlinevgu-university.jpg',
+            'img' => 'img/campus/new-hd-images/vgu_hd.png',
             'description' => 'Unlock Your Potential with UGC Entitled Online Degrees',
-            'route' => 'vivekananda-global-university-online',
+            'route' => 'common-universities.show',
+            'slug' => 'vgu-online',
         ],
         [
             'name' => 'GLA University Online',
             'short' => 'GLA',
-            'img' => 'img/campus/gla-university-online.jpg',
+            'img' => 'img/campus/new-hd-images/gla_hd.png',
             'description' => 'Master the Tech & Design Skills That Command the Market',
-            'route' => 'gla-university-online',
+             'route' => 'common-universities.show',
+            'slug' => 'gla-online',
         ],
         [
             'name' => 'University of Massachusetts Global',
             'short' => 'UMASS',
-            'img' => 'img/campus/university-of-massachusetts-global.jpg',
+            'img' => 'img/campus/new-hd-images/umaas_hd.png',
             'description' => 'Launch Your Next Career Leap with Global Degree Programs',
-            'route' => 'university-of-massachusetts-global-online',
+            'route' => 'common-universities.show',
+            'slug' => 'umass-online',
         ],
     ];
 
@@ -80,25 +87,28 @@
         [
             'name' => 'Vellore Institute of Technology',
             'short' => 'VIT',
-            'img' => 'img/campus/VIT-chennai-university.jpg',
+            'img' => 'img/campus/new-hd-images/vit_hd.png',
             'description' => 'VIT Online Learning Programs, UGC Approved VIT Online Degree Courses',
-            'route' => 'vit-online-degree-courses',
+            'route' => 'common-universities.show',
+            'slug' => 'vit-online',
         ],
 
         [
             'name' => 'Sikkim Manipal University',
             'short' => 'SMU',
-            'img' => 'img/campus/sikkim-manipal-university.jpg',
+            'img' => 'img/campus/new-hd-images/sikkim_hd.png',
             'description' => 'Choose a credible online degree path backed by SMU long-standing academic identity',
-            'route' => 'smu',
+            'route' => 'common-universities.show',
+            'slug' => 'sikkim-manipal-university-online',
         ],
 
         [
             'name' => 'DY Patil Pune',
             'short' => 'DY PATIL',
-            'img' => 'img/campus/DPU-pune-university.jpg',
+            'img' => 'img/campus/new-hd-images/dypatil_hd.png',
             'description' => 'Present DPU-COL as a career-forward digital campus for ambitious professionals.',
-            'route' => 'dr-d-y-patil-pune',
+            'route' => 'common-universities.show',
+            'slug' => 'dpu-col',
         ],
         [
             'name' => 'Bennett University',
@@ -106,7 +116,8 @@
             'img' => 'img/campus/bennett-university.jpg',
             'description' =>
                 'Master next-generation competencies with university degrees built for ambitious digital-era careers',
-            'route' => 'bennett-university',
+           'route' => 'common-universities.show',
+            'slug' => 'bennett-university-online',
         ],
     ];
 @endphp
@@ -194,7 +205,7 @@
                         <article class="ign-univ-directory-card" data-ign-univ-directory-card
                             data-university-name="{{ strtolower($university['name']) }}">
 
-                            <a href="{{ route($university['route']) }}" class="ign-univ-directory-card-link"
+                            <a href="{{ route($university['route'], ['slug' => $university['slug']]) }}" class="ign-univ-directory-card-link"
                                 aria-label="Explore {{ $university['name'] }}">
 
                                 <div class="ign-univ-directory-card-logo">
@@ -223,7 +234,7 @@
                     @foreach ($ignUnivDirectoryOnline as $university)
                         <article class="ign-univ-directory-card ign-univ-directory-card-clone" aria-hidden="true">
 
-                            <a href="{{ route($university['route']) }}" tabindex="-1"
+                            <a href="{{ route($university['route'], ['slug' => $university['slug']]) }}" tabindex="-1"
                                 class="ign-univ-directory-card-link">
 
                                 <div class="ign-univ-directory-card-logo">
@@ -286,7 +297,7 @@
                         <article class="ign-univ-directory-card" data-ign-univ-directory-card
                             data-university-name="{{ strtolower($university['name']) }}">
 
-                            <a href="{{ route($university['route']) }}" class="ign-univ-directory-card-link"
+                            <a href="{{ route($university['route'], ['slug' => $university['slug']]) }}" class="ign-univ-directory-card-link"
                                 aria-label="Explore {{ $university['name'] }}">
 
                                 <div class="ign-univ-directory-card-logo ">
@@ -316,7 +327,7 @@
                     @foreach ($ignUnivDirectoryOffline as $university)
                         <article class="ign-univ-directory-card ign-univ-directory-card-clone" aria-hidden="true">
 
-                            <a href="{{ route($university['route']) }}" tabindex="-1"
+                            <a href="{{ route($university['route'], ['slug' => $university['slug']]) }}" tabindex="-1"
                                 class="ign-univ-directory-card-link">
 
                                 <div class="ign-univ-directory-card-logo ">

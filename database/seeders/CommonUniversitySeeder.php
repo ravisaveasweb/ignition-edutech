@@ -5381,7 +5381,7 @@ TEXT,
                 ['slug' => 'umass-online'],
                 [
                     'name' => 'University of Massachusetts Global',
-                    'logo' => 'img/brand/gla-university_logo.png',
+                    'logo' => 'img/brand/university-of-massachusetts.png',
                     'hero_image' => 'img/campus/new-hd-images/umaas_hd.png',
                     'about_image' => 'img/campus/new-hd-images/umaas_hd.png',
                     'education_type' => 'Online Education',

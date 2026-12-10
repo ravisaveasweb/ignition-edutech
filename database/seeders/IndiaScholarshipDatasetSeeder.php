@@ -11,8 +11,6 @@ class IndiaScholarshipDatasetSeeder extends Seeder
     public function run(): void
     {
       
-public function run(): void
-{
     $batch = [];
     $batchSize = 1000;
     $now = now();
@@ -36,7 +34,7 @@ public function run(): void
     }
 
     $this->command?->info('Scholarship dataset imported successfully.');
-}
+
     }
 
     private function records(): \Generator

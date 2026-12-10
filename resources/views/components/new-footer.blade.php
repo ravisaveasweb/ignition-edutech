@@ -142,7 +142,8 @@
                             href="{{ route('programs.executive') }}">Executive
                             programs</a></li>
                     <li class="ignft-online-education-item-how-it-works"><a
-                            class="ignft-online-education-link-how-it-works" href="{{ route('online-learning-overview') }}">How
+                            class="ignft-online-education-link-how-it-works"
+                            href="{{ route('online-learning-overview') }}">How
                             online learning works</a></li>
                 </ul>
             </details>
@@ -170,7 +171,8 @@
                             IELTS</a></li>
                     <li class="ignft-study-abroad-item-pte"><a class="ignft-study-abroad-link-pte"
                             href="{{ route('exams.show', ['slug' => 'pte']) }}">PTE</a></li>
-                    <li class="ignft-study-abroad-item-toefl"><a  href="{{ route('exams.show', ['slug' => 'toefl']) }}">TOEFL</a></li>
+                    <li class="ignft-study-abroad-item-toefl"><a
+                            href="{{ route('exams.show', ['slug' => 'toefl']) }}">TOEFL</a></li>
                     <li class="ignft-study-abroad-item-gre"><a class="ignft-study-abroad-link-gre"
                             href="{{ route('exams.show', ['slug' => 'gre']) }}">GRE</a></li>
                     <li class="ignft-study-abroad-item-gmat"><a class="ignft-study-abroad-link-gmat"
@@ -200,7 +202,7 @@
     <div class="ignft-partners-wrap">
         <h3 class="ignft-partners-title">Online universities we work with</h3>
         <div class="ignft-partners-chips">
-            <a class="ignft-partner-chip-nmims"
+            {{-- <a class="ignft-partner-chip-nmims"
                 href="{{ route('nmims-distance-education-online-degree-programs') }}">NMIMS
                 CDOE</a>
             <a class="ignft-partner-chip-vit" href="{{ route('vit-online-degree-courses') }}">VIT
@@ -224,7 +226,57 @@
             <a class="ignft-partner-chip-umass" href="{{ route('university-of-massachusetts-global-online') }}">UMass
                 Global Online</a>
             <a class="ignft-partner-chip-bennett" href="{{ route('bennett-university') }}">Bennett
-                University</a>
+                University</a> --}}
+
+            <a class="ignft-partner-chip-nmims" href="{{ route('common-universities.show', ['slug' => 'nmims']) }}">
+                NMIMS CDOE
+            </a>
+            <a class="ignft-partner-chip-vit"
+                href="{{ route('common-universities.show', ['slug' => 'vit-online']) }}">
+                VIT Online
+            </a>
+            <a class="ignft-partner-chip-amity"
+                href="{{ route('common-universities.show', ['slug' => 'amity-online']) }}">
+                Amity University Online
+            </a>
+            <a class="ignft-partner-chip-manipal"
+                href="{{ route('common-universities.show', ['slug' => 'manipal-online-course']) }}">
+                Manipal Online
+            </a>
+            <a class="ignft-partner-chip-smu"
+                href="{{ route('common-universities.show', ['slug' => 'sikkim-manipal-university-online']) }}">
+                Sikkim Manipal University
+            </a>
+            <a class="ignft-partner-chip-dypatil"
+                href="{{ route('common-universities.show', ['slug' => 'dpu-col']) }}">
+                DY Patil Pune
+            </a>
+            <a class="ignft-partner-chip-jain"
+                href="{{ route('common-universities.show', ['slug' => 'jain-university']) }}">
+                Jain Online
+            </a>
+            <a class="ignft-partner-chip-nldalmia"
+                href="{{ route('common-universities.show', ['slug' => 'nld-online']) }}">
+                N.L Dalmia Online
+            </a>
+            <a class="ignft-partner-chip-vgu"
+                href="{{ route('common-universities.show', ['slug' => 'vgu-online']) }}">
+                VGU Online
+            </a>
+            <a class="ignft-partner-chip-gla"
+                href="{{ route('common-universities.show', ['slug' => 'gla-online']) }}">
+                GLA University Online
+            </a>
+            <a class="ignft-partner-chip-umass"
+                href="{{ route('common-universities.show', ['slug' => 'umass-online']) }}">
+                UMass Global Online
+            </a>
+            <a class="ignft-partner-chip-bennett"
+                href="{{ route('common-universities.show', ['slug' => 'bennett-university-online']) }}">
+                Bennett University
+            </a>
+
+
         </div>
     </div>
     <div class="ignft-bottom-bar">

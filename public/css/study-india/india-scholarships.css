@@ -933,86 +933,6 @@
 
 /* PAGINATION */
 
-.india-scholarship-pagination {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 100%;
-    margin: 28px 0 18px;
-}
-
-.india-scholarship-pagination nav {
-    display: flex;
-    justify-content: center;
-    width: 100%;
-}
-
-.india-scholarship-pagination nav > div:first-child {
-    display: none;
-}
-
-.india-scholarship-pagination nav > div:last-child {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: center;
-    gap: 7px;
-}
-
-.india-scholarship-pagination nav a,
-.india-scholarship-pagination nav span[aria-current="page"] > span,
-.india-scholarship-pagination nav span[aria-disabled="true"] > span {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    min-width: 38px;
-    min-height: 38px;
-    padding: 0 11px;
-    border: 1px solid var(--india-scholarship-border);
-    border-radius: 7px;
-    background: var(--india-scholarship-white);
-    color: var(--india-scholarship-navy);
-    font-size: 12px;
-    font-weight: 700;
-    text-decoration: none;
-    transition: background .2s ease, color .2s ease, border-color .2s ease;
-}
-
-.india-scholarship-pagination nav a:hover {
-    border-color: var(--india-scholarship-orange);
-    background: #fff5e9;
-    color: var(--india-scholarship-dark-orange);
-}
-
-.india-scholarship-pagination nav span[aria-current="page"] > span {
-    border-color: var(--india-scholarship-navy);
-    background: var(--india-scholarship-navy);
-    color: var(--india-scholarship-white);
-}
-
-.india-scholarship-pagination nav a[rel="prev"],
-.india-scholarship-pagination nav a[rel="next"],
-.india-scholarship-pagination nav span[aria-disabled="true"] > span {
-    min-width: 76px;
-}
-
-.india-scholarship-pagination nav span[aria-disabled="true"] > span {
-    background: #f5f7fa;
-    color: #aab3bf;
-    cursor: not-allowed;
-}
-
-.india-scholarship-pagination nav span[aria-disabled="true"]:not([aria-current]) {
-    min-width: auto;
-    padding: 0 4px;
-    border-color: transparent;
-    background: transparent;
-}
-
-.india-scholarship-pagination nav a:focus-visible {
-    outline: 3px solid rgba(235, 147, 58, .3);
-    outline-offset: 3px;
-}
 
 /* HOW TO APPLY */
 
@@ -1503,28 +1423,6 @@
         padding-left: 15px;
     }
 
-    .india-scholarship-pagination {
-        margin: 22px 0 12px;
-    }
-
-    .india-scholarship-pagination nav > div:last-child {
-        gap: 5px;
-    }
-
-    .india-scholarship-pagination nav a,
-    .india-scholarship-pagination nav span[aria-current="page"] > span,
-    .india-scholarship-pagination nav span[aria-disabled="true"] > span {
-        min-width: 34px;
-        min-height: 35px;
-        padding: 0 8px;
-        font-size: 11px;
-    }
-
-    .india-scholarship-pagination nav a[rel="prev"],
-    .india-scholarship-pagination nav a[rel="next"],
-    .india-scholarship-pagination nav span[aria-disabled="true"] > span {
-        min-width: 64px;
-    }
 }
 
 /* RESPONSIVE - SMALL MOBILE */
@@ -1550,16 +1448,6 @@
         padding: 14px;
     }
 
-    .india-scholarship-pagination nav > div:last-child {
-        gap: 3px;
-    }
-
-    .india-scholarship-pagination nav a,
-    .india-scholarship-pagination nav span[aria-current="page"] > span {
-        min-width: 31px;
-        min-height: 34px;
-        padding: 0 7px;
-    }
 }
 
 /* ACCESSIBILITY - KEYBOARD FOCUS */
@@ -1585,3 +1473,303 @@
 }
 
 
+
+
+
+/* Paginations Start here */
+
+.india-scholarship-page .isp-pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin: 38px 0 20px;
+    padding: 12px 0;
+    overflow-x: auto;
+}
+
+.india-scholarship-page .isp-pagination nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+/* Hide Laravel pagination summary */
+.india-scholarship-page .isp-pagination nav > div:first-child {
+    display: none !important;
+}
+
+/* Pagination wrapper */
+.india-scholarship-page .isp-pagination nav > div:last-child {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+/* Pagination list */
+.india-scholarship-page .isp-pagination .pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin: 0;
+    padding: 0;
+    border: none;
+    list-style: none;
+}
+
+/* Individual pagination item */
+.india-scholarship-page .isp-pagination .page-item {
+    margin: 0;
+}
+
+/* Pagination links */
+.india-scholarship-page .isp-pagination .page-link {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 43px;
+    height: 43px;
+    padding: 0 13px;
+    border: 1px solid #e4eaf1;
+    border-radius: 12px !important;
+    background: #ffffff;
+    color: #0a2540;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    box-shadow: 0 3px 10px rgba(10, 37, 64, 0.045);
+    transition: all 0.25s ease;
+}
+
+/* Hover effect */
+.india-scholarship-page .isp-pagination .page-item:not(.active):not(.disabled) .page-link:hover {
+    background: #0a2540;
+    border-color: #0a2540;
+    color: #ffffff;
+    transform: translateY(-3px);
+    box-shadow: 0 7px 16px rgba(10, 37, 64, 0.16);
+}
+
+/* Active page */
+.india-scholarship-page .isp-pagination .page-item.active .page-link {
+    background: linear-gradient(135deg, #f3a34e, #d7791f);
+    border-color: transparent;
+    color: #ffffff;
+    box-shadow: 0 5px 13px rgba(215, 121, 31, 0.28);
+    transform: translateY(-2px);
+    z-index: 1;
+}
+
+/* Disabled page */
+.india-scholarship-page .isp-pagination .page-item.disabled .page-link {
+    background: #f6f8fb;
+    border-color: #edf0f4;
+    color: #b5bfcb;
+    box-shadow: none;
+    cursor: not-allowed;
+}
+
+/* Previous and Next buttons */
+.india-scholarship-page .isp-pagination .page-item:first-child .page-link,
+.india-scholarship-page .isp-pagination .page-item:last-child .page-link {
+    min-width: 100px;
+    padding: 0 15px;
+    background: #0a2540;
+    border-color: #0a2540;
+    color: #ffffff;
+    border-radius: 12px !important;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+/* Previous and Next hover */
+.india-scholarship-page .isp-pagination .page-item:first-child:not(.disabled) .page-link:hover,
+.india-scholarship-page .isp-pagination .page-item:last-child:not(.disabled) .page-link:hover {
+    background: #eb933a;
+    border-color: #eb933a;
+    color: #ffffff;
+    transform: translateY(-3px);
+    box-shadow: 0 7px 16px rgba(235, 147, 58, 0.22);
+}
+
+/* Remove default Bootstrap focus shadow */
+.india-scholarship-page .isp-pagination .page-link:focus {
+    box-shadow: none;
+    outline: none;
+}
+
+/* Ellipsis */
+.india-scholarship-page .isp-pagination .page-item.disabled .page-link {
+    pointer-events: none;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+    .india-scholarship-page .isp-pagination {
+        margin: 28px 0 15px;
+    }
+
+    .india-scholarship-page .isp-pagination .pagination {
+        gap: 7px;
+    }
+
+    .india-scholarship-page .isp-pagination .page-link {
+        min-width: 39px;
+        height: 39px;
+        padding: 0 10px;
+        font-size: 13px;
+        border-radius: 10px !important;
+    }
+
+    .india-scholarship-page .isp-pagination .page-item:first-child .page-link,
+    .india-scholarship-page .isp-pagination .page-item:last-child .page-link {
+        min-width: 85px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+    .india-scholarship-page .isp-pagination .pagination {
+        gap: 5px;
+    }
+
+    .india-scholarship-page .isp-pagination .page-link {
+        min-width: 34px;
+        height: 35px;
+        padding: 0 8px;
+        font-size: 12px;
+        border-radius: 9px !important;
+    }
+
+    .india-scholarship-page .isp-pagination .page-item:first-child .page-link,
+    .india-scholarship-page .isp-pagination .page-item:last-child .page-link {
+        min-width: 70px;
+        padding: 0 9px;
+        font-size: 11px;
+    }
+}
+
+/* Reduced motion accessibility */
+@media (prefers-reduced-motion: reduce) {
+    .india-scholarship-page .isp-pagination .page-link {
+        transition: none;
+    }
+}
+
+
+/* SCHOLARSHIP PAGINATION - LAYOUT & FUNCTIONALITY FIX */
+
+.india-scholarship-page .isp-pagination {
+    width: 100%;
+    max-width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding: 12px 5px;
+    scrollbar-width: thin;
+}
+
+.india-scholarship-page .isp-pagination nav {
+    width: 100%;
+    min-width: 0;
+}
+
+.india-scholarship-page .isp-pagination nav > div:last-child {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.india-scholarship-page .isp-pagination .pagination {
+    display: flex;
+    flex-wrap: nowrap !important;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    width: max-content;
+    max-width: none;
+    margin: 0 auto;
+    white-space: nowrap;
+}
+
+.india-scholarship-page .isp-pagination .page-item {
+    flex: 0 0 auto;
+    margin: 0;
+}
+
+.india-scholarship-page .isp-pagination .page-link {
+    white-space: nowrap;
+}
+
+/* Previous and Next labels */
+.india-scholarship-page .isp-pagination .page-item:first-child .page-link,
+.india-scholarship-page .isp-pagination .page-item:last-child .page-link {
+    min-width: 100px;
+    gap: 6px;
+    font-size: 12px;
+}
+
+/* Replace arrow-only icons with readable labels */
+.india-scholarship-page .isp-pagination .page-item:first-child .page-link svg,
+.india-scholarship-page .isp-pagination .page-item:last-child .page-link svg {
+    display: none;
+}
+
+.india-scholarship-page .isp-pagination .page-item:first-child .page-link {
+    font-size: 0;
+}
+
+.india-scholarship-page .isp-pagination .page-item:first-child .page-link::after {
+    content: "‹ Previous";
+    font-size: 12px;
+}
+
+.india-scholarship-page .isp-pagination .page-item:last-child .page-link {
+    font-size: 0;
+}
+
+.india-scholarship-page .isp-pagination .page-item:last-child .page-link::after {
+    content: "Next ›";
+    font-size: 12px;
+}
+
+/* Mobile horizontal scrolling */
+@media (max-width: 600px) {
+    .india-scholarship-page .isp-pagination nav > div:last-child {
+        justify-content: flex-start;
+    }
+
+    .india-scholarship-page .isp-pagination .pagination {
+        margin-left: 0;
+        margin-right: 0;
+    }
+}
+
+
+   /* AJAX PAGINATION - CLEAN LOADING EFFECT */
+
+.india-scholarship-results {
+    transition: none;
+     scroll-margin-top: 110px;
+}
+
+.india-scholarship-results.is-loading {
+    opacity: 1 !important;
+    background: transparent !important;
+    pointer-events: none;
+    cursor: wait;
+}
+
+/* Keep pagination fully visible */
+.india-scholarship-results.is-loading .isp-pagination {
+    opacity: 1 !important;
+    background: transparent !important;
+}
+
+/* Paginations end here */
