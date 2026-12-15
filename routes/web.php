@@ -22,6 +22,7 @@ use App\Http\Controllers\SuccessStoryController;
 use App\Http\Controllers\EntranceExamController;
 use App\Http\Controllers\CommonUniversityController;
 use App\Http\Controllers\IndiaScholarshipController;
+use App\Http\Controllers\UniversityRecognitionController;
 
 
 
@@ -496,3 +497,13 @@ Route::get(
 Route::get('/india-scholarships', [IndiaScholarshipController::class, 'index'])
     ->name('study-india.india-scholarships.index');
 // india-scholarships End here 
+
+
+// University Recognition Start 
+
+Route::get('/university-recognition', [
+    UniversityRecognitionController::class,
+    'index'
+])->name('university-recognition.index');
+
+// University Recognition End

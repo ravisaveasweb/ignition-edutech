@@ -892,6 +892,13 @@
                     Entrance Exams
                 </a>
 
+                 <a href="{{ url('/university-recognition') }}">
+                    <span>
+                        <i class="bi bi-journal-text"></i>
+                    </span>
+                   University Recognitions
+                </a>
+
                 <a href="{{ route('study-india.universities-courses') }}">
                     <span>
                         <i class="bi bi-mortarboard"></i>

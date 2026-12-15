@@ -4,6 +4,9 @@ namespace Database\Seeders;
 
 use Illuminate\Database\Console\Seeds\WithoutModelEvents;
 use Illuminate\Database\Seeder;
+use Database\Seeders\RecognitionAuthoritySeeder;
+use Database\Seeders\UniversityRecognitionSeeder;
+
 class DatabaseSeeder extends Seeder
 {
     use WithoutModelEvents;
@@ -15,14 +18,16 @@ class DatabaseSeeder extends Seeder
     {
         $this->call([
             UserSeeder::class,
-            StateSeeder::class, 
+            StateSeeder::class,
             CitySeeder::class,
             BlogSeeder::class,
             ExamSeeder::class,
             ExamSectionSeeder::class,
             WorldUniversityRankingSeeder::class,
-             AllMiscellaneousDataSeeder::class,
-              CommonUniversitySeeder::class,
+            AllMiscellaneousDataSeeder::class,
+            CommonUniversitySeeder::class,
+            RecognitionAuthoritySeeder::class,
+            UniversityRecognitionSeeder::class,
 
         ]);
     }

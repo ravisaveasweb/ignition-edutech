@@ -86,6 +86,7 @@
     <link rel="stylesheet" href="{{ asset('css/study-india-header.css') }}">
     <link rel="stylesheet" href="{{ asset('css/entrance-exam.css') }}" />
     <link rel="stylesheet" href="{{ asset('css/study-india-auth.css?v=3') }}">
+    <link rel="stylesheet" href="{{ asset('css/ign-university-enquiry-popup.css') }}?v=1">
     <link rel="stylesheet" href="{{ asset('css/success-stories.css') }}?v=1">
 
     <link rel="stylesheet" href="{{ asset('css/new-footer.css') }}?v=1">
@@ -653,6 +654,13 @@
                         <i class="bi bi-journal-text"></i>
                     </span>
                     Entrance Exams
+                </a>
+
+                  <a href="{{ url('/university-recognition') }}">
+                    <span>
+                        <i class="bi bi-journal-text"></i>
+                    </span>
+                   University Recognitions
                 </a>
 
                 <a href="{{ route('study-india.universities-courses') }}">
