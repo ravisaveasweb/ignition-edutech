@@ -752,6 +752,10 @@
                                 <input type="text" name="search" id="globalScholarshipSearch"
                                     value="{{ request('search') }}" placeholder="Search scholarships...">
 
+                                <button type="submit" class="sgs-directory-search-btn">
+                                    Search
+                                </button>
+
                             </form>
 
                             <form method="GET" action="{{ route('study-abroad.global-scholarships') }}"
@@ -779,7 +783,8 @@
 
                                 <label for="globalScholarshipSort">SORT:</label>
 
-                                <select id="globalScholarshipSort" name="sort" onchange="this.form.submit()">
+                                <select id="globalScholarshipSort" name="sort"
+                                    onchange=" sessionStorage.setItem('sgsShouldAutoScroll', '1'); this.form.submit()">
 
                                     <option value="relevance"
                                         {{ request('sort', 'relevance') === 'relevance' ? 'selected' : '' }}>

@@ -23,6 +23,7 @@ use App\Http\Controllers\EntranceExamController;
 use App\Http\Controllers\CommonUniversityController;
 use App\Http\Controllers\IndiaScholarshipController;
 use App\Http\Controllers\UniversityRecognitionController;
+use App\Http\Controllers\IgnitionCourseController;
 
 
 
@@ -507,3 +508,13 @@ Route::get('/university-recognition', [
 ])->name('university-recognition.index');
 
 // University Recognition End
+
+
+
+// All courses listing page
+Route::get('/ignition-courses', [IgnitionCourseController::class, 'index'])
+    ->name('ignition-courses.index');
+
+// Individual course details page
+Route::get('/ignition-courses/{slug}', [IgnitionCourseController::class, 'show'])
+    ->name('ignition-courses.show');

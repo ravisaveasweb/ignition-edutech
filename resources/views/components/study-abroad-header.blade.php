@@ -71,6 +71,7 @@
     <link rel="stylesheet" href="{{ asset('css/study-india-header.css') }}">
     <link rel="stylesheet" href="{{ asset('css/ign-university-enquiry-popup.css') }}?v=1">
         <link rel="stylesheet" href="{{ asset('css/success-stories.css') }}?v=1">
+         
 
     <link rel="stylesheet" href="{{ asset('css/new-footer.css') }}?v=1">
 

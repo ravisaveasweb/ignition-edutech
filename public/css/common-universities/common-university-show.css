@@ -441,7 +441,7 @@
 
 .cu-profile-highlight-item:hover .cu-profile-highlight-icon img {
     transform: scale(1.08);
-    filter: brightness(0) invert(1)
+    /* filter: brightness(0) invert(1) */
 }
 
 .cu-profile-highlight-item strong,

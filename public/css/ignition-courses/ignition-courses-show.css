@@ -1,0 +1,2960 @@
+/* =========================================================
+   IGNITION EDUTECH | MBA COURSE PROFILE
+   File: mba-course-profile.css
+   Prefix: igmbap-
+   Design: Premium | Compact | Readable | Responsive
+   Theme: Navy + Warm Orange
+========================================================= */
+
+/* 01. ROOT & BASE */
+.igmbap-page {
+    --igmbap-navy: #0a2540;
+    --igmbap-navy-light: #153b60;
+    --igmbap-navy-soft: #edf3f8;
+    --igmbap-orange: #eb933a;
+    --igmbap-orange-dark: #d7791f;
+    --igmbap-orange-soft: #fff4e9;
+    --igmbap-text: #26374a;
+    --igmbap-muted: #687789;
+    --igmbap-border: #e4eaf0;
+    --igmbap-bg: #f6f8fb;
+    --igmbap-white: #fff;
+    --igmbap-success: #258353;
+    --igmbap-shadow: 0 6px 22px rgba(10, 37, 64, .065);
+    --igmbap-shadow-hover: 0 12px 28px rgba(10, 37, 64, .11);
+    width: 100%;
+    overflow: hidden;
+    color: var(--igmbap-text);
+    background: #fff;
+    font: 15px/1.65 "Inter", "Segoe UI", Arial, sans-serif;
+}
+
+.igmbap-page *,
+.igmbap-modal * {
+    box-sizing: border-box;
+}
+
+.igmbap-page a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.igmbap-page button,
+.igmbap-page input,
+.igmbap-page select {
+    font: inherit;
+}
+
+.igmbap-page button {
+    cursor: pointer;
+}
+
+.igmbap-page img {
+    display: block;
+    max-width: 100%;
+}
+
+.igmbap-page section[id] {
+    scroll-margin-top: 82px;
+}
+
+.igmbap-container {
+    width: min(1180px, calc(100% - 40px));
+    margin-inline: auto;
+}
+
+.igmbap-section {
+    padding: 55px 0;
+}
+
+/* 02. SECTION HEADINGS */
+.igmbap-section-heading {
+    max-width: 760px;
+    margin: 0 auto 28px;
+    text-align: center;
+}
+
+.igmbap-section-tag {
+    display: inline-block;
+    margin-bottom: 7px;
+    color: var(--igmbap-orange-dark);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.2px;
+    line-height: 1.5;
+    text-transform: uppercase;
+}
+
+.igmbap-section-heading h2 {
+    margin: 0 0 10px;
+    color: var(--igmbap-navy);
+    font-size: clamp(26px, 3vw, 34px);
+    font-weight: 800;
+    line-height: 1.25;
+    letter-spacing: -.6px;
+}
+
+.igmbap-section-heading p {
+    margin: 0;
+    color: var(--igmbap-muted);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* 03. BUTTONS */
+.igmbap-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    min-height: 44px;
+    padding: 10px 19px;
+    border: 1px solid transparent;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 750;
+    line-height: 1.4;
+    transition: .25s ease;
+}
+
+.igmbap-btn:hover {
+    transform: translateY(-2px);
+}
+
+.igmbap-btn-primary {
+    color: #fff !important;
+    background: var(--igmbap-orange);
+    border-color: var(--igmbap-orange);
+}
+
+.igmbap-btn-primary:hover {
+    color: #fff !important;
+    background: var(--igmbap-orange-dark);
+    border-color: var(--igmbap-orange-dark);
+}
+
+.igmbap-btn-outline {
+    color: #fff !important;
+    background: transparent;
+    border-color: rgba(255, 255, 255, .55);
+}
+
+.igmbap-btn-outline:hover {
+    color: var(--igmbap-navy) !important;
+    background: #fff;
+    border-color: #fff;
+}
+
+/* 04. HERO */
+.igmbap-hero {
+    position: relative;
+    padding: 32px 0 68px;
+    color: #fff;
+    background:
+        radial-gradient(circle at 85% 20%, rgba(235, 147, 58, .17), transparent 27%),
+        linear-gradient(125deg, #071c30 0%, #0a2540 58%, #153b60 100%);
+    isolation: isolate;
+}
+
+.igmbap-hero::before {
+    position: absolute;
+    z-index: -1;
+    top: 50px;
+    right: -180px;
+    width: 460px;
+    height: 460px;
+    border: 1px solid rgba(255, 255, 255, .07);
+    border-radius: 50%;
+    content: "";
+}
+
+.igmbap-hero::after {
+    position: absolute;
+    z-index: -1;
+    right: 5%;
+    bottom: 0;
+    width: 180px;
+    height: 180px;
+    background: rgba(235, 147, 58, .04);
+    border-radius: 50%;
+    content: "";
+}
+
+.igmbap-breadcrumb {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 9px;
+    margin-bottom: 26px;
+    color: rgba(255, 255, 255, .68);
+    font-size: 12px;
+}
+
+.igmbap-breadcrumb a {
+    transition: color .2s;
+}
+
+.igmbap-breadcrumb a:hover {
+    color: var(--igmbap-orange);
+}
+
+.igmbap-breadcrumb span:last-child {
+    color: #fff;
+}
+
+.igmbap-hero-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.2fr) minmax(300px, .8fr);
+    align-items: center;
+    gap: 48px;
+}
+
+.igmbap-hero-content {
+    min-width: 0;
+}
+
+.igmbap-hero-content>.igmbap-eyebrow {
+    display: inline-block;
+    margin-bottom: 12px;
+    color: var(--igmbap-orange);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+.igmbap-hero-content h1 {
+    margin: 0 0 16px;
+    color: #fff;
+    font-size: clamp(34px, 4vw, 49px);
+    font-weight: 850;
+    line-height: 1.17;
+    letter-spacing: -1.1px;
+}
+
+.igmbap-hero-content h1 span {
+    display: inline-block;
+    color: var(--igmbap-orange);
+}
+
+.igmbap-hero-content>p {
+    max-width: 660px;
+    margin: 0 0 21px;
+    color: rgba(255, 255, 255, .79);
+    font-size: 14px;
+    line-height: 1.85;
+}
+
+.igmbap-hero-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-bottom: 24px;
+}
+
+.igmbap-hero-meta span {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 7px 11px;
+    color: rgba(255, 255, 255, .93);
+    background: rgba(255, 255, 255, .09);
+    border: 1px solid rgba(255, 255, 255, .14);
+    border-radius: 5px;
+    font-size: 11px;
+    font-weight: 650;
+}
+
+.igmbap-hero-meta i {
+    color: var(--igmbap-orange);
+}
+
+.igmbap-hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 11px;
+}
+
+.igmbap-hero-visual {
+    position: relative;
+    padding: 0 0 26px 20px;
+}
+
+.igmbap-hero-image {
+    position: relative;
+    height: 340px;
+    overflow: hidden;
+    background: #203e58;
+    border: 5px solid rgba(255, 255, 255, .13);
+    border-radius: 11px;
+    box-shadow: 0 18px 42px rgba(0, 0, 0, .22);
+}
+
+.igmbap-hero-image::after {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, transparent 55%, rgba(4, 19, 34, .2));
+    content: "";
+    pointer-events: none;
+}
+
+.igmbap-hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .5s ease;
+}
+
+.igmbap-hero-image:hover img {
+    transform: scale(1.04);
+}
+
+.igmbap-hero-floating {
+    position: absolute;
+    right: -10px;
+    bottom: 0;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: min(300px, 90%);
+    padding: 14px;
+    background: #fff;
+    border: 1px solid var(--igmbap-border);
+    border-radius: 8px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .16);
+}
+
+.igmbap-floating-icon {
+    display: grid;
+    flex: 0 0 42px;
+    width: 42px;
+    height: 42px;
+    place-items: center;
+    color: #fff;
+    background: var(--igmbap-orange);
+    border-radius: 7px;
+    font-size: 17px;
+}
+
+.igmbap-hero-floating strong {
+    display: block;
+    color: var(--igmbap-navy);
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.igmbap-hero-floating small {
+    display: block;
+    margin-top: 2px;
+    color: var(--igmbap-muted);
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+/* 05. COURSE NAVIGATION */
+.igmbap-nav {
+    position: sticky;
+    z-index: 100;
+    top: 0;
+    background: #fff;
+    border-bottom: 1px solid var(--igmbap-border);
+    box-shadow: 0 3px 13px rgba(10, 37, 64, .045);
+}
+
+.igmbap-page {
+    overflow: visible !important;
+}
+
+.igmbap-nav {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0;
+    right: 0;
+}
+
+
+.igmbap-nav-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    width: min(1240px, calc(100% - 40px));
+    min-height: 62px;
+    margin: auto;
+}
+
+.igmbap-nav-brand {
+    display: flex;
+    flex: 0 0 auto;
+    flex-direction: column;
+    line-height: 1.2;
+}
+
+.igmbap-nav-brand span {
+    color: var(--igmbap-navy);
+    font-size: 19px;
+    font-weight: 900;
+}
+
+.igmbap-nav-brand small {
+    margin-top: 2px;
+    color: var(--igmbap-orange-dark);
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1.2px;
+}
+
+.igmbap-nav-links {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 19px;
+    min-width: 0;
+    height: 62px;
+    overflow-x: auto;
+    scrollbar-width: none;
+}
+
+.igmbap-nav-links::-webkit-scrollbar {
+    display: none;
+}
+
+.igmbap-nav-link {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    flex: 0 0 auto;
+    height: 62px;
+    color: #596779;
+    font-size: 12px;
+    font-weight: 700;
+    white-space: nowrap;
+    transition: color .2s;
+}
+
+.igmbap-nav-link:hover,
+.igmbap-nav-link.active {
+    color: var(--igmbap-orange-dark);
+}
+
+.igmbap-nav-link.active::after {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    height: 3px;
+    background: var(--igmbap-orange);
+    border-radius: 3px 3px 0 0;
+    content: "";
+}
+
+.igmbap-nav-action {
+    display: inline-flex;
+    flex: 0 0 auto;
+    align-items: center;
+    gap: 7px;
+    padding: 9px 13px;
+    color: #fff !important;
+    background: var(--igmbap-orange);
+    border-radius: 5px;
+    font-size: 11px;
+    font-weight: 800;
+    transition: background .2s;
+}
+
+.igmbap-nav-action:hover {
+    background: var(--igmbap-orange-dark);
+}
+
+/* 06. OVERVIEW STRIP */
+.igmbap-overview-strip {
+    position: relative;
+    z-index: 2;
+    background: #fff;
+    border-bottom: 1px solid var(--igmbap-border);
+}
+
+.igmbap-overview-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.igmbap-overview-item {
+    position: relative;
+    padding: 19px 22px;
+    border-right: 1px solid var(--igmbap-border);
+}
+
+.igmbap-overview-item:first-child {
+    border-left: 1px solid var(--igmbap-border);
+}
+
+.igmbap-overview-item span {
+    display: block;
+    margin-bottom: 4px;
+    color: var(--igmbap-muted);
+    font-size: 11px;
+    font-weight: 650;
+}
+
+.igmbap-overview-item strong {
+    display: block;
+    color: var(--igmbap-navy);
+    font-size: 14px;
+    font-weight: 800;
+}
+
+/* 07. ABOUT COURSE */
+.igmbap-about {
+    padding-top: 50px;
+    padding-bottom: 11px;
+}
+
+.igmbap-about-card {
+    max-width: 960px;
+    margin: auto;
+    padding: 24px 28px;
+    background: #fff;
+    border: 1px solid var(--igmbap-border);
+    border-left: 4px solid var(--igmbap-orange);
+    border-radius: 8px;
+    box-shadow: var(--igmbap-shadow);
+}
+
+.igmbap-about-card p {
+    margin: 0 0 12px;
+    color: #536477;
+    font-size: 14px;
+    line-height: 1.85;
+}
+
+.igmbap-about-card p:last-child {
+    margin-bottom: 0;
+}
+
+/* 08. SPECIALIZATIONS */
+.igmbap-specialization-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px;
+}
+
+.igmbap-specialization-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 13px;
+    min-height: 130px;
+    padding: 19px;
+    background: #fff;
+    border: 1px solid var(--igmbap-border);
+    border-radius: 9px;
+    box-shadow: 0 3px 12px rgba(10, 37, 64, .025);
+    transition: .25s ease;
+}
+
+.igmbap-specialization-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(235, 147, 58, .65);
+    box-shadow: var(--igmbap-shadow-hover);
+}
+
+.igmbap-specialization-icon {
+    display: grid;
+    flex: 0 0 43px;
+    width: 43px;
+    height: 43px;
+    place-items: center;
+    color: var(--igmbap-orange-dark);
+    background: var(--igmbap-orange-soft);
+    border-radius: 8px;
+    font-size: 18px;
+}
+
+.igmbap-specialization-card h3 {
+    margin: 2px 0 6px;
+    color: var(--igmbap-navy);
+    font-size: 14px;
+    font-weight: 800;
+    line-height: 1.45;
+}
+
+.igmbap-specialization-card p {
+    margin: 0;
+    color: var(--igmbap-muted);
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.igmbap-specialization-info {
+    margin-top: 25px;
+    padding: 24px 27px;
+    background: #f7f9fc;
+    border: 1px solid var(--igmbap-border);
+    border-radius: 9px;
+}
+
+.igmbap-specialization-info h3 {
+    margin: 0 0 10px;
+    color: var(--igmbap-navy);
+    font-size: 18px;
+    font-weight: 800;
+}
+
+.igmbap-specialization-info h3:not(:first-child) {
+    margin-top: 21px;
+}
+
+.igmbap-specialization-info p {
+    margin: 0 0 11px;
+    color: #5d6c7c;
+    font-size: 13px;
+    line-height: 1.85;
+}
+
+.igmbap-specialization-info ul {
+    display: grid;
+    gap: 8px;
+    margin: 13px 0 19px;
+    padding-left: 19px;
+    color: #5d6c7c;
+    font-size: 12px;
+    line-height: 1.75;
+}
+
+.igmbap-specialization-info li::marker {
+    color: var(--igmbap-orange);
+}
+
+.igmbap-specialization-info li strong {
+    color: var(--igmbap-navy);
+}
+
+/* 09. INFORMATION NOTE */
+.igmbap-information-note {
+    display: flex;
+    align-items: flex-start;
+    gap: 11px;
+    margin-top: 20px;
+    padding: 14px 17px;
+    background: #fff8ef;
+    border: 1px solid #f5dfc5;
+    border-radius: 7px;
+}
+
+.igmbap-information-note>i {
+    flex: 0 0 auto;
+    margin-top: 3px;
+    color: var(--igmbap-orange-dark);
+    font-size: 16px;
+}
+
+.igmbap-information-note p {
+    margin: 0;
+    color: #665642;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.igmbap-information-note strong {
+    color: var(--igmbap-navy);
+}
+
+/* 10. UNIVERSITY FINDER */
+.igmbap-university-section {
+    background: var(--igmbap-bg);
+}
+
+.igmbap-finder {
+    margin-bottom: 27px;
+    padding: 21px;
+    background: #fff;
+    border: 1px solid var(--igmbap-border);
+    border-radius: 10px;
+    box-shadow: var(--igmbap-shadow);
+}
+
+.igmbap-search {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    margin-bottom: 17px;
+}
+
+.igmbap-search>i {
+    position: absolute;
+    left: 15px;
+    z-index: 1;
+    color: #8996a5;
+    font-size: 14px;
+    pointer-events: none;
+}
+
+.igmbap-search input {
+    flex: 1;
+    width: 100%;
+    min-width: 0;
+    height: 45px;
+    padding: 9px 14px 9px 40px;
+    color: var(--igmbap-text);
+    background: #fff;
+    border: 1px solid #dce3eb;
+    border-radius: 6px;
+    outline: none;
+    font-size: 13px;
+    transition: .2s;
+}
+
+.igmbap-search input::placeholder {
+    color: #9aa5b2;
+}
+
+.igmbap-search input:focus,
+.igmbap-filter-field select:focus {
+    border-color: var(--igmbap-orange);
+    box-shadow: 0 0 0 3px rgba(235, 147, 58, .12);
+}
+
+.igmbap-search button {
+    flex: 0 0 auto;
+    min-width: 100px;
+    height: 45px;
+    padding: 0 17px;
+    color: #fff;
+    background: var(--igmbap-navy);
+    border: 1px solid var(--igmbap-navy);
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 750;
+    transition: .2s;
+}
+
+.igmbap-search button:hover {
+    background: var(--igmbap-orange-dark);
+    border-color: var(--igmbap-orange-dark);
+}
+
+.igmbap-filter-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 13px;
+}
+
+.igmbap-filter-field label {
+    display: block;
+    margin-bottom: 6px;
+    color: var(--igmbap-navy);
+    font-size: 12px;
+    font-weight: 750;
+}
+
+.igmbap-filter-field select {
+    width: 100%;
+    height: 42px;
+    padding: 7px 11px;
+    color: #526174;
+    background: #fff;
+    border: 1px solid #dce3eb;
+    border-radius: 6px;
+    outline: none;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.igmbap-filter-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    margin-top: 17px;
+    padding-top: 14px;
+    border-top: 1px solid #edf0f4;
+}
+
+.igmbap-filter-bottom>span {
+    color: var(--igmbap-muted);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.igmbap-reset-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 7px 11px;
+    color: var(--igmbap-orange-dark);
+    background: transparent;
+    border: 1px solid #f0d8bf;
+    border-radius: 5px;
+    font-size: 11px;
+    font-weight: 750;
+    transition: .2s;
+}
+
+.igmbap-reset-btn:hover {
+    color: #fff;
+    background: var(--igmbap-orange);
+    border-color: var(--igmbap-orange);
+}
+
+.igmbap-results-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    margin-bottom: 16px;
+}
+
+.igmbap-results-heading h3 {
+    margin: 0;
+    color: var(--igmbap-navy);
+    font-size: 18px;
+    font-weight: 800;
+}
+
+.igmbap-results-heading span {
+    color: var(--igmbap-muted);
+    font-size: 12px;
+}
+
+/* 11. UNIVERSITY CARDS */
+.igmbap-university-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.igmbap-university-card {
+    min-width: 0;
+    padding: 20px;
+    background: #fff;
+    border: 1px solid var(--igmbap-border);
+    border-radius: 9px;
+    box-shadow: 0 3px 13px rgba(10, 37, 64, .035);
+    transition: .25s ease;
+}
+
+.igmbap-university-card:hover {
+    transform: translateY(-3px);
+    border-color: rgba(235, 147, 58, .55);
+    box-shadow: var(--igmbap-shadow-hover);
+}
+
+.igmbap-university-card[hidden],
+.igmbap-empty[hidden],
+.igmbap-compare-bar[hidden] {
+    display: none !important;
+}
+
+.igmbap-university-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 11px;
+    margin-bottom: 14px;
+}
+
+.igmbap-university-logo {
+    display: grid;
+    width: 51px;
+    height: 51px;
+    place-items: center;
+    color: var(--igmbap-navy);
+    background: var(--igmbap-navy-soft);
+    border: 1px solid #e0e8f0;
+    border-radius: 8px;
+    font-size: 21px;
+}
+
+.igmbap-recognition {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 5px 9px;
+    color: var(--igmbap-success);
+    background: #eaf7ef;
+    border: 1px solid #d9efdf;
+    border-radius: 4px;
+    font-size: 10px;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+.igmbap-university-card h3 {
+    margin: 0 0 5px;
+    color: var(--igmbap-navy);
+    font-size: 17px;
+    font-weight: 850;
+    line-height: 1.4;
+}
+
+.igmbap-university-location {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin: 0 0 10px;
+    color: var(--igmbap-muted);
+    font-size: 12px;
+}
+
+.igmbap-university-location i {
+    color: var(--igmbap-orange-dark);
+}
+
+.igmbap-university-description {
+    min-height: 40px;
+    margin: 0 0 14px;
+    color: #687789;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.igmbap-university-details {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 9px;
+    padding: 13px 0;
+    border-top: 1px solid var(--igmbap-border);
+    border-bottom: 1px solid var(--igmbap-border);
+}
+
+.igmbap-university-details div {
+    min-width: 0;
+}
+
+.igmbap-university-details span {
+    display: block;
+    margin-bottom: 3px;
+    color: #8a96a4;
+    font-size: 10px;
+}
+
+.igmbap-university-details strong {
+    display: block;
+    overflow-wrap: anywhere;
+    color: var(--igmbap-navy);
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.igmbap-university-actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 14px;
+}
+
+.igmbap-compare-check {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    color: #596779;
+    font-size: 12px;
+    font-weight: 650;
+    cursor: pointer;
+}
+
+.igmbap-compare-input {
+    width: 16px;
+    height: 16px;
+    margin: 0;
+    accent-color: var(--igmbap-orange-dark);
+    cursor: pointer;
+}
+
+.igmbap-view-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--igmbap-orange-dark) !important;
+    font-size: 12px;
+    font-weight: 800;
+    transition: gap .2s;
+}
+
+.igmbap-view-link:hover {
+    gap: 10px;
+    color: var(--igmbap-navy) !important;
+}
+
+/* Empty state */
+.igmbap-empty {
+    margin-top: 18px;
+    padding: 38px 20px;
+    color: var(--igmbap-muted);
+    background: #fff;
+    border: 1px dashed #cbd5df;
+    border-radius: 9px;
+    text-align: center;
+}
+
+.igmbap-empty>i {
+    display: block;
+    margin-bottom: 11px;
+    color: var(--igmbap-orange);
+    font-size: 28px;
+}
+
+.igmbap-empty h3 {
+    margin: 0 0 6px;
+    color: var(--igmbap-navy);
+    font-size: 17px;
+    font-weight: 800;
+}
+
+.igmbap-empty p {
+    margin: 0;
+    font-size: 13px;
+}
+
+/* 12. COMPARISON BAR */
+.igmbap-compare-bar {
+    position: fixed;
+    z-index: 150;
+    right: 20px;
+    bottom: 20px;
+    left: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    width: min(740px, calc(100% - 40px));
+    margin: auto;
+    padding: 13px 17px;
+    color: #fff;
+    background: var(--igmbap-navy);
+    border: 1px solid rgba(255, 255, 255, .15);
+    border-radius: 9px;
+    box-shadow: 0 12px 35px rgba(10, 37, 64, .24);
+}
+
+.igmbap-compare-bar>div:first-child strong {
+    display: block;
+    color: #fff;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.igmbap-compare-bar>div:first-child small {
+    display: block;
+    margin-top: 2px;
+    color: rgba(255, 255, 255, .65);
+    font-size: 10px;
+}
+
+.igmbap-compare-bar>div:first-child strong span {
+    color: var(--igmbap-orange);
+}
+
+.igmbap-compare-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.igmbap-compare-actions button {
+    min-height: 35px;
+    padding: 7px 13px;
+    color: #fff;
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, .3);
+    border-radius: 5px;
+    font-size: 11px;
+    font-weight: 750;
+    transition: .2s;
+}
+
+.igmbap-compare-actions button:hover {
+    border-color: var(--igmbap-orange);
+}
+
+.igmbap-compare-actions button:last-child {
+    color: var(--igmbap-navy);
+    background: var(--igmbap-orange);
+    border-color: var(--igmbap-orange);
+}
+
+.igmbap-compare-actions button:last-child:hover {
+    background: #f5a64f;
+}
+
+.igmbap-compare-actions button:disabled {
+    opacity: .45;
+    cursor: not-allowed;
+}
+
+/* 13. ELIGIBILITY CARDS */
+.igmbap-admission-section {
+    background: #fff;
+}
+
+.igmbap-info-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.igmbap-info-card {
+    padding: 20px 18px;
+    background: #fff;
+    border: 1px solid var(--igmbap-border);
+    border-radius: 8px;
+    transition: .25s ease;
+}
+
+.igmbap-info-card:hover {
+    transform: translateY(-3px);
+    border-color: rgba(235, 147, 58, .6);
+    box-shadow: var(--igmbap-shadow);
+}
+
+.igmbap-info-icon {
+    display: grid;
+    width: 41px;
+    height: 41px;
+    margin-bottom: 13px;
+    place-items: center;
+    color: var(--igmbap-orange-dark);
+    background: var(--igmbap-orange-soft);
+    border-radius: 7px;
+    font-size: 17px;
+}
+
+.igmbap-info-card h3 {
+    margin: 0 0 7px;
+    color: var(--igmbap-navy);
+    font-size: 14px;
+    font-weight: 800;
+    line-height: 1.5;
+}
+
+.igmbap-info-card p {
+    margin: 0;
+    color: var(--igmbap-muted);
+    font-size: 12px;
+    line-height: 1.75;
+}
+
+/* 14. ADMISSION PROCESS HEADING */
+.igmbap-admission-heading {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    margin: 45px 0 25px;
+    padding-bottom: 19px;
+    border-bottom: 1px solid var(--igmbap-border);
+}
+
+.igmbap-admission-heading-icon {
+    display: grid;
+    flex: 0 0 45px;
+    width: 45px;
+    height: 45px;
+    place-items: center;
+    color: #fff;
+    background: var(--igmbap-navy);
+    border-radius: 8px;
+    font-size: 18px;
+}
+
+.igmbap-admission-heading .igmbap-section-tag {
+    margin-bottom: 3px;
+}
+
+.igmbap-admission-heading h3 {
+    margin: 0 0 6px;
+    color: var(--igmbap-navy);
+    font-size: 22px;
+    font-weight: 850;
+    line-height: 1.3;
+}
+
+.igmbap-admission-heading p {
+    margin: 0;
+    color: var(--igmbap-muted);
+    font-size: 13px;
+    line-height: 1.75;
+}
+
+/* 15. ADMISSION TIMELINE */
+.igmbap-admission-timeline {
+    position: relative;
+    display: grid;
+    gap: 16px;
+}
+
+.igmbap-process-step {
+    position: relative;
+    display: grid;
+    grid-template-columns: 49px minmax(0, 1fr);
+    gap: 17px;
+}
+
+.igmbap-process-step:not(:last-child)::before {
+    position: absolute;
+    top: 49px;
+    bottom: -21px;
+    left: 24px;
+    width: 2px;
+    background: #e8edf2;
+    content: "";
+}
+
+.igmbap-process-marker {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.igmbap-process-marker span {
+    display: grid;
+    width: 47px;
+    height: 47px;
+    place-items: center;
+    color: #fff;
+    background: var(--igmbap-orange);
+    border: 4px solid #fff4e9;
+    border-radius: 50%;
+    font-size: 12px;
+    font-weight: 850;
+    box-shadow: 0 0 0 1px #f3d3b2;
+}
+
+.igmbap-process-content {
+    min-width: 0;
+    padding: 20px 23px;
+    background: #fff;
+    border: 1px solid var(--igmbap-border);
+    border-radius: 9px;
+    box-shadow: 0 3px 12px rgba(10, 37, 64, .025);
+    transition: .2s;
+}
+
+.igmbap-process-content:hover {
+    border-color: rgba(235, 147, 58, .55);
+    box-shadow: var(--igmbap-shadow);
+}
+
+.igmbap-process-label {
+    display: inline-block;
+    margin-bottom: 7px;
+    color: var(--igmbap-orange-dark);
+    font-size: 10px;
+    font-weight: 850;
+    letter-spacing: 1px;
+}
+
+.igmbap-process-content h4 {
+    margin: 0 0 8px;
+    color: var(--igmbap-navy);
+    font-size: 17px;
+    font-weight: 850;
+    line-height: 1.4;
+}
+
+.igmbap-process-content>p {
+    margin: 0 0 14px;
+    color: var(--igmbap-muted);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.igmbap-process-content h5 {
+    margin: 0 0 9px;
+    color: var(--igmbap-navy);
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.igmbap-process-content ul {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px 20px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.igmbap-process-content li {
+    position: relative;
+    padding-left: 17px;
+    color: #5e6c7d;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.igmbap-process-content li::before {
+    position: absolute;
+    top: 7px;
+    left: 0;
+    width: 7px;
+    height: 7px;
+    background: var(--igmbap-orange);
+    border-radius: 50%;
+    content: "";
+}
+
+.igmbap-process-outcome {
+    display: flex;
+    align-items: flex-start;
+    gap: 9px;
+    margin-top: 16px;
+    padding: 11px 13px;
+    background: #f0f7f3;
+    border: 1px solid #dceee2;
+    border-radius: 6px;
+}
+
+.igmbap-process-outcome>i {
+    flex: 0 0 auto;
+    margin-top: 3px;
+    color: var(--igmbap-success);
+    font-size: 13px;
+}
+
+.igmbap-process-outcome p {
+    margin: 0;
+    color: #486b57;
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+.igmbap-process-outcome strong {
+    color: #205d3d;
+}
+
+/* 16. SYLLABUS OVERVIEW */
+.igmbap-syllabus-overview {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    margin-bottom: 21px;
+}
+
+.igmbap-syllabus-overview-item {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    padding: 15px;
+    background: #f7f9fc;
+    border: 1px solid var(--igmbap-border);
+    border-radius: 8px;
+}
+
+.igmbap-syllabus-overview-item>i {
+    display: grid;
+    flex: 0 0 37px;
+    width: 37px;
+    height: 37px;
+    place-items: center;
+    color: var(--igmbap-orange-dark);
+    background: #fff0df;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+.igmbap-syllabus-overview-item strong {
+    display: block;
+    margin-bottom: 2px;
+    color: var(--igmbap-navy);
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.igmbap-syllabus-overview-item span {
+    display: block;
+    color: var(--igmbap-muted);
+    font-size: 10px;
+    line-height: 1.55;
+}
+
+/* 17. SYLLABUS ACCORDION */
+.igmbap-syllabus-list {
+    display: grid;
+    gap: 10px;
+}
+
+.igmbap-syllabus-item {
+    overflow: hidden;
+    background: #fff;
+    border: 1px solid var(--igmbap-border);
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(10, 37, 64, .025);
+}
+
+.igmbap-syllabus-item summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    min-height: 68px;
+    padding: 12px 18px;
+    cursor: pointer;
+    list-style: none;
+}
+
+.igmbap-syllabus-item summary::-webkit-details-marker {
+    display: none;
+}
+
+.igmbap-syllabus-summary-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.igmbap-semester-number {
+    display: grid;
+    flex: 0 0 39px;
+    width: 39px;
+    height: 39px;
+    place-items: center;
+    color: var(--igmbap-orange-dark);
+    background: var(--igmbap-orange-soft);
+    border-radius: 7px;
+    font-size: 12px;
+    font-weight: 850;
+}
+
+.igmbap-syllabus-summary-info strong {
+    display: block;
+    color: var(--igmbap-navy);
+    font-size: 13px;
+    font-weight: 850;
+}
+
+.igmbap-syllabus-summary-info span:not(.igmbap-semester-number) {
+    display: block;
+    margin-top: 2px;
+    color: var(--igmbap-muted);
+    font-size: 11px;
+}
+
+.igmbap-syllabus-item summary>i {
+    display: grid;
+    flex: 0 0 29px;
+    width: 29px;
+    height: 29px;
+    place-items: center;
+    color: var(--igmbap-orange-dark);
+    background: #fff3e7;
+    border-radius: 50%;
+    font-size: 12px;
+    transition: transform .25s;
+}
+
+.igmbap-syllabus-item[open] summary>i {
+    transform: rotate(180deg);
+}
+
+.igmbap-syllabus-item[open] summary {
+    border-bottom: 1px solid var(--igmbap-border);
+}
+
+.igmbap-syllabus-content {
+    padding: 19px;
+}
+
+.igmbap-semester-intro {
+    margin: 0 0 16px;
+    color: var(--igmbap-muted);
+    font-size: 13px;
+    line-height: 1.75;
+}
+
+.igmbap-subject-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 11px;
+}
+
+.igmbap-subject-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 11px;
+    padding: 14px;
+    background: #f8fafc;
+    border: 1px solid #e9eef3;
+    border-radius: 7px;
+}
+
+.igmbap-subject-icon {
+    display: grid;
+    flex: 0 0 32px;
+    width: 32px;
+    height: 32px;
+    place-items: center;
+    color: var(--igmbap-orange-dark);
+    background: #fff0df;
+    border-radius: 6px;
+    font-size: 12px;
+}
+
+.igmbap-subject-details h4 {
+    margin: 1px 0 5px;
+    color: var(--igmbap-navy);
+    font-size: 13px;
+    font-weight: 800;
+    line-height: 1.45;
+}
+
+.igmbap-subject-details p {
+    margin: 0;
+    color: var(--igmbap-muted);
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+/* 18. CAREER INTRO */
+.igmbap-career-intro {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    max-width: 970px;
+    margin: 0 auto 22px;
+    padding: 19px 22px;
+    background: #f6f8fb;
+    border: 1px solid var(--igmbap-border);
+    border-radius: 8px;
+}
+
+.igmbap-career-intro-icon {
+    display: grid;
+    flex: 0 0 43px;
+    width: 43px;
+    height: 43px;
+    place-items: center;
+    color: var(--igmbap-orange-dark);
+    background: var(--igmbap-orange-soft);
+    border-radius: 7px;
+    font-size: 17px;
+}
+
+.igmbap-career-intro h3 {
+    margin: 0 0 5px;
+    color: var(--igmbap-navy);
+    font-size: 16px;
+    font-weight: 850;
+}
+
+.igmbap-career-intro p {
+    margin: 0;
+    color: var(--igmbap-muted);
+    font-size: 12px;
+    line-height: 1.75;
+}
+
+/* 19. CAREER CARDS */
+.igmbap-career-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.igmbap-career-card {
+    display: flex;
+    flex-direction: column;
+    min-height: 210px;
+    padding: 19px;
+    background: #fff;
+    border: 1px solid var(--igmbap-border);
+    border-radius: 8px;
+    transition: .25s ease;
+}
+
+.igmbap-career-card:hover {
+    transform: translateY(-3px);
+    border-color: rgba(235, 147, 58, .55);
+    box-shadow: var(--igmbap-shadow);
+}
+
+.igmbap-career-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 14px;
+}
+
+.igmbap-career-icon {
+    display: grid;
+    width: 41px;
+    height: 41px;
+    place-items: center;
+    color: var(--igmbap-orange-dark);
+    background: var(--igmbap-orange-soft);
+    border-radius: 7px;
+    font-size: 17px;
+}
+
+.igmbap-career-number {
+    color: #dce3eb;
+    font-size: 22px;
+    font-weight: 850;
+}
+
+.igmbap-career-details h3 {
+    margin: 0 0 7px;
+    color: var(--igmbap-navy);
+    font-size: 14px;
+    font-weight: 850;
+}
+
+.igmbap-career-details p {
+    margin: 0;
+    color: var(--igmbap-muted);
+    font-size: 11px;
+    line-height: 1.75;
+}
+
+.igmbap-career-footer {
+    margin-top: auto;
+    padding-top: 13px;
+}
+
+.igmbap-career-footer span {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    color: var(--igmbap-orange-dark);
+    font-size: 10px;
+    font-weight: 800;
+}
+
+/* 20. FAQ */
+.igmbap-faq-list {
+    display: grid;
+    gap: 10px;
+    max-width: 920px;
+    margin: auto;
+}
+
+.igmbap-faq-item {
+    overflow: hidden;
+    background: #fff;
+    border: 1px solid var(--igmbap-border);
+    border-radius: 8px;
+    transition: border-color .2s;
+}
+
+.igmbap-faq-item[open] {
+    border-color: rgba(235, 147, 58, .55);
+    box-shadow: 0 4px 15px rgba(10, 37, 64, .04);
+}
+
+.igmbap-faq-item summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 13px;
+    min-height: 57px;
+    padding: 13px 17px;
+    cursor: pointer;
+    list-style: none;
+}
+
+.igmbap-faq-item summary::-webkit-details-marker {
+    display: none;
+}
+
+.igmbap-faq-item summary strong {
+    color: var(--igmbap-navy);
+    font-size: 13px;
+    font-weight: 800;
+    line-height: 1.55;
+}
+
+.igmbap-faq-item summary i {
+    display: grid;
+    flex: 0 0 27px;
+    width: 27px;
+    height: 27px;
+    place-items: center;
+    color: var(--igmbap-orange-dark);
+    background: var(--igmbap-orange-soft);
+    border-radius: 50%;
+    font-size: 11px;
+    transition: transform .2s;
+}
+
+.igmbap-faq-item[open] summary {
+    border-bottom: 1px solid var(--igmbap-border);
+}
+
+.igmbap-faq-item[open] summary i {
+    transform: rotate(45deg);
+}
+
+.igmbap-faq-item>p {
+    margin: 0;
+    padding: 13px 17px 16px;
+    color: var(--igmbap-muted);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+/* 21. FINAL CTA */
+.igmbap-cta {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    margin: 18px 0 55px;
+    padding: 36px 39px;
+    overflow: hidden;
+    color: #fff;
+    background:
+        radial-gradient(circle at 90% 20%, rgba(235, 147, 58, .16), transparent 30%),
+        linear-gradient(115deg, #0a2540, #153b60);
+    border-radius: 11px;
+}
+
+.igmbap-cta::after {
+    position: absolute;
+    right: 20%;
+    bottom: -140px;
+    width: 260px;
+    height: 260px;
+    border: 1px solid rgba(255, 255, 255, .08);
+    border-radius: 50%;
+    content: "";
+}
+
+.igmbap-cta>div {
+    position: relative;
+    z-index: 1;
+    max-width: 690px;
+}
+
+.igmbap-cta>div>span {
+    display: inline-block;
+    margin-bottom: 8px;
+    color: var(--igmbap-orange);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+}
+
+.igmbap-cta h2 {
+    margin: 0 0 9px;
+    color: #fff;
+    font-size: clamp(23px, 3vw, 31px);
+    font-weight: 850;
+    line-height: 1.3;
+}
+
+.igmbap-cta p {
+    margin: 0;
+    color: rgba(255, 255, 255, .76);
+    font-size: 13px;
+    line-height: 1.75;
+}
+
+.igmbap-btn-light {
+    position: relative;
+    z-index: 1;
+    flex: 0 0 auto;
+    color: var(--igmbap-navy) !important;
+    background: #fff;
+    border-color: #fff;
+}
+
+.igmbap-btn-light:hover {
+    color: #fff !important;
+    background: var(--igmbap-orange-dark);
+    border-color: var(--igmbap-orange-dark);
+}
+
+/* 22. COMPARISON MODAL - VARIABLES ALSO DEFINED HERE */
+.igmbap-modal {
+    --igmbap-navy: #0a2540;
+    --igmbap-navy-light: #153b60;
+    --igmbap-orange: #eb933a;
+    --igmbap-orange-dark: #d7791f;
+    --igmbap-orange-soft: #fff4e9;
+    --igmbap-text: #26374a;
+    --igmbap-muted: #687789;
+    --igmbap-border: #e4eaf0;
+    position: fixed;
+    z-index: 9999;
+    inset: 0;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.igmbap-modal.igmbap-modal-open {
+    display: flex;
+}
+
+.igmbap-modal-backdrop {
+    position: absolute;
+    inset: 0;
+    background: rgba(4, 17, 31, .76);
+    backdrop-filter: blur(4px);
+}
+
+.igmbap-modal-content {
+    position: relative;
+    z-index: 1;
+    width: min(950px, 100%);
+    max-height: 85vh;
+    padding: 24px;
+    overflow: auto;
+    background: #fff;
+    border-radius: 11px;
+    box-shadow: 0 20px 65px rgba(0, 0, 0, .28);
+    outline: none;
+}
+
+.igmbap-modal-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    margin-bottom: 19px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid var(--igmbap-border);
+}
+
+.igmbap-modal-header .igmbap-section-tag {
+    margin-bottom: 3px;
+}
+
+.igmbap-modal-header h2 {
+    margin: 0;
+    color: var(--igmbap-navy);
+    font-size: 22px;
+    font-weight: 850;
+}
+
+.igmbap-modal-header button {
+    display: grid;
+    flex: 0 0 36px;
+    width: 36px;
+    height: 36px;
+    place-items: center;
+    color: #586779;
+    background: #f1f4f7;
+    border: 0;
+    border-radius: 50%;
+    font-size: 17px;
+    transition: .2s;
+}
+
+.igmbap-modal-header button:hover {
+    color: #fff;
+    background: var(--igmbap-orange);
+}
+
+.igmbap-comparison-table-wrap {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.igmbap-comparison-table {
+    width: 100%;
+    min-width: 570px;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.igmbap-comparison-table th,
+.igmbap-comparison-table td {
+    padding: 13px;
+    border: 1px solid var(--igmbap-border);
+    font-size: 12px;
+    vertical-align: middle;
+}
+
+.igmbap-comparison-table thead th {
+    color: #fff;
+    background: var(--igmbap-navy);
+    font-weight: 800;
+}
+
+.igmbap-comparison-table tbody th {
+    width: 170px;
+    color: var(--igmbap-navy);
+    background: #f3f6f9;
+    font-weight: 800;
+}
+
+.igmbap-comparison-table tbody td {
+    color: #596779;
+    background: #fff;
+}
+
+.igmbap-table-university {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.igmbap-table-icon {
+    display: grid;
+    flex: 0 0 29px;
+    width: 29px;
+    height: 29px;
+    place-items: center;
+    color: var(--igmbap-orange);
+    background: rgba(255, 255, 255, .12);
+    border-radius: 5px;
+}
+
+.igmbap-table-university strong {
+    font-size: 12px;
+    line-height: 1.4;
+}
+
+/* 23. MODAL BODY LOCK */
+body.igmbap-modal-lock {
+    overflow: hidden;
+}
+
+/* 24. ACCESSIBILITY */
+.igmbap-page a:focus-visible,
+.igmbap-page button:focus-visible,
+.igmbap-page input:focus-visible,
+.igmbap-page select:focus-visible,
+.igmbap-modal button:focus-visible {
+    outline: 3px solid rgba(235, 147, 58, .55);
+    outline-offset: 3px;
+}
+
+.igmbap-page button:disabled {
+    cursor: not-allowed;
+}
+
+/* 25. TABLET */
+@media (max-width:1100px) {
+    .igmbap-nav-inner {
+        gap: 13px;
+    }
+
+    .igmbap-nav-links {
+        gap: 13px;
+    }
+
+    .igmbap-nav-link {
+        font-size: 11px;
+    }
+
+    .igmbap-nav-action {
+        padding: 8px 10px;
+        font-size: 10px;
+    }
+
+    .igmbap-hero-grid {
+        gap: 30px;
+    }
+
+    .igmbap-hero-image {
+        height: 310px;
+    }
+
+    .igmbap-info-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width:850px) {
+    .igmbap-section {
+        padding: 47px 0;
+    }
+
+    .igmbap-hero-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .igmbap-hero-content {
+        max-width: 720px;
+    }
+
+    .igmbap-hero-visual {
+        width: min(530px, 100%);
+        margin: auto;
+    }
+
+    .igmbap-hero-image {
+        height: 330px;
+    }
+
+    .igmbap-nav-inner {
+        flex-wrap: wrap;
+        gap: 0 15px;
+        padding: 8px 0;
+    }
+
+    .igmbap-nav-brand {
+        display: none;
+    }
+
+    .igmbap-nav-links {
+        flex: 1;
+        justify-content: flex-start;
+        gap: 19px;
+        height: 46px;
+    }
+
+    .igmbap-nav-link {
+        height: 46px;
+    }
+
+    .igmbap-overview-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .igmbap-overview-item {
+        border-bottom: 1px solid var(--igmbap-border);
+    }
+
+    .igmbap-specialization-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .igmbap-filter-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .igmbap-career-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .igmbap-cta {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 30px;
+    }
+}
+
+/* 26. MOBILE */
+@media (max-width:600px) {
+    .igmbap-container {
+        width: calc(100% - 28px);
+    }
+
+    .igmbap-section {
+        padding: 39px 0;
+    }
+
+    .igmbap-section-heading {
+        margin-bottom: 22px;
+        text-align: left;
+    }
+
+    .igmbap-section-heading h2 {
+        font-size: 24px;
+        letter-spacing: -.4px;
+    }
+
+    .igmbap-section-heading p {
+        font-size: 13px;
+    }
+
+    /* Hero */
+    .igmbap-hero {
+        padding: 25px 0 53px;
+    }
+
+    .igmbap-breadcrumb {
+        margin-bottom: 19px;
+        font-size: 11px;
+    }
+
+    .igmbap-hero-content h1 {
+        font-size: 32px;
+        letter-spacing: -.7px;
+    }
+
+    .igmbap-hero-content>p {
+        font-size: 13px;
+    }
+
+    .igmbap-hero-meta {
+        gap: 7px;
+    }
+
+    .igmbap-hero-meta span {
+        padding: 6px 8px;
+        font-size: 10px;
+    }
+
+    .igmbap-hero-actions {
+        flex-direction: column;
+    }
+
+    .igmbap-hero-actions .igmbap-btn {
+        width: 100%;
+    }
+
+    .igmbap-hero-visual {
+        padding: 0 0 24px 8px;
+    }
+
+    .igmbap-hero-image {
+        height: 245px;
+        border-width: 4px;
+    }
+
+    .igmbap-hero-floating {
+        right: 0;
+        width: min(270px, 95%);
+        padding: 11px;
+    }
+
+    /* Navigation */
+    .igmbap-nav-inner {
+        width: calc(100% - 24px);
+        gap: 8px;
+    }
+
+    .igmbap-nav-links {
+        gap: 18px;
+        height: 47px;
+    }
+
+    .igmbap-nav-link {
+        height: 47px;
+        font-size: 11px;
+    }
+
+    .igmbap-nav-action {
+        display: none;
+    }
+
+    /* Overview */
+    .igmbap-overview-item {
+        padding: 14px 11px;
+    }
+
+    .igmbap-overview-item strong {
+        font-size: 12px;
+    }
+
+    .igmbap-overview-item span {
+        font-size: 10px;
+    }
+
+    .igmbap-about {
+        padding-top: 43px;
+    }
+
+    .igmbap-about-card {
+        padding: 17px;
+    }
+
+    .igmbap-about-card p {
+        font-size: 13px;
+        line-height: 1.8;
+    }
+
+    /* Specializations */
+    .igmbap-specialization-grid {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .igmbap-specialization-card {
+        min-height: auto;
+        padding: 16px;
+    }
+
+    .igmbap-specialization-info {
+        padding: 18px;
+    }
+
+    .igmbap-specialization-info h3 {
+        font-size: 16px;
+    }
+
+    .igmbap-specialization-info p,
+    .igmbap-specialization-info ul {
+        font-size: 12px;
+    }
+
+    /* Finder */
+    .igmbap-finder {
+        padding: 14px;
+    }
+
+    .igmbap-search {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .igmbap-search input {
+        flex-basis: 100%;
+    }
+
+    .igmbap-search button {
+        width: 100%;
+    }
+
+    .igmbap-filter-grid {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .igmbap-filter-bottom {
+        align-items: flex-start;
+    }
+
+    .igmbap-results-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 4px;
+    }
+
+    .igmbap-results-heading h3 {
+        font-size: 16px;
+    }
+
+    .igmbap-university-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .igmbap-university-card {
+        padding: 16px;
+    }
+
+    .igmbap-university-card h3 {
+        font-size: 16px;
+    }
+
+    .igmbap-university-details strong {
+        font-size: 11px;
+    }
+
+    .igmbap-university-description {
+        min-height: 0;
+    }
+
+    /* Compare bar */
+    .igmbap-compare-bar {
+        right: 10px;
+        bottom: 10px;
+        left: 10px;
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 10px;
+        width: calc(100% - 20px);
+        padding: 12px;
+    }
+
+    .igmbap-compare-actions {
+        width: 100%;
+    }
+
+    .igmbap-compare-actions button {
+        flex: 1;
+    }
+
+    /* Eligibility */
+    .igmbap-info-grid {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .igmbap-info-card {
+        padding: 17px;
+    }
+
+    .igmbap-admission-heading {
+        gap: 11px;
+        margin-top: 34px;
+    }
+
+    .igmbap-admission-heading-icon {
+        flex-basis: 39px;
+        width: 39px;
+        height: 39px;
+        font-size: 15px;
+    }
+
+    .igmbap-admission-heading h3 {
+        font-size: 18px;
+    }
+
+    /* Timeline */
+    .igmbap-process-step {
+        grid-template-columns: 35px minmax(0, 1fr);
+        gap: 10px;
+    }
+
+    .igmbap-process-marker span {
+        width: 35px;
+        height: 35px;
+        border-width: 3px;
+        font-size: 10px;
+    }
+
+    .igmbap-process-step:not(:last-child)::before {
+        top: 38px;
+        bottom: -19px;
+        left: 17px;
+    }
+
+    .igmbap-process-content {
+        padding: 15px;
+    }
+
+    .igmbap-process-content h4 {
+        font-size: 14px;
+    }
+
+    .igmbap-process-content>p {
+        font-size: 12px;
+    }
+
+    .igmbap-process-content ul {
+        grid-template-columns: 1fr;
+        gap: 8px;
+    }
+
+    .igmbap-process-content li {
+        font-size: 11px;
+    }
+
+    /* Syllabus */
+    .igmbap-syllabus-overview {
+        grid-template-columns: 1fr;
+        gap: 8px;
+    }
+
+    .igmbap-syllabus-item summary {
+        min-height: 62px;
+        padding: 10px;
+    }
+
+    .igmbap-syllabus-summary-info {
+        gap: 9px;
+    }
+
+    .igmbap-semester-number {
+        flex-basis: 35px;
+        width: 35px;
+        height: 35px;
+    }
+
+    .igmbap-syllabus-summary-info strong {
+        font-size: 12px;
+    }
+
+    .igmbap-syllabus-content {
+        padding: 13px;
+    }
+
+    .igmbap-subject-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .igmbap-subject-card {
+        padding: 12px;
+    }
+
+    /* Careers */
+    .igmbap-career-intro {
+        padding: 15px;
+    }
+
+    .igmbap-career-intro h3 {
+        font-size: 14px;
+    }
+
+    .igmbap-career-grid {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .igmbap-career-card {
+        min-height: 0;
+        padding: 16px;
+    }
+
+    /* FAQ */
+    .igmbap-faq-item summary {
+        padding: 12px;
+    }
+
+    .igmbap-faq-item summary strong {
+        font-size: 12px;
+    }
+
+    .igmbap-faq-item>p {
+        padding: 12px 13px 14px;
+        font-size: 11px;
+    }
+
+    /* CTA */
+    .igmbap-cta {
+        gap: 17px;
+        margin: 8px 0 35px;
+        padding: 24px 18px;
+        border-radius: 8px;
+    }
+
+    .igmbap-cta h2 {
+        font-size: 22px;
+    }
+
+    .igmbap-cta p {
+        font-size: 12px;
+    }
+
+    .igmbap-btn-light {
+        width: 100%;
+    }
+
+    /* Modal */
+    .igmbap-modal {
+        padding: 9px;
+    }
+
+    .igmbap-modal-content {
+        max-height: 90vh;
+        padding: 15px;
+    }
+
+    .igmbap-modal-header h2 {
+        font-size: 18px;
+    }
+
+    .igmbap-comparison-table th,
+    .igmbap-comparison-table td {
+        padding: 10px;
+        font-size: 11px;
+    }
+
+    .igmbap-information-note {
+        padding: 12px;
+    }
+
+    .igmbap-information-note p {
+        font-size: 11px;
+    }
+}
+
+/* 27. SMALL MOBILE */
+@media (max-width:380px) {
+    .igmbap-hero-content h1 {
+        font-size: 28px;
+    }
+
+    .igmbap-hero-image {
+        height: 215px;
+    }
+
+    .igmbap-overview-item {
+        padding: 12px 8px;
+    }
+
+    .igmbap-overview-item strong {
+        font-size: 11px;
+    }
+
+    .igmbap-university-details {
+        gap: 5px;
+    }
+
+    .igmbap-university-details strong {
+        font-size: 10px;
+    }
+
+    .igmbap-process-content {
+        padding: 13px;
+    }
+}
+
+/* 28. REDUCED MOTION */
+@media (prefers-reduced-motion:reduce) {
+
+    .igmbap-page *,
+    .igmbap-modal * {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+    }
+}
+
+
+
+/* =========================================================
+   READABILITY UPDATE | MBA COURSE PROFILE
+   Improved typography across desktop, tablet and mobile
+========================================================= */
+
+/* Base typography */
+.igmbap-page {
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* Section headings */
+.igmbap-section-tag {
+    font-size: 13px;
+}
+
+.igmbap-section-heading h2 {
+    font-size: clamp(28px, 3vw, 36px);
+}
+
+.igmbap-section-heading p {
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* Buttons */
+.igmbap-btn {
+    font-size: 14px;
+}
+
+.igmbap-nav-action {
+    font-size: 13px;
+}
+
+/* Hero */
+.igmbap-breadcrumb {
+    font-size: 13px;
+}
+
+.igmbap-hero-content > .igmbap-eyebrow {
+    font-size: 13px;
+}
+
+.igmbap-hero-content h1 {
+    font-size: clamp(36px, 4vw, 52px);
+}
+
+.igmbap-hero-content > p {
+    font-size: 16px;
+}
+
+.igmbap-hero-meta span {
+    font-size: 13px;
+}
+
+.igmbap-hero-floating strong {
+    font-size: 15px;
+}
+
+.igmbap-hero-floating small {
+    font-size: 13px;
+}
+
+/* Navigation */
+.igmbap-nav-link {
+    font-size: 13px;
+}
+
+.igmbap-nav-brand small {
+    font-size: 11px;
+}
+
+/* Overview */
+.igmbap-overview-item span {
+    font-size: 13px;
+}
+
+.igmbap-overview-item strong {
+    font-size: 16px;
+}
+
+/* About */
+.igmbap-about-card p {
+    font-size: 15px;
+}
+
+/* Specializations */
+.igmbap-specialization-card h3 {
+    font-size: 16px;
+}
+
+.igmbap-specialization-card p {
+    font-size: 14px;
+}
+
+.igmbap-specialization-info h3 {
+    font-size: 19px;
+}
+
+.igmbap-specialization-info p,
+.igmbap-specialization-info ul {
+    font-size: 14px;
+}
+
+/* Information note */
+.igmbap-information-note p {
+    font-size: 14px;
+}
+
+/* University finder */
+.igmbap-search input {
+    font-size: 15px;
+}
+
+.igmbap-search button {
+    font-size: 14px;
+}
+
+.igmbap-filter-field label {
+    font-size: 14px;
+}
+
+.igmbap-filter-field select {
+    font-size: 14px;
+}
+
+.igmbap-filter-bottom > span {
+    font-size: 14px;
+}
+
+.igmbap-reset-btn {
+    font-size: 13px;
+}
+
+.igmbap-results-heading h3 {
+    font-size: 20px;
+}
+
+.igmbap-results-heading span {
+    font-size: 14px;
+}
+
+/* University cards */
+.igmbap-recognition {
+    font-size: 12px;
+}
+
+.igmbap-university-card h3 {
+    font-size: 19px;
+}
+
+.igmbap-university-location {
+    font-size: 14px;
+}
+
+.igmbap-university-description {
+    font-size: 14px;
+    line-height: 1.75;
+}
+
+.igmbap-university-details span {
+    font-size: 12px;
+}
+
+.igmbap-university-details strong {
+    font-size: 14px;
+}
+
+.igmbap-compare-check,
+.igmbap-view-link {
+    font-size: 14px;
+}
+
+/* Empty state */
+.igmbap-empty h3 {
+    font-size: 19px;
+}
+
+.igmbap-empty p {
+    font-size: 14px;
+}
+
+/* Compare bar */
+.igmbap-compare-bar > div:first-child strong {
+    font-size: 15px;
+}
+
+.igmbap-compare-bar > div:first-child small {
+    font-size: 13px;
+}
+
+.igmbap-compare-actions button {
+    font-size: 13px;
+}
+
+/* Eligibility */
+.igmbap-info-card h3 {
+    font-size: 16px;
+}
+
+.igmbap-info-card p {
+    font-size: 14px;
+}
+
+/* Admission process */
+.igmbap-admission-heading h3 {
+    font-size: 24px;
+}
+
+.igmbap-admission-heading p {
+    font-size: 15px;
+}
+
+.igmbap-process-label {
+    font-size: 12px;
+}
+
+.igmbap-process-content h4 {
+    font-size: 18px;
+}
+
+.igmbap-process-content > p {
+    font-size: 15px;
+}
+
+.igmbap-process-content h5 {
+    font-size: 15px;
+}
+
+.igmbap-process-content li {
+    font-size: 14px;
+}
+
+.igmbap-process-outcome p {
+    font-size: 13px;
+}
+
+/* Syllabus */
+.igmbap-syllabus-overview-item strong {
+    font-size: 14px;
+}
+
+.igmbap-syllabus-overview-item span {
+    font-size: 13px;
+}
+
+.igmbap-semester-number {
+    font-size: 14px;
+}
+
+.igmbap-syllabus-summary-info strong {
+    font-size: 15px;
+}
+
+.igmbap-syllabus-summary-info span:not(.igmbap-semester-number) {
+    font-size: 13px;
+}
+
+.igmbap-semester-intro {
+    font-size: 15px;
+}
+
+.igmbap-subject-details h4 {
+    font-size: 15px;
+}
+
+.igmbap-subject-details p {
+    font-size: 13px;
+}
+
+/* Career section */
+.igmbap-career-intro h3 {
+    font-size: 18px;
+}
+
+.igmbap-career-intro p {
+    font-size: 14px;
+}
+
+.igmbap-career-details h3 {
+    font-size: 16px;
+}
+
+.igmbap-career-details p {
+    font-size: 14px;
+}
+
+.igmbap-career-footer span {
+    font-size: 13px;
+}
+
+/* FAQ */
+.igmbap-faq-item summary strong {
+    font-size: 15px;
+}
+
+.igmbap-faq-item > p {
+    font-size: 14px;
+}
+
+/* CTA */
+.igmbap-cta > div > span {
+    font-size: 13px;
+}
+
+.igmbap-cta h2 {
+    font-size: clamp(25px, 3vw, 34px);
+}
+
+.igmbap-cta p {
+    font-size: 15px;
+}
+
+/* Comparison modal */
+.igmbap-modal-header h2 {
+    font-size: 24px;
+}
+
+.igmbap-comparison-table th,
+.igmbap-comparison-table td {
+    font-size: 14px;
+}
+
+.igmbap-table-university strong {
+    font-size: 14px;
+}
+
+/* =========================================================
+   MOBILE READABILITY
+========================================================= */
+@media (max-width: 600px) {
+    .igmbap-page {
+        font-size: 15px;
+    }
+
+    .igmbap-section-heading h2 {
+        font-size: 26px;
+    }
+
+    .igmbap-section-heading p {
+        font-size: 14px;
+    }
+
+    .igmbap-hero-content h1 {
+        font-size: 34px;
+    }
+
+    .igmbap-hero-content > p {
+        font-size: 15px;
+    }
+
+    .igmbap-hero-meta span {
+        font-size: 12px;
+    }
+
+    .igmbap-overview-item span {
+        font-size: 12px;
+    }
+
+    .igmbap-overview-item strong {
+        font-size: 14px;
+    }
+
+    .igmbap-about-card p {
+        font-size: 14px;
+    }
+
+    .igmbap-specialization-card h3 {
+        font-size: 16px;
+    }
+
+    .igmbap-specialization-card p,
+    .igmbap-specialization-info p,
+    .igmbap-specialization-info ul {
+        font-size: 14px;
+    }
+
+    .igmbap-university-card h3 {
+        font-size: 18px;
+    }
+
+    .igmbap-university-description {
+        font-size: 14px;
+    }
+
+    .igmbap-university-details span {
+        font-size: 12px;
+    }
+
+    .igmbap-university-details strong {
+        font-size: 13px;
+    }
+
+    .igmbap-info-card h3 {
+        font-size: 16px;
+    }
+
+    .igmbap-info-card p {
+        font-size: 14px;
+    }
+
+    .igmbap-process-content h4 {
+        font-size: 16px;
+    }
+
+    .igmbap-process-content > p,
+    .igmbap-process-content li {
+        font-size: 14px;
+    }
+
+    .igmbap-syllabus-summary-info strong {
+        font-size: 14px;
+    }
+
+    .igmbap-semester-intro {
+        font-size: 14px;
+    }
+
+    .igmbap-subject-details h4 {
+        font-size: 14px;
+    }
+
+    .igmbap-subject-details p {
+        font-size: 13px;
+    }
+
+    .igmbap-career-intro p,
+    .igmbap-career-details p {
+        font-size: 14px;
+    }
+
+    .igmbap-faq-item summary strong {
+        font-size: 14px;
+    }
+
+    .igmbap-faq-item > p {
+        font-size: 14px;
+    }
+
+    .igmbap-cta h2 {
+        font-size: 25px;
+    }
+
+    .igmbap-cta p {
+        font-size: 14px;
+    }
+
+    .igmbap-comparison-table th,
+    .igmbap-comparison-table td {
+        font-size: 13px;
+    }
+
+    .igmbap-information-note p {
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 380px) {
+    .igmbap-hero-content h1 {
+        font-size: 30px;
+    }
+
+    .igmbap-section-heading h2 {
+        font-size: 24px;
+    }
+
+    .igmbap-university-details strong {
+        font-size: 12px;
+    }
+}
+
+
+

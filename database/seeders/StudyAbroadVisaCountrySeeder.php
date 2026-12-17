@@ -16,7 +16,7 @@ class StudyAbroadVisaCountrySeeder extends Seeder
             ['country' => 'Austria', 'country_code' => 'AT', 'flag' => '🇦🇹'],
             ['country' => 'Azerbaijan', 'country_code' => 'AZ', 'flag' => '🇦🇿'],
             ['country' => 'Bahrain', 'country_code' => 'BH', 'flag' => '🇧🇭'],
-            ['country' => 'Bangladesh', 'country_code' => 'BD', 'flag' => '🇧🇩'],
+            // ['country' => 'Bangladesh', 'country_code' => 'BD', 'flag' => '🇧🇩'],
             ['country' => 'Belarus', 'country_code' => 'BY', 'flag' => '🇧🇾'],
             ['country' => 'Belgium', 'country_code' => 'BE', 'flag' => '🇧🇪'],
             ['country' => 'Bosnia and Herzegovina', 'country_code' => 'BA', 'flag' => '🇧🇦'],

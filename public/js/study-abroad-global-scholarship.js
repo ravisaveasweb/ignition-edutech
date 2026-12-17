@@ -54,12 +54,39 @@ document.addEventListener('DOMContentLoaded', function () {
         if (countElement) countElement.textContent = inputs.length;
     }
 
-    // Update all dropdown counts
+
+    // Update dropdown trigger labels
+    function updateDropdownTrigger(dropdown) {
+        if (!dropdown) return;
+
+        const type = dropdown.dataset.dropdown;
+        const triggerLeft = dropdown.querySelector('.sgs-filter-trigger-left');
+        const triggerLabel = triggerLeft?.lastElementChild;
+
+        if (!triggerLabel || !type) return;
+
+        const defaultLabels = {
+            country: 'Country',
+            degree: 'Degree',
+            subject: 'Subject',
+            funding: 'Funding'
+        };
+
+        const selectedValues = getSelectedValues(type);
+
+        triggerLabel.textContent = selectedValues.length
+            ? selectedValues[0] + (selectedValues.length > 1 ? ' +' + (selectedValues.length - 1) : '')
+            : defaultLabels[type];
+    }
+
+    // Update all dropdown counts and labels
     function updateAllSelectedCounts() {
         dropdowns.forEach(function (dropdown) {
             updateSelectedCount(dropdown);
+            updateDropdownTrigger(dropdown);
         });
     }
+
 
     // Close all dropdowns
     function closeAllDropdowns(except = null) {
@@ -93,10 +120,11 @@ document.addEventListener('DOMContentLoaded', function () {
     }
 
     // Navigate with auto-scroll flag
+    
     function navigateToUrl(url) {
         try {
             sessionStorage.setItem(SCROLL_FLAG_KEY, '1');
-        } catch (e) {}
+        } catch (e) { }
         window.location.href = url;
     }
 
@@ -124,6 +152,7 @@ document.addEventListener('DOMContentLoaded', function () {
         const heroValue = heroSearch?.value.trim() || '';
         const searchValue = directoryValue || heroValue;
 
+
         if (searchValue) {
             params.set('search', searchValue);
         } else {
@@ -136,6 +165,15 @@ document.addEventListener('DOMContentLoaded', function () {
 
     // Apply filters
     function applyFilters() {
+        const searchValue = (directorySearch?.value || '').trim();
+        const hasFilters = filterTypes.some(type => getSelectedValues(type).length > 0);
+
+        if (searchValue || hasFilters) {
+            sessionStorage.setItem(SCROLL_FLAG_KEY, '1');
+        } else {
+            sessionStorage.removeItem(SCROLL_FLAG_KEY);
+        }
+
         navigateToUrl(buildFilterUrl());
     }
 
@@ -146,7 +184,7 @@ document.addEventListener('DOMContentLoaded', function () {
             if (link) {
                 try {
                     sessionStorage.setItem(SCROLL_FLAG_KEY, '1');
-                } catch (e) {}
+                } catch (e) { }
                 return;
             }
 
@@ -251,7 +289,8 @@ document.addEventListener('DOMContentLoaded', function () {
         if (event.key === 'Escape') closeAllDropdowns();
     });
 
-    // Dropdown search
+
+    // Dropdown search - keep selected options visible
     root.querySelectorAll('.sgs-dropdown-search').forEach(function (searchInput) {
         searchInput.addEventListener('input', function () {
             const searchValue = this.value.trim().toLowerCase();
@@ -259,12 +298,15 @@ document.addEventListener('DOMContentLoaded', function () {
             if (!menu) return;
 
             menu.querySelectorAll('.sgs-filter-option').forEach(function (option) {
-                const optionName = option.querySelector('.sgs-option-name');
-                const text = optionName?.textContent.trim().toLowerCase() || '';
-                option.style.display = !searchValue || text.includes(searchValue) ? '' : 'none';
+                const input = option.querySelector('input[data-dropdown-type]');
+                const text = option.querySelector('.sgs-option-name')?.textContent.trim().toLowerCase() || '';
+
+                option.style.display = (input?.checked || !searchValue || text.includes(searchValue)) ? '' : 'none';
             });
         });
     });
+
+
 
     // Filter option change
     dropdownInputs.forEach(function (input) {
@@ -399,13 +441,28 @@ document.addEventListener('DOMContentLoaded', function () {
     try {
         shouldScroll = sessionStorage.getItem(SCROLL_FLAG_KEY) === '1';
         if (shouldScroll) sessionStorage.removeItem(SCROLL_FLAG_KEY);
-    } catch (e) {}
+    } catch (e) { }
 
-    if (shouldScroll || hasSearchOrFilterParams()) {
+    if (shouldScroll) {
         requestAnimationFrame(function () {
             setTimeout(function () {
                 scrollToResults('smooth');
             }, 70);
+        });
+    }
+
+    // Directory search button
+    const directorySearchForm = root.querySelector('.sa-global-scholarship-directory-search');
+
+    if (directorySearchForm) {
+        directorySearchForm.addEventListener('submit', function () {
+            const searchValue = (directorySearch?.value || '').trim();
+
+            if (searchValue) {
+                sessionStorage.setItem(SCROLL_FLAG_KEY, '1');
+            } else {
+                sessionStorage.removeItem(SCROLL_FLAG_KEY);
+            }
         });
     }
 });

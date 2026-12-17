@@ -1505,3 +1505,41 @@
         font-size: 26px;
     }
 }
+
+
+
+
+/* DIRECTORY SEARCH BUTTON */
+.sgs-directory-search-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-width: 115px;
+    padding: 7px 20px;
+    border: none;
+    border-radius: 6px;
+    background: #eb933a;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: all 0.3s ease;
+}
+
+.sgs-directory-search-btn:hover {
+    background: #d7791f;
+}
+
+.sgs-directory-search-btn i {
+    font-size: 15px;
+}
+
+/* RESPONSIVE SEARCH BUTTON */
+@media (max-width: 576px) {
+    .sgs-directory-search-btn {
+        min-width: 42px;
+        padding: 5px 13px;
+    }
+}

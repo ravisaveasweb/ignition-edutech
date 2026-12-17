@@ -1,3 +1,4 @@
+<x-frontend-header/>
 <x-study-india-header />
 
 <link rel="stylesheet" href="{{ asset('css/university-recognition/university-recognition.css') }}">
