@@ -5,6 +5,7 @@
     <x-study-india-header />
 @else
     <x-frontend-header />
+    <x-study-india-header />
 @endif
 
 

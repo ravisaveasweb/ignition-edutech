@@ -5,6 +5,8 @@
     <x-study-india-header />
 @else
     <x-frontend-header />
+     <x-study-india-header />
+    
 @endif
 
 <link rel="stylesheet" href="{{ asset('css/college-news.css') }}?v=2">

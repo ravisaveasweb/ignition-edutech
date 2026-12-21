@@ -1,4 +1,4 @@
-<x-frontend-header/>
+<x-frontend-header />
 <x-study-india-header />
 
 <link rel="stylesheet" href="{{ asset('css/university-recognition/university-recognition.css') }}">
@@ -7,34 +7,40 @@
 @php
     $recognitionTypes = [
         [
-            'icon' => 'fa-university',
+            // 'icon' => 'fa-university',
+            'image' => 'img/university-recognitions/university-all-logo.png',
             'title' => 'University Recognition',
             'description' =>
                 'Understand the legal status and recognition of universities under applicable Indian laws.',
         ],
         [
-            'icon' => 'fa-award',
+            // 'icon' => 'fa-award',
+            'image' => 'img/university-recognitions/institutional-accreditation.png',
             'title' => 'Institutional Accreditation',
             'description' => 'Learn how institutions are assessed for educational quality and institutional standards.',
         ],
         [
-            'icon' => 'fa-certificate',
+            // 'icon' => 'fa-certificate',
+            'image' => 'img/university-recognitions/national-board.jpg',
             'title' => 'Programme Accreditation',
             'description' => 'Understand accreditation that applies to specific academic programmes.',
         ],
         [
-            'icon' => 'fa-shield-alt',
+            // 'icon' => 'fa-shield-alt',
+            'image' => 'img/university-recognitions/aicte.jpg',
             'title' => 'Regulatory Approval',
             'description' =>
                 'Learn about approvals and regulatory requirements applicable to specific courses and institutions.',
         ],
         [
-            'icon' => 'fa-laptop',
+            // 'icon' => 'fa-laptop',
+            'image' => 'img/university-recognitions/eductaions-bureau.jpg',
             'title' => 'Online Education Recognition',
             'description' => 'Understand the applicable entitlement requirements for online degree programmes.',
         ],
         [
-            'icon' => 'fa-book-open',
+            // 'icon' => 'fa-book-open',
+            'image' => 'img/university-recognitions/distance-learning.png',
             'title' => 'Distance Education Recognition',
             'description' => 'Learn how to check applicable approvals for Open and Distance Learning programmes.',
         ],
@@ -42,39 +48,45 @@
 
     $authorities = [
         [
-            'icon' => 'fa-landmark',
+            // 'icon' => 'fa-landmark',
+            'image' => 'img/university-recognitions/grants-commissions.jpg',
             'name' => 'University Grants Commission',
             'description' =>
                 'Responsible for coordination and maintenance of standards of university education in India.',
             'website' => 'https://www.ugc.gov.in/',
         ],
         [
-            'icon' => 'fa-award',
+            // 'icon' => 'fa-award',
+            'image' => 'img/university-recognitions/naac.jpg',
             'name' => 'National Assessment and Accreditation Council',
             'description' => 'Assesses and accredits higher education institutions through its applicable framework.',
             'website' => 'https://www.naac.gov.in/',
         ],
         [
-            'icon' => 'fa-gears',
+            // 'icon' => 'fa-gears',
+            'image' => 'img/university-recognitions/aicte.jpg',
             'name' => 'All India Council for Technical Education',
             'description' => 'Oversees technical education within its statutory and regulatory responsibilities.',
             'website' => 'https://www.aicte-india.org/',
         ],
         [
-            'icon' => 'fa-laptop',
+            // 'icon' => 'fa-laptop',
+            'image' => 'img/university-recognitions/eductaions-bureau.jpg',
             'name' => 'Distance Education Bureau',
             'description' => 'Handles regulatory functions concerning Open and Distance Learning and online education.',
             'website' => 'https://deb.ugc.ac.in/',
         ],
         [
-            'icon' => 'fa-certificate',
+            // 'icon' => 'fa-certificate',
+            'image' => 'img/university-recognitions/national-board.jpg',
             'name' => 'National Board of Accreditation',
             'description' =>
                 'Accredits eligible technical and professional programmes under its accreditation framework.',
             'website' => 'https://www.nbaind.org/',
         ],
         [
-            'icon' => 'fa-chart-bar',
+            // 'icon' => 'fa-chart-bar',
+            'image' => 'img/university-recognitions/nirf.jpg',
             'name' => 'National Institutional Ranking Framework',
             'description' =>
                 'Provides institutional rankings based on defined performance parameters. Rankings are not the same as recognition or accreditation.',
@@ -85,49 +97,57 @@
     $professionalCouncils = [
         [
             'class' => 'ur-medical',
-            'icon' => 'fa-solid fa-user-doctor',
+            // 'icon' => 'fa-solid fa-user-doctor',
+            'image' => 'img/university-recognitions/nmc.jpg',
             'short_name' => 'NMC',
             'name' => 'Medical Education',
         ],
         [
             'class' => 'ur-legal',
-            'icon' => 'fa-solid fa-scale-balanced',
+            // 'icon' => 'fa-solid fa-scale-balanced',
+            'image' => 'img/university-recognitions/bci.png',
             'short_name' => 'BCI',
             'name' => 'Legal Education',
         ],
         [
             'class' => 'ur-teacher',
-            'icon' => 'fa-solid fa-chalkboard-user',
+            // 'icon' => 'fa-solid fa-chalkboard-user',
+            'image' => 'img/university-recognitions/ncte.png',
             'short_name' => 'NCTE',
             'name' => 'Teacher Education',
         ],
         [
             'class' => 'ur-pharmacy',
-            'icon' => 'fa-solid fa-prescription-bottle-medical',
+            // 'icon' => 'fa-solid fa-prescription-bottle-medical',
+            'image' => 'img/university-recognitions/pci.png',
             'short_name' => 'PCI',
             'name' => 'Pharmacy Education',
         ],
         [
             'class' => 'ur-nursing',
-            'icon' => 'fa-solid fa-user-nurse',
+            // 'icon' => 'fa-solid fa-user-nurse',
+            'image' => 'img/university-recognitions/inc.png',
             'short_name' => 'INC',
             'name' => 'Nursing Education',
         ],
         [
             'class' => 'ur-architecture',
-            'icon' => 'fa-solid fa-building',
+            // 'icon' => 'fa-solid fa-building',
+            'image' => 'img/university-recognitions/coa.png',
             'short_name' => 'COA',
             'name' => 'Architecture Education',
         ],
         [
             'class' => 'ur-dental',
-            'icon' => 'fa-solid fa-tooth',
+            // 'icon' => 'fa-solid fa-tooth',
+            'image' => 'img/university-recognitions/dci.png',
             'short_name' => 'DCI',
             'name' => 'Dental Education',
         ],
         [
             'class' => 'ur-agriculture',
-            'icon' => 'fa-solid fa-seedling',
+            // 'icon' => 'fa-solid fa-seedling',
+            'image' => 'img/university-recognitions/icar.png',
             'short_name' => 'ICAR',
             'name' => 'Agricultural Education',
         ],
@@ -341,7 +361,8 @@
                 @foreach ($recognitionTypes as $type)
                     <article class="ur-type-card">
                         <span class="ur-type-icon">
-                            <i class="fas {{ $type['icon'] }}"></i>
+                            {{-- <i class="fas {{ $type['icon'] }}"></i> --}}
+                            <img src="{{ asset($type['image']) }}" class="ur-authority-icon" loading="lazy">
                         </span>
 
                         <h3>{{ $type['title'] }}</h3>
@@ -375,7 +396,8 @@
                     <article class="ur-authority-card">
 
                         <div class="ur-authority-symbol">
-                            <i class="fas {{ $authority['icon'] }}"></i>
+                            {{-- <i class="fas {{ $authority['icon'] }}"></i> --}}
+                            <img src="{{ asset($authority['image']) }}" class="ur-authority-icon">
                         </div>
 
                         <h3>{{ $authority['name'] }}</h3>
@@ -412,7 +434,9 @@
 
                 @foreach ($professionalCouncils as $council)
                     <div class="ur-council-item {{ $council['class'] }}">
-                        <i class="{{ $council['icon'] }}"></i>
+                        {{-- <i class="{{ $council['icon'] }}"></i> --}}
+                        <img src="{{ asset($council['image']) }}" alt="{{ $council['short_name'] }} Logo"
+                            class="ur-council-image" loading="lazy">
                         <strong>{{ $council['short_name'] }}</strong>
                         <span>{{ $council['name'] }}</span>
                     </div>

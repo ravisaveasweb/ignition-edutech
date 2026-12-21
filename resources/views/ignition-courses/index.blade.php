@@ -1,102 +1,30 @@
 <link rel="stylesheet" href="{{ asset('css/ignition-courses/ignition-courses-index.css') }}">
 
+<x-frontend-header/>
 <x-study-india-header />
 
 @php
-    // Temporary frontend data. Connect to database later.
-    $courseCategories = ['All Courses', 'Management', 'Commerce', 'Computer Applications', 'Engineering'];
+    // Dynamic data is supplied by CommonCourseController.
+    $categories = collect($courseCategories)->filter()->values();
 
-    $courses = [
-        [
-            'name' => 'Master of Business Administration',
-            'short_name' => 'MBA',
-            'category' => 'Management',
-            'level' => 'Postgraduate',
-            'duration' => '2 Years',
-            'mode' => 'Online / Distance / Regular',
-            'description' =>
-                'Build management, leadership and business skills with a programme designed for career growth.',
-            'slug' => 'mba',
-            'tags' => ['Popular', 'Career Focused'],
-        ],
-        [
-            'name' => 'Bachelor of Business Administration',
-            'short_name' => 'BBA',
-            'category' => 'Management',
-            'level' => 'Undergraduate',
-            'duration' => '3 Years',
-            'mode' => 'Online / Distance / Regular',
-            'description' => 'Develop a strong foundation in business operations, marketing, finance and management.',
-            'slug' => 'bba',
-            'tags' => ['Undergraduate'],
-        ],
-        [
-            'name' => 'Bachelor of Computer Applications',
-            'short_name' => 'BCA',
-            'category' => 'Computer Applications',
-            'level' => 'Undergraduate',
-            'duration' => '3 Years',
-            'mode' => 'Online / Distance / Regular',
-            'description' => 'Explore programming, software development, databases and modern computing technologies.',
-            'slug' => 'bca',
-            'tags' => ['Technology'],
-        ],
-        [
-            'name' => 'Master of Computer Applications',
-            'short_name' => 'MCA',
-            'category' => 'Computer Applications',
-            'level' => 'Postgraduate',
-            'duration' => '2 Years',
-            'mode' => 'Online / Distance / Regular',
-            'description' =>
-                'Advance your technical knowledge in software engineering, computing and application development.',
-            'slug' => 'mca',
-            'tags' => ['Postgraduate'],
-        ],
-        [
-            'name' => 'Bachelor of Commerce',
-            'short_name' => 'B.Com',
-            'category' => 'Commerce',
-            'level' => 'Undergraduate',
-            'duration' => '3 Years',
-            'mode' => 'Online / Distance / Regular',
-            'description' => 'Understand accounting, taxation, business law, economics and financial management.',
-            'slug' => 'bcom',
-            'tags' => ['Commerce'],
-        ],
-        [
-            'name' => 'Master of Commerce',
-            'short_name' => 'M.Com',
-            'category' => 'Commerce',
-            'level' => 'Postgraduate',
-            'duration' => '2 Years',
-            'mode' => 'Online / Distance / Regular',
-            'description' => 'Strengthen your understanding of advanced accounting, finance, economics and commerce.',
-            'slug' => 'mcom',
-            'tags' => ['Postgraduate'],
-        ],
-        [
-            'name' => 'Bachelor of Technology',
-            'short_name' => 'B.Tech',
-            'category' => 'Engineering',
-            'level' => 'Undergraduate',
-            'duration' => '4 Years',
-            'mode' => 'Regular',
-            'description' => 'Build technical expertise through engineering fundamentals and specialised disciplines.',
-            'slug' => 'btech',
-            'tags' => ['Engineering'],
-        ],
-        [
-            'name' => 'Master of Technology',
-            'short_name' => 'M.Tech',
-            'category' => 'Engineering',
-            'level' => 'Postgraduate',
-            'duration' => '2 Years',
-            'mode' => 'Regular',
-            'description' => 'Develop advanced engineering knowledge and technical specialisation.',
-            'slug' => 'mtech',
-            'tags' => ['Engineering'],
-        ],
+    $popularCourses = $courses->where('is_popular', true)->take(3);
+
+    if ($popularCourses->isEmpty()) {
+        $popularCourses = $courses->take(3);
+    }
+
+    $streamIcons = [
+        'Management' => 'fa-chart-line',
+        'Commerce' => 'fa-calculator',
+        'Computer Applications' => 'fa-laptop-code',
+        'Engineering' => 'fa-gears',
+    ];
+
+    $streamDescriptions = [
+        'Management' => 'Management and business programmes',
+        'Commerce' => 'Commerce, accounting and finance programmes',
+        'Computer Applications' => 'Computer and technology programmes',
+        'Engineering' => 'Engineering and technical programmes',
     ];
 @endphp
 
@@ -124,7 +52,7 @@
                         <span>Course options</span>
                     </div>
                     <div>
-                        <strong>5</strong>
+                        <strong>{{ $categories->count() }}</strong>
                         <span>Study areas</span>
                     </div>
                     <div>
@@ -176,41 +104,19 @@
             </div>
 
             <div class="iedu-cidx-stream-grid">
-                <button type="button" class="iedu-cidx-stream-card" data-stream="Management">
-                    <span class="iedu-cidx-stream-icon"><i class="fa-solid fa-chart-line"></i></span>
-                    <span class="iedu-cidx-stream-info">
-                        <strong>Management</strong>
-                        <small>MBA, BBA and business programmes</small>
-                    </span>
-                    <i class="fa-solid fa-arrow-right"></i>
-                </button>
-
-                <button type="button" class="iedu-cidx-stream-card" data-stream="Commerce">
-                    <span class="iedu-cidx-stream-icon"><i class="fa-solid fa-calculator"></i></span>
-                    <span class="iedu-cidx-stream-info">
-                        <strong>Commerce</strong>
-                        <small>B.Com, M.Com and finance programmes</small>
-                    </span>
-                    <i class="fa-solid fa-arrow-right"></i>
-                </button>
-
-                <button type="button" class="iedu-cidx-stream-card" data-stream="Computer Applications">
-                    <span class="iedu-cidx-stream-icon"><i class="fa-solid fa-laptop-code"></i></span>
-                    <span class="iedu-cidx-stream-info">
-                        <strong>Computer Applications</strong>
-                        <small>BCA, MCA and technology programmes</small>
-                    </span>
-                    <i class="fa-solid fa-arrow-right"></i>
-                </button>
-
-                <button type="button" class="iedu-cidx-stream-card" data-stream="Engineering">
-                    <span class="iedu-cidx-stream-icon"><i class="fa-solid fa-gears"></i></span>
-                    <span class="iedu-cidx-stream-info">
-                        <strong>Engineering</strong>
-                        <small>B.Tech, M.Tech and technical programmes</small>
-                    </span>
-                    <i class="fa-solid fa-arrow-right"></i>
-                </button>
+                @foreach ($categories as $category)
+                    <button type="button" class="iedu-cidx-stream-card"
+                        data-stream="{{ $category }}">
+                        <span class="iedu-cidx-stream-icon">
+                            <i class="fa-solid {{ $streamIcons[$category] ?? 'fa-book-open' }}"></i>
+                        </span>
+                        <span class="iedu-cidx-stream-info">
+                            <strong>{{ $category }}</strong>
+                            <small>{{ $streamDescriptions[$category] ?? 'Explore courses in this study area' }}</small>
+                        </span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                @endforeach
             </div>
         </div>
     </section>
@@ -269,9 +175,12 @@
 
             {{-- CATEGORY TABS --}}
             <div class="iedu-cidx-category-list" id="iedu-cidx-categories">
-                @foreach ($courseCategories as $index => $category)
-                    <button type="button" class="iedu-cidx-category-btn {{ $index === 0 ? 'active' : '' }}"
-                        data-category="{{ $index === 0 ? 'all' : $category }}">
+                <button type="button" class="iedu-cidx-category-btn active" data-category="all">
+                    All Courses
+                </button>
+                @foreach ($categories as $category)
+                    <button type="button" class="iedu-cidx-category-btn"
+                        data-category="{{ $category }}">
                         {{ $category }}
                     </button>
                 @endforeach
@@ -295,7 +204,7 @@
                         </div>
 
                         <div class="iedu-cidx-card-tags">
-                            @foreach ($course['tags'] as $tag)
+                            @foreach (($course['tags'] ?? []) as $tag)
                                 <span>{{ $tag }}</span>
                             @endforeach
                         </div>
@@ -363,62 +272,29 @@
             </div>
 
             <div class="iedu-cidx-popular-grid">
-                <article class="iedu-cidx-popular-card iedu-cidx-popular-featured">
-                    <div class="iedu-cidx-popular-art">
-                        <span>MBA</span>
-                        <i class="fa-solid fa-briefcase"></i>
-                    </div>
-                    <div class="iedu-cidx-popular-content">
-                        <span class="iedu-cidx-popular-label">MANAGEMENT</span>
-                        <h3>Master of Business Administration</h3>
-                        <p>Explore business, leadership, finance and management specialisations.</p>
-                        <div class="iedu-cidx-popular-meta">
-                            <span><i class="fa-regular fa-clock"></i> 2 Years</span>
-                            <span><i class="fa-solid fa-graduation-cap"></i> Postgraduate</span>
+                @forelse ($popularCourses as $popularCourse)
+                    <article class="iedu-cidx-popular-card {{ $loop->first ? 'iedu-cidx-popular-featured' : '' }}">
+                        <div class="iedu-cidx-popular-art">
+                            <span>{{ $popularCourse->short_name }}</span>
+                            <i class="fa-solid fa-graduation-cap"></i>
                         </div>
-                        <a href="{{ route('ignition-courses.show', 'mba') }}">
-                            Explore MBA <i class="fa-solid fa-arrow-right"></i>
-                        </a>
-                    </div>
-                </article>
-
-                <article class="iedu-cidx-popular-card">
-                    <div class="iedu-cidx-popular-art">
-                        <span>BCA</span>
-                        <i class="fa-solid fa-code"></i>
-                    </div>
-                    <div class="iedu-cidx-popular-content">
-                        <span class="iedu-cidx-popular-label">COMPUTER APPLICATIONS</span>
-                        <h3>Bachelor of Computer Applications</h3>
-                        <p>Build foundations in programming, software and computing.</p>
-                        <div class="iedu-cidx-popular-meta">
-                            <span><i class="fa-regular fa-clock"></i> 3 Years</span>
-                            <span><i class="fa-solid fa-graduation-cap"></i> Undergraduate</span>
+                        <div class="iedu-cidx-popular-content">
+                            <span class="iedu-cidx-popular-label">{{ strtoupper($popularCourse->category ?? 'COURSE') }}</span>
+                            <h3>{{ $popularCourse->name }}</h3>
+                            <p>{{ $popularCourse->description }}</p>
+                            <div class="iedu-cidx-popular-meta">
+                                <span><i class="fa-regular fa-clock"></i> {{ $popularCourse->duration }}</span>
+                                <span><i class="fa-solid fa-graduation-cap"></i> {{ $popularCourse->level }}</span>
+                            </div>
+                            <a href="{{ route('ignition-courses.show', $popularCourse->slug) }}">
+                                Explore {{ $popularCourse->short_name }}
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
                         </div>
-                        <a href="{{ route('ignition-courses.show', 'bca') }}">
-                            Explore BCA <i class="fa-solid fa-arrow-right"></i>
-                        </a>
-                    </div>
-                </article>
-
-                <article class="iedu-cidx-popular-card">
-                    <div class="iedu-cidx-popular-art">
-                        <span>BBA</span>
-                        <i class="fa-solid fa-chart-pie"></i>
-                    </div>
-                    <div class="iedu-cidx-popular-content">
-                        <span class="iedu-cidx-popular-label">MANAGEMENT</span>
-                        <h3>Bachelor of Business Administration</h3>
-                        <p>Understand business operations, marketing and management.</p>
-                        <div class="iedu-cidx-popular-meta">
-                            <span><i class="fa-regular fa-clock"></i> 3 Years</span>
-                            <span><i class="fa-solid fa-graduation-cap"></i> Undergraduate</span>
-                        </div>
-                        <a href="{{ route('ignition-courses.show', 'bba') }}">
-                            Explore BBA <i class="fa-solid fa-arrow-right"></i>
-                        </a>
-                    </div>
-                </article>
+                    </article>
+                @empty
+                    <p>No popular courses are available at the moment.</p>
+                @endforelse
             </div>
         </div>
     </section>
@@ -480,7 +356,7 @@
                         A good course choice starts with understanding your interests,
                         academic background and future direction.
                     </p>
-                    <a href="{{ url('/#counselling') }}" class="iedu-cidx-choice-link">
+                    <a href="{{ url('/#counselling') }}" class="iedu-cidx-choice-link ign-enquiry-popup-trigger" data-source="Course - Home page">
                         Get expert guidance <i class="fa-solid fa-arrow-right"></i>
                     </a>
                 </div>
@@ -622,6 +498,7 @@
 
 
 </main>
+<x-university-enquiry-popup :courses="$applicationCourses ?? []" />
 
 <x-new-footer />
 

@@ -24,6 +24,7 @@ use App\Http\Controllers\CommonUniversityController;
 use App\Http\Controllers\IndiaScholarshipController;
 use App\Http\Controllers\UniversityRecognitionController;
 use App\Http\Controllers\IgnitionCourseController;
+use App\Http\Controllers\CommonCourseController;
 
 
 
@@ -510,11 +511,12 @@ Route::get('/university-recognition', [
 // University Recognition End
 
 
-
-// All courses listing page
-Route::get('/ignition-courses', [IgnitionCourseController::class, 'index'])
+// All courses listing page Start
+Route::get('/ignition-courses', [CommonCourseController::class, 'index'])
     ->name('ignition-courses.index');
 
 // Individual course details page
-Route::get('/ignition-courses/{slug}', [IgnitionCourseController::class, 'show'])
+Route::get('/ignition-courses/{slug}', [CommonCourseController::class, 'show'])
     ->name('ignition-courses.show');
+
+// All courses listing page End

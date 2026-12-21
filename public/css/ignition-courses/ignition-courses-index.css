@@ -1730,7 +1730,7 @@
 
 .iedu-cidx-streams {
     position: relative;
-    padding: 82px 0 75px;
+    padding: 65px 0 45px;
 }
 
 .iedu-cidx-stream-grid {
@@ -1799,7 +1799,7 @@
 
 .iedu-cidx-explorer {
     position: relative;
-    padding: 88px 0;
+    padding: 40px 0 45px;
     background:
         radial-gradient(circle at 5% 10%, rgba(235, 147, 58, 0.07), transparent 25%),
         #f2f5f9;
@@ -2024,7 +2024,7 @@
 --------------------------------------------------------- */
 
 .iedu-cidx-popular {
-    padding: 88px 0;
+    padding: 40px 0 45px;
 }
 
 .iedu-cidx-popular-grid {
@@ -2081,7 +2081,7 @@
 --------------------------------------------------------- */
 
 .iedu-cidx-mode-guide {
-    padding: 88px 0;
+    padding: 40px 0 45px;
     background: #f2f5f9;
 }
 
@@ -2136,7 +2136,7 @@
 --------------------------------------------------------- */
 
 .iedu-cidx-choice {
-    padding: 90px 0;
+    padding: 40px 0 45px;
 }
 
 .iedu-cidx-choice-layout {
@@ -2177,7 +2177,7 @@
 --------------------------------------------------------- */
 
 .iedu-cidx-admission {
-    padding: 88px 0;
+    padding: 40px 0 45px;
     background: #f2f5f9;
 }
 
@@ -2215,7 +2215,7 @@
 --------------------------------------------------------- */
 
 .iedu-cidx-faq {
-    padding: 88px 0;
+    padding: 40px 0 45px;
 }
 
 .iedu-cidx-faq-list {

@@ -658,7 +658,7 @@
     transition: all .3s ease;
 }
 
-.ur-type-card:nth-child(1) .ur-type-icon {
+/* .ur-type-card:nth-child(1) .ur-type-icon {
     color: #2563eb;
     background: #eaf1ff;
 }
@@ -710,7 +710,7 @@
 
 .ur-type-card:nth-child(6):hover .ur-type-icon {
     background: #0891b2;
-}
+} */
 
 .ur-type-card:hover .ur-type-icon {
     color: #fff;
@@ -845,7 +845,7 @@
     font-size: 25px;
     transition: all .3s ease;
 }
-
+/* 
 .ur-authority-card:nth-child(1) .ur-authority-symbol {
     color: #2563eb;
     background: #eaf1ff;
@@ -898,7 +898,81 @@
 
 .ur-authority-card:nth-child(6):hover .ur-authority-symbol {
     background: #0891b2;
+} */
+
+
+/* =====================================================
+   AUTHORITY CARD SYMBOL COLORS
+   Matched with institutional logo identities
+===================================================== */
+
+/* 01. University Grants Commission (UGC) */
+/* .ur-authority-card:nth-child(1) .ur-authority-symbol {
+    color: #A51C30;
+    background: #FCEDEF;
 }
+
+.ur-authority-card:nth-child(1):hover .ur-authority-symbol {
+    color: #ffffff;
+    background: #A51C30;
+} */
+
+/* 02. National Assessment and Accreditation Council (NAAC) */
+/* .ur-authority-card:nth-child(2) .ur-authority-symbol {
+    color: #C62828;
+    background: #FCECEC;
+}
+
+.ur-authority-card:nth-child(2):hover .ur-authority-symbol {
+    color: #ffffff;
+    background: #C62828;
+} */
+
+/* 03. All India Council for Technical Education (AICTE) */
+/* .ur-authority-card:nth-child(3) .ur-authority-symbol {
+    color: #174A85;
+    background: #EAF1FA;
+}
+
+.ur-authority-card:nth-child(3):hover .ur-authority-symbol {
+    color: #ffffff;
+    background: #174A85;
+} */
+
+/* 04. Distance Education Bureau (DEB) */
+/* .ur-authority-card:nth-child(4) .ur-authority-symbol {
+    color: #2463A6;
+    background: #EAF2FC;
+}
+
+.ur-authority-card:nth-child(4):hover .ur-authority-symbol {
+    color: #ffffff;
+    background: #2463A6;
+} */
+
+/* 05. National Board of Accreditation (NBA) */
+/* .ur-authority-card:nth-child(5) .ur-authority-symbol {
+    color: #008C95;
+    background: #E5F6F5;
+}
+
+.ur-authority-card:nth-child(5):hover .ur-authority-symbol {
+    color: #ffffff;
+    background: #008C95;
+} */
+
+/* 06. National Institutional Ranking Framework (NIRF) */
+/* .ur-authority-card:nth-child(6) .ur-authority-symbol {
+    color: #183B65;
+    background: #EAF0F8;
+}
+
+.ur-authority-card:nth-child(6):hover .ur-authority-symbol {
+    color: #ffffff;
+    background: #183B65;
+} */
+
+
 
 .ur-authority-card:hover .ur-authority-symbol {
     color: #fff;
@@ -3040,3 +3114,71 @@ width: 100%;
 
 
 /* search bar button end  */
+
+/* University Recognition Authorities in India Start */
+
+.ur-authority-icon {
+    width: 46px;
+    height: 46px;
+    object-fit: contain;
+    display: block;
+    padding: 5px;
+    border-radius: 12px;
+    background: linear-gradient(145deg, #fff7ed, #ffead5);
+    border: 1px solid rgba(235, 147, 58, 0.18);
+    box-shadow: 0 4px 12px rgba(10, 37, 64, 0.06);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.ur-authority-icon:hover {
+    transform: translateY(-3px) scale(1.07);
+    box-shadow: 0 7px 16px rgba(215, 121, 31, 0.16);
+}
+
+@media (max-width: 576px) {
+    .ur-authority-icon {
+        width: 38px;
+        height: 38px;
+        padding: 4px;
+        border-radius: 10px;
+    }
+}
+
+/* University Recognition Authorities in India End */
+
+
+/* Professional Regulatory Councils in India start */
+
+.ur-council-image {
+    width: 53px;
+    height: 53px;
+    object-fit: contain;
+    display: block;
+    flex-shrink: 0;
+    padding: 5px;
+    border-radius: 12px;
+    background: linear-gradient(145deg, #ffffff, #f4f7fb);
+    border: 1px solid rgba(10, 37, 64, 0.09);
+    box-shadow: 0 4px 12px rgba(10, 37, 64, 0.06);
+    transition: all 0.35s ease;
+}
+
+.ur-council-image:hover {
+    transform: translateY(-3px) scale(1.06);
+    background: #fff8f0;
+    border-color: rgba(235, 147, 58, 0.4);
+    box-shadow: 0 8px 18px rgba(215, 121, 31, 0.13);
+}
+
+@media (max-width: 576px) {
+    .ur-council-image {
+        width: 39px;
+        height: 39px;
+        padding: 4px;
+        border-radius: 10px;
+    }
+}
+
+/* Professional Regulatory Councils in India End */
+
+

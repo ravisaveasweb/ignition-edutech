@@ -677,7 +677,14 @@
                     Online university
                 </a>
 
-                <a href="{{ route('study-india.india-scholarships.index') }}#ign-univ-directory-online ">
+                 <a href="{{ route('ignition-courses.index') }} ">
+                    <span>
+                        <i class="bi bi-journal-richtext"></i>
+                    </span>
+                   Academic Programs
+                </a>
+
+                <a href="{{ route('study-india.india-scholarships.index') }}">
                     <span>
                         <i class="bi bi-laptop"></i>
                     </span>

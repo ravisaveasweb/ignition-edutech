@@ -4,10 +4,11 @@
 @if (session('study_abroad_user_id'))
     <x-study-abroad-header />
 @elseif (session('study_india_user_id'))
-<x-frontend-header />
+    <x-frontend-header />
     <x-study-india-header />
 @else
     <x-frontend-header />
+    <x-study-india-header />
 @endif
 
 <link rel="stylesheet" href="{{ asset('css/student-questions.css') }}?v=3">
