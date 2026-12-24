@@ -1,6 +1,6 @@
 <link rel="stylesheet" href="{{ asset('css/ignition-courses/ignition-courses-show.css') }}">
 
-<x-frontend-header/>
+<x-frontend-header />
 <x-study-india-header />
 
 <main class="igmbap-page" id="igmbap-page">
@@ -51,7 +51,14 @@
                         {{-- <img src="{{ $course['image'] ? asset($course['image']) : asset('img/campus/legacy-excellence.jpg') }}"
                             alt="{{ $course['short_name'] }} students and university learning"> --}}
 
-                        <img src="{{ !empty($course['image']) ? asset($course['image']) : asset('img/campus/legacy-excellence.jpg') }}"
+                        {{-- <img src="{{ !empty($course['image']) ? asset($course['image']) : asset('img/campus/legacy-excellence.jpg') }}"
+                            alt="{{ $course['short_name'] }} students and university learning"> --}}
+
+                        <img src="{{ !empty($course['image'])
+                            ? (str_starts_with($course['image'], 'img/')
+                                ? asset($course['image'])
+                                : asset('storage/' . ltrim(str_replace('storage/', '', $course['image']), '/')))
+                            : asset('img/campus/legacy-excellence.jpg') }}"
                             alt="{{ $course['short_name'] }} students and university learning">
                     </div>
 
@@ -399,12 +406,23 @@
 
                         <div class="igmbap-university-top">
                             <div class="igmbap-university-logo">
-                                @if (!empty($university['logo']))
+                                {{-- @if (!empty($university['logo']))
                                     <img src="{{ asset($university['logo']) }}" alt="{{ $university['name'] }} Logo"
                                         style="width: 100%; height: 100%; object-fit: contain;" loading="lazy">
                                 @else
                                     <i class="fa-solid fa-building-columns"></i>
+                                @endif --}}
+
+                                @if (!empty($university['logo']))
+                                    <img src="{{ str_starts_with($university['logo'], 'img/')
+                                        ? asset($university['logo'])
+                                        : asset('storage/' . ltrim(str_replace('storage/', '', $university['logo']), '/')) }}"
+                                        alt="{{ $university['name'] }} Logo"
+                                        style="width: 100%; height: 100%; object-fit: contain;" loading="lazy">
+                                @else
+                                    <i class="fa-solid fa-building-columns"></i>
                                 @endif
+
                             </div>
 
 

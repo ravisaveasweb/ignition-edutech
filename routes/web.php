@@ -520,3 +520,4 @@ Route::get('/ignition-courses/{slug}', [CommonCourseController::class, 'show'])
     ->name('ignition-courses.show');
 
 // All courses listing page End
+

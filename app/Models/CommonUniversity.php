@@ -113,4 +113,60 @@ class CommonUniversity extends Model
             ->where('status', true)
             ->orderBy('sort_order');
     }
+
+    // admin
+
+
+    // Admin-only relationships (include active and inactive content)
+
+    public function recognitionsForAdmin(): HasMany
+    {
+        return $this->hasMany(CommonUniversityRecognition::class)->orderBy('sort_order');
+    }
+
+    public function specializationsForAdmin(): HasMany
+    {
+        return $this->hasMany(CommonUniversitySpecialization::class)->orderBy('sort_order');
+    }
+
+    public function benefitsForAdmin(): HasMany
+    {
+        return $this->hasMany(CommonUniversityBenefit::class)->orderBy('sort_order');
+    }
+
+    public function learningFeaturesForAdmin(): HasMany
+    {
+        return $this->hasMany(CommonUniversityLearningFeature::class)->orderBy('sort_order');
+    }
+
+    public function admissionStepsForAdmin(): HasMany
+    {
+        return $this->hasMany(CommonUniversityAdmissionStep::class)->orderBy('sort_order');
+    }
+
+    public function documentsForAdmin(): HasMany
+    {
+        return $this->hasMany(CommonUniversityDocument::class)->orderBy('sort_order');
+    }
+
+    public function careerRolesForAdmin(): HasMany
+    {
+        return $this->hasMany(CommonUniversityCareerRole::class)->orderBy('sort_order');
+    }
+
+    public function statisticsForAdmin(): HasMany
+    {
+        return $this->hasMany(CommonUniversityStatistic::class)->orderBy('sort_order');
+    }
+
+    public function reviewsForAdmin(): HasMany
+    {
+        return $this->hasMany(CommonUniversityReview::class)->orderBy('sort_order');
+    }
+
+    public function faqsForAdmin(): HasMany
+    {
+        return $this->hasMany(CommonUniversityFaq::class)->orderBy('sort_order');
+    }
+
 }

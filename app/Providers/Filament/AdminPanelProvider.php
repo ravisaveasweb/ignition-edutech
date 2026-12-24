@@ -19,6 +19,8 @@ use Illuminate\Routing\Middleware\SubstituteBindings;
 use Illuminate\Session\Middleware\StartSession;
 use Illuminate\View\Middleware\ShareErrorsFromSession;
 use Filament\Support\Assets\Css;
+use Filament\View\PanelsRenderHook;
+use Illuminate\Support\HtmlString;
 
 
 class AdminPanelProvider extends PanelProvider
@@ -36,7 +38,22 @@ class AdminPanelProvider extends PanelProvider
                 'primary' => Color::Blue,
             ])
 
+            // Load Font Awesome in the admin page head
+            ->renderHook(
+                PanelsRenderHook::HEAD_END,
+                fn(): HtmlString => new HtmlString(
+                    '<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">'
+                )
+            )
+
             ->assets([
+
+                Css::make(
+                    'common-table',
+                    asset('css/filament/filament/common-course-table.css')
+                ),
+
+
                 Css::make(
                     'counselling-enquiry-view',
                     asset('css/filament/filament/counselling-enquiry-view.css')
@@ -89,17 +106,17 @@ class AdminPanelProvider extends PanelProvider
                     asset('css/filament/filament/ign-blog-authors.css')
                 ),
 
-                 Css::make(
+                Css::make(
                     'ign-cities-table',
                     asset('css/filament/filament/ign-cities-table.css')
                 ),
 
-                 Css::make(
+                Css::make(
                     'ign-states-table',
                     asset('css/filament/filament/ign-states-table.css')
                 ),
 
-                
+
             ])
 
 

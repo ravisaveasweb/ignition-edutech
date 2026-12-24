@@ -1,4 +1,3 @@
-
 <link rel="stylesheet" href="{{ asset('css/common-universities/common-university-show.css') }}">
 
 <x-frontend-header />
@@ -7,14 +6,19 @@
 <main class="cu-profile-page">
 
     {{-- HERO --}}
-    <section
-        class="cu-profile-hero"
-        @if($university->hero_image)
+    <section {{-- class="cu-profile-hero"
+        @if ($university->hero_image)
             style="--cu-hero-image:url('{{ asset($university->hero_image) }}');"
         @else
             style="--cu-hero-image:url('{{ asset('img/campus/legacy-excellence.jpg') }}');"
-        @endif
-    >
+        @endif --}} class="cu-profile-hero"
+        style="--cu-hero-image: url('{{ !empty($university->hero_image)
+            ? (str_starts_with($university->hero_image, 'http://') || str_starts_with($university->hero_image, 'https://')
+                ? $university->hero_image
+                : (str_starts_with($university->hero_image, 'img/') || str_starts_with($university->hero_image, 'storage/')
+                    ? asset($university->hero_image)
+                    : asset('storage/' . ltrim(str_replace('storage/', '', $university->hero_image), '/'))))
+            : asset('img/campus/legacy-excellence.jpg') }}');">
 
         {{-- <div class="cu-profile-hero-overlay"></div> --}}
 
@@ -22,12 +26,20 @@
 
             <div class="cu-profile-hero-content">
 
-                @if($university->logo)
+                {{-- @if ($university->logo)
                     <div class="cu-profile-logo">
-                        <img
-                            src="{{ asset($university->logo) }}"
-                            alt="{{ $university->name }}"
-                        >
+                        <img src="{{ asset($university->logo) }}" alt="{{ $university->name }}">
+                    </div>
+                @endif --}}
+
+                @if (!empty($university->logo))
+                    <div class="cu-profile-logo">
+                        <img src="{{ str_starts_with($university->logo, 'http://') || str_starts_with($university->logo, 'https://')
+                            ? $university->logo
+                            : (str_starts_with($university->logo, 'img/') || str_starts_with($university->logo, 'storage/')
+                                ? asset($university->logo)
+                                : asset('storage/' . ltrim(str_replace('storage/', '', $university->logo), '/'))) }}"
+                            alt="{{ $university->name }} Logo" loading="lazy">
                     </div>
                 @endif
 
@@ -37,12 +49,12 @@
 
                 <h1>
                     {{ $university->name }}
-                    @if($university->education_type)
+                    @if ($university->education_type)
                         {{ $university->education_type }}
                     @endif
                 </h1>
 
-                @if($university->about_title)
+                @if ($university->about_title)
                     <h2>
                         {{ $university->about_title }}
                     </h2>
@@ -52,7 +64,7 @@
                     </h2>
                 @endif
 
-                @if($university->short_description)
+                @if ($university->short_description)
                     <p class="cu-profile-hero-description">
                         {{ $university->short_description }}
                     </p>
@@ -60,20 +72,13 @@
 
                 <div class="cu-profile-hero-actions">
 
-                    <a
-                        href="#cu-profile-programs"
-                        class="cu-profile-btn cu-profile-btn-primary"
-                    >
+                    <a href="#cu-profile-programs" class="cu-profile-btn cu-profile-btn-primary">
                         Explore Programs
                         <span>→</span>
                     </a>
 
-                    <a
-                        href="javascript:void(0)"
-                        class="cu-profile-btn cu-profile-btn-outline ign-enquiry-popup-trigger"
-                       data-source="{{ $university->name }}"
-                        data-enquiry-type="Counselling"
-                    >
+                    <a href="javascript:void(0)" class="cu-profile-btn cu-profile-btn-outline ign-enquiry-popup-trigger"
+                        data-source="{{ $university->name }}" data-enquiry-type="Counselling">
                         Get Free Counselling
                     </a>
 
@@ -99,12 +104,9 @@
                         and the admission process.
                     </p>
 
-                    <a
-                        href="javascript:void(0)"
+                    <a href="javascript:void(0)"
                         class="cu-profile-btn cu-profile-btn-primary cu-profile-btn-full ign-enquiry-popup-trigger"
-                      data-source="{{ $university->name }}"
-                        data-enquiry-type="Counselling"
-                    >
+                        data-source="{{ $university->name }}" data-enquiry-type="Counselling">
                         Get Free Counselling
                         <span>→</span>
                     </a>
@@ -139,20 +141,27 @@
 
             <div class="cu-profile-highlight-grid">
 
-                @if($university->recognitions->count())
+                @if ($university->recognitions->count())
 
-                    @foreach($university->recognitions->take(4) as $recognition)
-
+                    @foreach ($university->recognitions->take(4) as $recognition)
                         <div class="cu-profile-highlight-item">
 
                             <div class="cu-profile-highlight-icon">
+                                {{-- 
+                                @if ($recognition->logo)
+                                    <img src="{{ asset($recognition->logo) }}" alt="{{ $recognition->title }}"
+                                        loading="lazy">
+                                @else
+                                    ✓
+                                @endif --}}
 
-                                @if($recognition->logo)
-                                    <img
-                                        src="{{ asset($recognition->logo) }}"
-                                        alt="{{ $recognition->title }}"
-                                        loading="lazy"
-                                    >
+                                @if (!empty($recognition->logo))
+                                    <img src="{{ str_starts_with($recognition->logo, 'http://') || str_starts_with($recognition->logo, 'https://')
+                                        ? $recognition->logo
+                                        : (str_starts_with($recognition->logo, 'img/') || str_starts_with($recognition->logo, 'storage/')
+                                            ? asset($recognition->logo)
+                                            : asset('storage/' . ltrim(str_replace('storage/', '', $recognition->logo), '/'))) }}"
+                                        alt="{{ $recognition->title }}" loading="lazy">
                                 @else
                                     ✓
                                 @endif
@@ -164,7 +173,7 @@
                                     {{ $recognition->title }}
                                 </strong>
 
-                                @if($recognition->description)
+                                @if ($recognition->description)
                                     <span>
                                         {{ $recognition->description }}
                                     </span>
@@ -176,11 +185,8 @@
                             </div>
 
                         </div>
-
                     @endforeach
-
                 @else
-
                     <div class="cu-profile-highlight-item">
                         <div class="cu-profile-highlight-icon">✓</div>
                         <div>
@@ -222,10 +228,7 @@
     </section>
 
     {{-- ABOUT --}}
-    <section
-        id="cu-profile-about"
-        class="cu-profile-section cu-profile-about-section"
-    >
+    <section id="cu-profile-about" class="cu-profile-section cu-profile-about-section">
 
         <div class="cu-profile-container">
 
@@ -245,28 +248,36 @@
 
                 <div class="cu-profile-about-image">
 
-                    @if($university->about_image)
-
-                        <img
-                            src="{{ asset($university->about_image) }}"
-                            alt="About {{ $university->name }}"
-                            loading="lazy"
-                        >
-
+                    {{-- @if ($university->about_image)
+                        <img src="{{ asset($university->about_image) }}" alt="About {{ $university->name }}"
+                            loading="lazy">
                     @elseif($university->hero_image)
-
-                        <img
-                            src="{{ asset($university->hero_image) }}"
-                            alt="{{ $university->name }}"
-                            loading="lazy"
-                        >
-
+                        <img src="{{ asset($university->hero_image) }}" alt="{{ $university->name }}" loading="lazy">
                     @else
-
                         <div class="cu-profile-image-placeholder">
                             {{ $university->name }}
                         </div>
+                    @endif --}}
 
+
+                    @if (!empty($university->about_image))
+                        <img src="{{ str_starts_with($university->about_image, 'http://') || str_starts_with($university->about_image, 'https://')
+                            ? $university->about_image
+                            : (str_starts_with($university->about_image, 'img/') || str_starts_with($university->about_image, 'storage/')
+                                ? asset($university->about_image)
+                                : asset('storage/' . ltrim(str_replace('storage/', '', $university->about_image), '/'))) }}"
+                            alt="About {{ $university->name }}" loading="lazy">
+                    @elseif (!empty($university->hero_image))
+                        <img src="{{ str_starts_with($university->hero_image, 'http://') || str_starts_with($university->hero_image, 'https://')
+                            ? $university->hero_image
+                            : (str_starts_with($university->hero_image, 'img/') || str_starts_with($university->hero_image, 'storage/')
+                                ? asset($university->hero_image)
+                                : asset('storage/' . ltrim(str_replace('storage/', '', $university->hero_image), '/'))) }}"
+                            alt="{{ $university->name }}" loading="lazy">
+                    @else
+                        <div class="cu-profile-image-placeholder">
+                            {{ $university->name }}
+                        </div>
                     @endif
 
                     <div class="cu-profile-image-badge">
@@ -285,46 +296,43 @@
 
                 <div class="cu-profile-about-content">
 
-                    @if($university->about_intro)
-
+                    @if ($university->about_intro)
                         <p class="cu-profile-lead">
                             {{ $university->about_intro }}
                         </p>
-
                     @endif
 
-                    @if($university->about_content)
-
+                    @if ($university->about_content)
                         <div class="cu-profile-about-text">
-                            {!! nl2br(e($university->about_content)) !!}
+                            {{-- {!! nl2br(e($university->about_content)) !!} --}}
+                            {!! $university->about_content !!}
                         </div>
-
                     @endif
 
                     <div class="cu-profile-about-facts">
 
-                        @if($university->established_year)
+                        @if ($university->established_year)
                             <div>
                                 <span>Established</span>
                                 <strong>{{ $university->established_year }}</strong>
                             </div>
                         @endif
 
-                        @if($university->location)
+                        @if ($university->location)
                             <div>
                                 <span>Location</span>
                                 <strong>{{ $university->location }}</strong>
                             </div>
                         @endif
 
-                        @if($university->mode)
+                        @if ($university->mode)
                             <div>
                                 <span>Learning Mode</span>
                                 <strong>{{ $university->mode }}</strong>
                             </div>
                         @endif
 
-                        @if($university->education_type)
+                        @if ($university->education_type)
                             <div>
                                 <span>Education Type</span>
                                 <strong>{{ $university->education_type }}</strong>
@@ -342,7 +350,7 @@
     </section>
 
     {{-- WHY CHOOSE --}}
-    @if($university->benefits->count())
+    @if ($university->benefits->count())
 
         <section class="cu-profile-section cu-profile-why-section">
 
@@ -367,26 +375,30 @@
 
                 <div class="cu-profile-why-grid">
 
-                    @foreach($university->benefits as $index => $benefit)
-
+                    @foreach ($university->benefits as $index => $benefit)
                         <article class="cu-profile-why-card">
 
                             <div class="cu-profile-why-image">
 
-                                @if($benefit->icon)
-
-                                    <img
-                                        src="{{ asset($benefit->icon) }}"
-                                        alt="{{ $benefit->title }}"
-                                        loading="lazy"
-                                    >
-
+                                {{-- @if ($benefit->icon)
+                                    <img src="{{ asset($benefit->icon) }}" alt="{{ $benefit->title }}" loading="lazy">
                                 @else
-
                                     <span>
                                         {{ sprintf('%02d', $index + 1) }}
                                     </span>
+                                @endif --}}
 
+                                @if ($benefit->icon)
+                                    <img src="{{ str_starts_with($benefit->icon, 'http://') || str_starts_with($benefit->icon, 'https://')
+                                        ? $benefit->icon
+                                        : (str_starts_with($benefit->icon, 'img/') || str_starts_with($benefit->icon, 'storage/')
+                                            ? asset($benefit->icon)
+                                            : asset('storage/' . ltrim($benefit->icon, '/'))) }}"
+                                        alt="{{ $benefit->title }}" loading="lazy">
+                                @else
+                                    <span>
+                                        {{ sprintf('%02d', $index + 1) }}
+                                    </span>
                                 @endif
 
                             </div>
@@ -401,7 +413,7 @@
                                     {{ $benefit->title }}
                                 </h3>
 
-                                @if($benefit->description)
+                                @if ($benefit->description)
                                     <p>
                                         {{ $benefit->description }}
                                     </p>
@@ -410,7 +422,6 @@
                             </div>
 
                         </article>
-
                     @endforeach
 
                 </div>
@@ -422,12 +433,9 @@
     @endif
 
     {{-- PROGRAMS --}}
-    @if($university->programs->count())
+    @if ($university->programs->count())
 
-        <section
-            id="cu-profile-programs"
-            class="cu-profile-section cu-profile-program-section"
-        >
+        <section id="cu-profile-programs" class="cu-profile-section cu-profile-program-section">
 
             <div class="cu-profile-container">
 
@@ -463,45 +471,42 @@
 
                 <div class="cu-profile-program-filter">
 
-                    <button
-                        type="button"
-                        class="cu-profile-program-tab is-active"
-                        data-program-filter="all"
-                    >
+                    <button type="button" class="cu-profile-program-tab is-active" data-program-filter="all">
                         All Programs
                     </button>
 
-                    @foreach($university->programs->pluck('level')->filter()->unique() as $level)
-
-                        <button
-                            type="button"
-                            class="cu-profile-program-tab"
-                            data-program-filter="{{ \Illuminate\Support\Str::slug($level) }}"
-                        >
+                    @foreach ($university->programs->pluck('level')->filter()->unique() as $level)
+                        <button type="button" class="cu-profile-program-tab"
+                            data-program-filter="{{ \Illuminate\Support\Str::slug($level) }}">
                             {{ $level }}
                         </button>
-
                     @endforeach
 
                 </div>
 
                 <div class="cu-profile-program-grid">
 
-                    @foreach($university->programs as $program)
-
-                        <article
-                            class="cu-profile-program-card"
-                            data-program-level="{{ \Illuminate\Support\Str::slug($program->level ?? '') }}"
-                        >
+                    @foreach ($university->programs as $program)
+                        <article class="cu-profile-program-card"
+                            data-program-level="{{ \Illuminate\Support\Str::slug($program->level ?? '') }}">
 
                             <div class="cu-profile-program-image">
 
-                                @if($program->image)
-                                    <img
-                                        src="{{ asset($program->image) }}"
-                                        alt="{{ $program->name }}"
-                                        loading="lazy"
-                                    >
+                                {{-- @if ($program->image)
+                                    <img src="{{ asset($program->image) }}" alt="{{ $program->name }}" loading="lazy">
+                                @else
+                                    <div class="cu-profile-program-image-placeholder">
+                                        {{ strtoupper(substr($program->name, 0, 1)) }}
+                                    </div>
+                                @endif --}}
+
+                                @if (!empty($program->image))
+                                    <img src="{{ str_starts_with($program->image, 'http://') || str_starts_with($program->image, 'https://')
+                                        ? $program->image
+                                        : (str_starts_with($program->image, 'img/') || str_starts_with($program->image, 'storage/')
+                                            ? asset($program->image)
+                                            : asset('storage/' . ltrim(str_replace('storage/', '', $program->image), '/'))) }}"
+                                        alt="{{ $program->name }}" loading="lazy">
                                 @else
                                     <div class="cu-profile-program-image-placeholder">
                                         {{ strtoupper(substr($program->name, 0, 1)) }}
@@ -528,38 +533,31 @@
                                     {{ $program->name }}
                                 </h3>
 
-                                @if($program->description)
-
+                                @if ($program->description)
                                     <p>
                                         {{ $program->description }}
                                     </p>
-
                                 @endif
 
                                 <div class="cu-profile-program-meta">
 
-                                    @if($program->duration)
-
+                                    @if ($program->duration)
                                         <div>
                                             <span>Duration</span>
                                             <strong>{{ $program->duration }}</strong>
                                         </div>
-
                                     @endif
 
-                                    @if($program->mode)
-
+                                    @if ($program->mode)
                                         <div>
                                             <span>Mode</span>
                                             <strong>{{ $program->mode }}</strong>
                                         </div>
-
                                     @endif
 
                                 </div>
 
-                                @if($program->eligibility)
-
+                                @if ($program->eligibility)
                                     <div class="cu-profile-program-eligibility">
 
                                         <span>
@@ -571,13 +569,11 @@
                                         </strong>
 
                                     </div>
-
                                 @endif
 
                             </div>
 
                         </article>
-
                     @endforeach
 
                 </div>
@@ -589,7 +585,7 @@
     @endif
 
     {{-- SPECIALIZATIONS --}}
-    @if($university->specializations->count())
+    @if ($university->specializations->count())
 
         <section class="cu-profile-section cu-profile-specialization-section">
 
@@ -609,8 +605,7 @@
 
                 <div class="cu-profile-specialization-list">
 
-                    @foreach($university->specializations as $index => $specialization)
-
+                    @foreach ($university->specializations as $index => $specialization)
                         <div class="cu-profile-specialization-item">
 
                             <span class="cu-profile-specialization-number">
@@ -623,12 +618,10 @@
                                     {{ $specialization->name }}
                                 </h3>
 
-                                @if($specialization->description)
-
+                                @if ($specialization->description)
                                     <p>
                                         {{ $specialization->description }}
                                     </p>
-
                                 @endif
 
                             </div>
@@ -638,7 +631,6 @@
                             </span>
 
                         </div>
-
                     @endforeach
 
                 </div>
@@ -649,7 +641,7 @@
 
     @endif
 
-      {{-- FINAL CTA --}}
+    {{-- FINAL CTA --}}
     <section class="cu-profile-final-cta">
 
         <div class="cu-profile-final-pattern"></div>
@@ -677,20 +669,14 @@
 
                 <div class="cu-profile-final-actions">
 
-                    <a
-                        href="#cu-profile-programs"
-                        class="cu-profile-btn cu-profile-btn-light"
-                    >
+                    <a href="#cu-profile-programs" class="cu-profile-btn cu-profile-btn-light">
                         Explore Programs
                         <span>→</span>
                     </a>
 
-                    <a
-                        href="javascript:void(0)"
+                    <a href="javascript:void(0)"
                         class="cu-profile-btn cu-profile-btn-orange ign-enquiry-popup-trigger"
-                        data-source="University Page"
-                        data-enquiry-type="Counselling"
-                    >
+                        data-source="University Page" data-enquiry-type="Counselling">
                         Get Free Counselling
                     </a>
 
@@ -703,7 +689,7 @@
     </section>
 
     {{-- LEARNING EXPERIENCE --}}
-    @if($university->learningFeatures->count())
+    @if ($university->learningFeatures->count())
 
         <section class="cu-profile-section cu-profile-learning-section">
 
@@ -726,12 +712,8 @@
                             designed to support your academic journey.
                         </p>
 
-                        <a
-                            href="javascript:void(0)"
-                            class="cu-profile-text-link ign-enquiry-popup-trigger"
-                            data-source="University Page"
-                            data-enquiry-type="Counselling"
-                        >
+                        <a href="javascript:void(0)" class="cu-profile-text-link ign-enquiry-popup-trigger"
+                            data-source="University Page" data-enquiry-type="Counselling">
                             Talk to an Expert
                             <span>→</span>
                         </a>
@@ -740,20 +722,25 @@
 
                     <div class="cu-profile-learning-grid">
 
-                        @foreach($university->learningFeatures as $index => $feature)
-
+                        @foreach ($university->learningFeatures as $index => $feature)
                             <article class="cu-profile-learning-card">
 
                                 <div class="cu-profile-learning-icon">
 
-                                    @if($feature->icon)
+                                    {{-- @if ($feature->icon)
+                                        <img src="{{ asset($feature->icon) }}" alt="{{ $feature->title }}"
+                                            loading="lazy">
+                                    @else
+                                        {{ sprintf('%02d', $index + 1) }}
+                                    @endif --}}
 
-                                        <img
-                                            src="{{ asset($feature->icon) }}"
-                                            alt="{{ $feature->title }}"
-                                            loading="lazy"
-                                        >
-
+                                    @if ($feature->icon)
+                                        <img src="{{ str_starts_with($feature->icon, 'http://') || str_starts_with($feature->icon, 'https://')
+                                            ? $feature->icon
+                                            : (str_starts_with($feature->icon, 'img/') || str_starts_with($feature->icon, 'storage/')
+                                                ? asset($feature->icon)
+                                                : asset('storage/' . ltrim($feature->icon, '/'))) }}"
+                                            alt="{{ $feature->title }}" loading="lazy">
                                     @else
                                         {{ sprintf('%02d', $index + 1) }}
                                     @endif
@@ -764,16 +751,13 @@
                                     {{ $feature->title }}
                                 </h3>
 
-                                @if($feature->description)
-
+                                @if ($feature->description)
                                     <p>
                                         {{ $feature->description }}
                                     </p>
-
                                 @endif
 
                             </article>
-
                         @endforeach
 
                     </div>
@@ -787,7 +771,7 @@
     @endif
 
     {{-- ADMISSION PROCESS --}}
-    @if($university->admissionSteps->count())
+    @if ($university->admissionSteps->count())
 
         <section class="cu-profile-section cu-profile-admission-section">
 
@@ -811,8 +795,7 @@
 
                 <div class="cu-profile-admission-track">
 
-                    @foreach($university->admissionSteps as $index => $step)
-
+                    @foreach ($university->admissionSteps as $index => $step)
                         <div class="cu-profile-admission-step">
 
                             <div class="cu-profile-admission-number">
@@ -825,18 +808,15 @@
                                     {{ $step->title }}
                                 </h3>
 
-                                @if($step->description)
-
+                                @if ($step->description)
                                     <p>
                                         {{ $step->description }}
                                     </p>
-
                                 @endif
 
                             </div>
 
                         </div>
-
                     @endforeach
 
                 </div>
@@ -848,7 +828,7 @@
     @endif
 
     {{-- DOCUMENTS --}}
-    @if($university->documents->count())
+    @if ($university->documents->count())
 
         <section class="cu-profile-section cu-profile-documents-section">
 
@@ -875,8 +855,7 @@
 
                     <div class="cu-profile-document-list">
 
-                        @foreach($university->documents as $document)
-
+                        @foreach ($university->documents as $document)
                             <div class="cu-profile-document-item">
 
                                 <span class="cu-profile-document-check">
@@ -889,18 +868,15 @@
                                         {{ $document->title }}
                                     </h3>
 
-                                    @if($document->description)
-
+                                    @if ($document->description)
                                         <p>
                                             {{ $document->description }}
                                         </p>
-
                                     @endif
 
                                 </div>
 
                             </div>
-
                         @endforeach
 
                     </div>
@@ -914,7 +890,7 @@
     @endif
 
     {{-- CAREER --}}
-    @if($university->careerRoles->count())
+    @if ($university->careerRoles->count())
 
         <section class="cu-profile-career-section">
 
@@ -939,12 +915,10 @@
 
                         <div class="cu-profile-career-tags">
 
-                            @foreach($university->careerRoles as $role)
-
+                            @foreach ($university->careerRoles as $role)
                                 <span>
                                     {{ $role->role }}
                                 </span>
-
                             @endforeach
 
                         </div>
@@ -966,12 +940,8 @@
                             for your next professional opportunity.
                         </p>
 
-                        <a
-                            href="javascript:void(0)"
-                            class="cu-profile-dark-link ign-enquiry-popup-trigger"
-                            data-source="University Page"
-                            data-enquiry-type="Counselling"
-                        >
+                        <a href="javascript:void(0)" class="cu-profile-dark-link ign-enquiry-popup-trigger"
+                            data-source="University Page" data-enquiry-type="Counselling">
                             Discuss Your Career Goals
                             <span>→</span>
                         </a>
@@ -987,7 +957,7 @@
     @endif
 
     {{-- STATISTICS --}}
-    @if($university->statistics->count())
+    @if ($university->statistics->count())
 
         <section class="cu-profile-stat-section">
 
@@ -995,22 +965,26 @@
 
                 <div class="cu-profile-stat-grid">
 
-                    @foreach($university->statistics as $stat)
-
+                    @foreach ($university->statistics as $stat)
                         <div class="cu-profile-stat">
-
-                            @if($stat->icon)
-
+                            {{-- 
+                            @if ($stat->icon)
                                 <div class="cu-profile-stat-icon">
 
-                                    <img
-                                        src="{{ asset($stat->icon) }}"
-                                        alt="{{ $stat->label }}"
-                                        loading="lazy"
-                                    >
+                                    <img src="{{ asset($stat->icon) }}" alt="{{ $stat->label }}" loading="lazy">
 
                                 </div>
+                            @endif --}}
 
+                            @if ($stat->icon)
+                                <div class="cu-profile-stat-icon">
+                                    <img src="{{ str_starts_with($stat->icon, 'http://') || str_starts_with($stat->icon, 'https://')
+                                        ? $stat->icon
+                                        : (str_starts_with($stat->icon, 'img/') || str_starts_with($stat->icon, 'storage/')
+                                            ? asset($stat->icon)
+                                            : asset('storage/' . ltrim($stat->icon, '/'))) }}"
+                                        alt="{{ $stat->label }}" loading="lazy">
+                                </div>
                             @endif
 
                             <strong>
@@ -1022,7 +996,6 @@
                             </span>
 
                         </div>
-
                     @endforeach
 
                 </div>
@@ -1034,7 +1007,7 @@
     @endif
 
     {{-- REVIEWS --}}
-    @if($university->reviews->count())
+    @if ($university->reviews->count())
 
         <section class="cu-profile-section cu-profile-review-section">
 
@@ -1059,26 +1032,29 @@
 
                 <div class="cu-profile-review-grid">
 
-                    @foreach($university->reviews as $review)
-
+                    @foreach ($university->reviews as $review)
                         <article class="cu-profile-review-card">
 
                             <div class="cu-profile-review-top">
 
                                 <div class="cu-profile-review-avatar">
 
-                                    @if($review->student_image)
-
-                                        <img
-                                            src="{{ asset($review->student_image) }}"
-                                            alt="{{ $review->student_name }}"
-                                            loading="lazy"
-                                        >
-
+                                    {{-- @if ($review->student_image)
+                                        <img src="{{ asset($review->student_image) }}"
+                                            alt="{{ $review->student_name }}" loading="lazy">
                                     @else
-
                                         {{ strtoupper(substr($review->student_name, 0, 1)) }}
+                                    @endif --}}
 
+                                    @if (!empty($review->student_image))
+                                        <img src="{{ str_starts_with($review->student_image, 'http://') || str_starts_with($review->student_image, 'https://')
+                                            ? $review->student_image
+                                            : (str_starts_with($review->student_image, 'img/') || str_starts_with($review->student_image, 'storage/')
+                                                ? asset($review->student_image)
+                                                : asset('storage/' . ltrim($review->student_image, '/'))) }}"
+                                            alt="{{ $review->student_name }}" loading="lazy">
+                                    @else
+                                        {{ strtoupper(substr($review->student_name, 0, 1)) }}
                                     @endif
 
                                 </div>
@@ -1089,7 +1065,7 @@
                                         {{ $review->student_name }}
                                     </h3>
 
-                                    @if($review->program)
+                                    @if ($review->program)
                                         <span>
                                             {{ $review->program }}
                                         </span>
@@ -1099,14 +1075,12 @@
 
                             </div>
 
-                            @if($review->rating)
-
+                            @if ($review->rating)
                                 <div class="cu-profile-review-stars">
-                                    @for($star = 1; $star <= 5; $star++)
+                                    @for ($star = 1; $star <= 5; $star++)
                                         {{ $star <= round($review->rating) ? '★' : '☆' }}
                                     @endfor
                                 </div>
-
                             @endif
 
                             <p>
@@ -1114,7 +1088,6 @@
                             </p>
 
                         </article>
-
                     @endforeach
 
                 </div>
@@ -1126,7 +1099,7 @@
     @endif
 
     {{-- FAQ --}}
-    @if($university->faqs->count())
+    @if ($university->faqs->count())
 
         <section class="cu-profile-section cu-profile-faq-section">
 
@@ -1151,14 +1124,10 @@
 
                 <div class="cu-profile-faq-list">
 
-                    @foreach($university->faqs as $faq)
-
+                    @foreach ($university->faqs as $faq)
                         <div class="cu-profile-faq-item">
 
-                            <button
-                                type="button"
-                                class="cu-profile-faq-question"
-                            >
+                            <button type="button" class="cu-profile-faq-question">
 
                                 <span>
                                     {{ $faq->question }}
@@ -1179,7 +1148,6 @@
                             </div>
 
                         </div>
-
                     @endforeach
 
                 </div>
@@ -1191,8 +1159,7 @@
     @endif
 
     {{-- UNIVERSITY GUIDE / OVERVIEW --}}
-    @if($university->guide_content)
-
+    @if ($university->guide_content)
         <section class="cu-profile-section cu-profile-guide-section">
 
             <div class="cu-profile-container">
@@ -1211,22 +1178,20 @@
 
                 <div class="cu-profile-guide-content">
 
-                    {!! nl2br(e($university->guide_content)) !!}
+                    {{-- {!! nl2br(e($university->guide_content)) !!} --}}
+
+                    {!! $university->guide_content !!}
 
                 </div>
 
             </div>
 
         </section>
-
     @endif
 
 </main>
 
-<x-university-enquiry-popup
-    :courses="$courses"
-    :university="$university"
-/>
+<x-university-enquiry-popup :courses="$courses" :university="$university" />
 
 <x-new-footer />
 
