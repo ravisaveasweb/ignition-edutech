@@ -7,8 +7,18 @@ use Filament\Widgets\ChartWidget;
 
 class EnquiryDistributionChart extends ChartWidget
 {
-    protected ?string $heading = 'Enquiry Category Distribution';
-    protected int|string|array $columnSpan = 'full';
+    protected static ?int $sort = 20;
+
+    protected ?string $heading = 'Enquiry Distribution';
+
+    protected ?string $description = 'Breakdown of enquiries by category';
+
+    protected int | string | array $columnSpan = [
+        'default' => 'full',
+        'xl' => 1,
+    ];
+
+    protected ?string $maxHeight = '300px';
 
     protected function getData(): array
     {
@@ -34,6 +44,8 @@ class EnquiryDistributionChart extends ChartWidget
                         '#eb933a',
                         '#3b82f6',
                     ],
+                    'borderWidth' => 0,
+                    'hoverOffset' => 8,
                 ],
             ],
             'labels' => $categories,
@@ -43,5 +55,19 @@ class EnquiryDistributionChart extends ChartWidget
     protected function getType(): string
     {
         return 'doughnut';
+    }
+
+    protected function getOptions(): array
+    {
+        return [
+            'responsive' => true,
+            'maintainAspectRatio' => false,
+            'cutout' => '68%',
+            'plugins' => [
+                'legend' => [
+                    'position' => 'bottom',
+                ],
+            ],
+        ];
     }
 }

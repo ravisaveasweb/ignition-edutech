@@ -18,6 +18,9 @@ class CommonUniversityContentsTable
     public static function configure(Table $table): Table
     {
         return $table
+            ->extraAttributes([
+                'class' => 'ign-university-content-grid-scope',
+            ])
             ->columns([
                 ImageColumn::make('logo')
 

@@ -29,7 +29,7 @@ class StudyAbroadReviewsTable
                     ->sortable()
                     ->toggleable()
                      ->extraCellAttributes([
-                        'class' => 'ign-counselling-table-scope',
+                        'class' => 'ign-study-abroad-reviews-table-scope',
                     ]),
 
                 // STUDENT DETAILS

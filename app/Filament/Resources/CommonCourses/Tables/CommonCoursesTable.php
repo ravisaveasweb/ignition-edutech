@@ -17,10 +17,15 @@ class CommonCoursesTable
 {
     public static function configure(Table $table): Table
     {
-        
+
         return $table
             ->defaultSort('sort_order', 'asc')
-            
+
+            ->extraAttributes([
+                'class' => 'ign-common-courses-table-scope',
+            ])
+
+
             ->columns([
 
 

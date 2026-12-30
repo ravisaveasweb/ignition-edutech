@@ -2,6 +2,8 @@
 <x-study-india-header />
 
 
+
+
 @php
 
     $yjJourneyFeatures = [
@@ -19,30 +21,35 @@
             'title' => 'MBA',
             'description' => 'Master of Business Administration',
             'duration' => '2 Years',
+            'url' => route('ignition-courses.show', ['slug' => 'mba']),
         ],
         [
             'image' => 'img/icon/bachelor-of-business-administration.png',
             'title' => 'BBA',
             'description' => 'Bachelor of Business Administration',
             'duration' => '3 Years',
+            'url' => route('ignition-courses.show', ['slug' => 'bba']),
         ],
         [
             'image' => 'img/icon/master-of-computer-applications.png',
             'title' => 'MCA',
             'description' => 'Master of Computer Applications',
             'duration' => '2 Years',
+            'url' => route('ignition-courses.show', ['slug' => 'mca']),
         ],
         [
             'image' => 'img/icon/bachelor-of-computer-applications.png',
             'title' => 'BCA',
             'description' => 'Bachelor of Computer Applications',
             'duration' => '3 Years',
+            'url' => route('ignition-courses.show', ['slug' => 'bca']),
         ],
         [
             'image' => 'img/icon/diploma.png',
-            'title' => 'PG Diploma',
+            'title' => 'BCOM',
             'description' => 'Various Specialized Programs',
             'duration' => '1 Year',
+            'url' => route('ignition-courses.show', ['slug' => 'bcom']),
         ],
     ];
 
@@ -140,6 +147,7 @@
 
     $approvedServices = [
         [
+            'slug' => 'ugc',
             'image' => 'img/icon/UGC-approved.png',
             'title' => 'UGC Approved',
             'description' => 'Recognized by UGC',
@@ -147,6 +155,7 @@
             'content_class' => 'approved-content',
         ],
         [
+            'slug' => 'naac',
             'image' => 'img/icon/NAAC-A-grade.png',
             'title' => 'NAAC A+ Grade',
             'description' => 'Top Accredited Universities',
@@ -154,6 +163,7 @@
             'content_class' => 'approved-content',
         ],
         [
+            'slug' => 'aicte',
             'image' => 'img/icon/AICTE-approved.png',
             'title' => 'AICTE Approved',
             'description' => 'Industry Recognized',
@@ -161,6 +171,7 @@
             'content_class' => 'approved-content',
         ],
         [
+            'slug' => 'aiu',
             'image' => 'img/icon/AIU-member.png',
             'title' => 'AIU Member',
             'description' => 'Association of Indian Universities',
@@ -168,6 +179,7 @@
             'content_class' => 'approved-content',
         ],
         [
+            'slug' => null,
             'image' => 'img/icon/secure.png',
             'title' => '100% Secure Process',
             'description' => 'Your data is safer with us',
@@ -336,60 +348,76 @@
             <!-- Slider Track -->
             <div class="logo-track" id="logoTrack">
                 <div class="logo-item">
-                    <a href="{{ route('nmims-distance-education-online-degree-programs') }}"><img
-                            src="{{ asset('img/brand/university-01.png') }}" alt=""></a>
+                    <a href="{{ route('common-universities.show', ['slug' => 'nmims']) }}">
+                        <img src="{{ asset('img/brand/university-01.png') }}" alt="NMIMS CDOE">
+                    </a>
                 </div>
 
                 <div class="logo-item">
-                    <a href="{{ route('vellore-institute-of-technology') }}"><img
-                            src="{{ asset('img/brand/university-07.png') }}" alt=""></a>
+                    <a href="{{ route('common-universities.show', ['slug' => 'vit-online']) }}">
+                        <img src="{{ asset('img/brand/university-07.png') }}" alt="VIT Online">
+                    </a>
                 </div>
 
                 <div class="logo-item">
-                    <a href="{{ route('amity-university-online-ug-pg-courses') }}"><img
-                            src="{{ asset('img/brand/university-02.png') }}" alt=""></a>
+                    <a href="{{ route('common-universities.show', ['slug' => 'amity-online']) }}">
+                        <img src="{{ asset('img/brand/university-02.png') }}" alt="Amity University Online">
+                    </a>
                 </div>
 
                 <div class="logo-item">
-                    <a href="{{ route('dr-d-y-patil-pune') }}"><img src="{{ asset('img/brand/university-03.png') }}"
-                            alt=""></a>
-                </div>
-                <div class="logo-item">
-                    <a href="{{ route('manipal-online') }}"><img src="{{ asset('img/brand/university-04.png') }}"
-                            alt=""></a>
+                    <a href="{{ route('common-universities.show', ['slug' => 'dpu-col']) }}">
+                        <img src="{{ asset('img/brand/university-03.png') }}" alt="DY Patil Pune">
+                    </a>
                 </div>
 
                 <div class="logo-item">
-                    <a href="{{ route('jain-online') }}"><img src="{{ asset('img/brand/university-08.png') }}"
-                            alt=""></a>
+                    <a href="{{ route('common-universities.show', ['slug' => 'manipal-online-course']) }}">
+                        <img src="{{ asset('img/brand/university-04.png') }}" alt="Manipal Online">
+                    </a>
                 </div>
 
                 <div class="logo-item">
-                    <a href="{{ route('nldalmia-online') }}"><img src="{{ asset('img/brand/nl-dalmia.png') }}"
-                            alt=""></a>
+                    <a href="{{ route('common-universities.show', ['slug' => 'jain-university']) }}">
+                        <img src="{{ asset('img/brand/university-08.png') }}" alt="Jain Online">
+                    </a>
                 </div>
 
                 <div class="logo-item">
-                    <a href="{{ route('vivekananda-global-university-online') }}"><img
-                            src="{{ asset('img/brand/university-10.png') }}" alt=""></a>
+                    <a href="{{ route('common-universities.show', ['slug' => 'nld-online']) }}">
+                        <img src="{{ asset('img/brand/nl-dalmia.png') }}" alt="N.L Dalmia Online">
+                    </a>
                 </div>
 
                 <div class="logo-item">
-                    <a href="{{ route('gla-university-online') }}"><img
-                            src="{{ asset('img/brand/gla-university_logo.png') }}" alt=""></a>
-                </div>
-
-
-                <div class="logo-item">
-                    <a href="{{ route('university-of-massachusetts-global-online') }}"><img
-                            src="{{ asset('img/brand/university-of-massachusetts.png') }}" alt=""></a>
+                    <a href="{{ route('common-universities.show', ['slug' => 'vgu-online']) }}">
+                        <img src="{{ asset('img/brand/university-10.png') }}" alt="VGU Online">
+                    </a>
                 </div>
 
                 <div class="logo-item">
-                    <a href="{{ route('bennett-university') }}"><img
-                            src="{{ asset('img/brand/bennett-university.png') }}" alt=""></a>
+                    <a href="{{ route('common-universities.show', ['slug' => 'gla-online']) }}">
+                        <img src="{{ asset('img/brand/gla-university_logo.png') }}" alt="GLA University Online">
+                    </a>
                 </div>
 
+                <div class="logo-item">
+                    <a href="{{ route('common-universities.show', ['slug' => 'umass-online']) }}">
+                        <img src="{{ asset('img/brand/university-of-massachusetts.png') }}" alt="UMass Global Online">
+                    </a>
+                </div>
+
+                <div class="logo-item">
+                    <a href="{{ route('common-universities.show', ['slug' => 'bennett-university-online']) }}">
+                        <img src="{{ asset('img/brand/bennett-university.png') }}" alt="Bennett University">
+                    </a>
+                </div>
+
+                <div class="logo-item">
+                    <a href="{{ route('common-universities.show', ['slug' => 'sikkim-manipal-university-online']) }}">
+                        <img src="{{ asset('img/brand/university-04.png') }}" alt="Sikkim Manipal University">
+                    </a>
+                </div>
             </div>
             <!-- Right Arrow -->
             <button class="slider-btn next">&#10095;</button>
@@ -558,12 +586,14 @@
                     </div>
 
                     <div class="ign-home-explore-carousel-controls">
-                        <button type="button" class="ign-home-explore-carousel-arrow" data-ign-home-explore-carousel-prev
+                        <button type="button" class="ign-home-explore-carousel-arrow"
+                            data-ign-home-explore-carousel-prev
                             aria-label="Scroll {{ $ignHomeExploreCarouselGroup['title'] }} backward">
                             <i class="bi bi-arrow-left"></i>
                         </button>
 
-                        <button type="button" class="ign-home-explore-carousel-arrow" data-ign-home-explore-carousel-next
+                        <button type="button" class="ign-home-explore-carousel-arrow"
+                            data-ign-home-explore-carousel-next
                             aria-label="Scroll {{ $ignHomeExploreCarouselGroup['title'] }} forward">
                             <i class="bi bi-arrow-right"></i>
                         </button>
@@ -573,7 +603,8 @@
                 <div class="ign-home-explore-carousel-viewport" data-ign-home-explore-carousel-viewport>
                     <div class="ign-home-explore-carousel-track" data-ign-home-explore-carousel-track>
                         @foreach ($ignHomeExploreCarouselGroup['items'] as $ignHomeExploreCarouselItem)
-                            <a href="{{ $ignHomeExploreCarouselItem['url'] }}" class="ign-home-explore-carousel-card">
+                            <a href="{{ $ignHomeExploreCarouselItem['url'] }}"
+                                class="ign-home-explore-carousel-card">
                                 <div class="ign-home-explore-carousel-image">
                                     <img src="{{ $ignHomeExploreCarouselItem['image'] }}"
                                         alt="{{ $ignHomeExploreCarouselItem['title'] }}" loading="lazy">
@@ -664,7 +695,10 @@
                     <h3>{{ $program['title'] }}</h3>
                     <p>{{ $program['description'] }}</p>
                     <span class="duration">{{ $program['duration'] }}</span>
-                    <button>Check Eligibility</button>
+                    {{-- <button>Check Eligibility</button> --}}
+                    <button type="button" onclick="window.location.href='{{ $program['url'] }}'">
+                        Check Eligibility
+                    </button>
                 </div>
             @endforeach
 
@@ -717,7 +751,8 @@
                         <li>Get support with university selection</li>
                     </ul>
                     <div class="help-actions">
-                        <a href="#" class="btn-primary  ign-enquiry-popup-trigger" data-source="Home - Hero Banner">Book
+                        <a href="#" class="btn-primary  ign-enquiry-popup-trigger"
+                            data-source="Home - Hero Banner">Book
                             Free Counselling
                             Call</a>
                     </div>
@@ -728,8 +763,8 @@
                         <p>Mon - Sat (10 AM - 7 PM)</p>
                         <a href="tel:+918655055150" class="phone">
                             <span>
-                                <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 17 17"
-                                    fill="none">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17"
+                                    viewBox="0 0 17 17" fill="none">
                                     <path
                                         d="M10.291 3.86696C10.9924 4.00354 11.637 4.34592 12.1424 4.85028C12.6477 5.35463 12.9907 5.99801 13.1276 6.69808M10.291 1C11.7483 1.16158 13.1072 1.81291 14.1446 2.84704C15.182 3.88118 15.8363 5.23665 16 6.69091M15.2819 12.4105V14.5607C15.2827 14.7603 15.2417 14.9579 15.1616 15.1408C15.0815 15.3237 14.964 15.4879 14.8166 15.6228C14.6692 15.7578 14.4952 15.8605 14.3058 15.9244C14.1163 15.9884 13.9156 16.0121 13.7164 15.9942C11.5067 15.7545 9.38404 15.0009 7.5191 13.7938C5.78402 12.6934 4.31297 11.2251 3.21043 9.49336C1.99681 7.62353 1.24154 5.49467 1.00583 3.27923C0.987883 3.08103 1.01148 2.88127 1.07513 2.69267C1.13877 2.50407 1.24106 2.33076 1.37549 2.18378C1.50992 2.0368 1.67353 1.91937 1.85592 1.83896C2.03831 1.75855 2.23548 1.71693 2.43487 1.71674H4.58921C4.93771 1.71332 5.27557 1.83649 5.53981 2.06331C5.80406 2.29012 5.97665 2.6051 6.02543 2.94953C6.11636 3.63765 6.28499 4.31329 6.52811 4.96357C6.62472 5.22011 6.64564 5.49891 6.58836 5.76695C6.53109 6.03498 6.39803 6.28101 6.20496 6.47589L5.29296 7.38614C6.31523 9.18053 7.8038 10.6663 9.60163 11.6866L10.5136 10.7763C10.7089 10.5836 10.9554 10.4508 11.2239 10.3936C11.4925 10.3365 11.7718 10.3574 12.0288 10.4538C12.6804 10.6964 13.3573 10.8648 14.0467 10.9555C14.3956 11.0046 14.7142 11.18 14.9419 11.4483C15.1696 11.7165 15.2906 12.059 15.2819 12.4105Z"
                                         stroke="#065f46" stroke-width="2" stroke-linecap="round"
@@ -738,8 +773,8 @@
                             </span>
                             +91 8655 055 150</a>
                         <a href="https://wa.me/+918655055150" class="btn-whatsapp">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
-                                class="bi bi-whatsapp" viewBox="0 0 16 16">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                                fill="currentColor" class="bi bi-whatsapp" viewBox="0 0 16 16">
                                 <path
                                     d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232" />
                             </svg>
@@ -922,10 +957,17 @@
             @foreach ($approvedServices as $service)
                 <div class="{{ $service['card_class'] }}">
                     <div class="approved">
-                        <img src="{{ asset($service['image']) }}" alt="">
+                        <a href="{{ route('university-recognition.index') }}#ur-{{ $service['slug'] }}">
+                            <img src="{{ asset($service['image']) }}" alt="{{ $service['title'] }}">
+                        </a>
                     </div>
                     <div class="approved-content">
-                        <h3>{{ $service['title'] }}</h3>
+                        {{-- <h3>{{ $service['title'] }} </h3> --}}
+                        <h3>
+                            <a href="{{ route('university-recognition.index') }}#ur-{{ $service['slug'] }}">
+                                {{ $service['title'] }}
+                            </a>
+                        </h3>
                         <p>{{ $service['description'] }}</p>
                     </div>
                 </div>
@@ -1261,7 +1303,8 @@
 
                 <div class="ign-home-faq-bottom">
                     Still have questions?
-                    <a href="#" class="ign-home-faq-contact ign-enquiry-popup-trigger" data-source="Home - FAQ Section">
+                    <a href="#" class="ign-home-faq-contact ign-enquiry-popup-trigger"
+                        data-source="Home - FAQ Section">
                         Talk to our counsellor
                         <span>→</span>
                     </a>
@@ -1479,7 +1522,7 @@
 <script>
     document.querySelectorAll(".faq-question").forEach((question) => {
 
-        question.addEventListener("click", function () {
+        question.addEventListener("click", function() {
 
             const item = this.parentElement;
             const icon = this.querySelector("span");
@@ -1508,7 +1551,7 @@
 
 
 <script>
-    (function () {
+    (function() {
         'use strict';
 
         function ignHomeExploreCarouselInitialize() {
@@ -1518,7 +1561,7 @@
 
             const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-            sections.forEach(function (section) {
+            sections.forEach(function(section) {
                 if (section.dataset.ignHomeExploreCarouselInitialized === 'true') return;
 
                 const viewport = section.querySelector('[data-ign-home-explore-carousel-viewport]');
@@ -1547,12 +1590,12 @@
                 let originalWidth = 0;
 
                 // CLONE CARDS
-                originalCards.forEach(function (card) {
+                originalCards.forEach(function(card) {
                     const clone = card.cloneNode(true);
 
                     clone.setAttribute('aria-hidden', 'true');
 
-                    clone.querySelectorAll('a, button').forEach(function (element) {
+                    clone.querySelectorAll('a, button').forEach(function(element) {
                         element.setAttribute('tabindex', '-1');
                     });
 
@@ -1627,7 +1670,7 @@
                 function ignHomeExploreCarouselEndInteraction() {
                     clearTimeout(resumeTimer);
 
-                    resumeTimer = setTimeout(function () {
+                    resumeTimer = setTimeout(function() {
                         userInteracting = false;
                         paused = true;
                         ignHomeExploreCarouselResume();
@@ -1662,7 +1705,7 @@
                         viewport.scrollLeft += originalWidth;
                     }
 
-                    resumeTimer = setTimeout(function () {
+                    resumeTimer = setTimeout(function() {
                         userInteracting = false;
                         paused = true;
                         ignHomeExploreCarouselResume();
@@ -1671,7 +1714,7 @@
 
                 // PREVIOUS
                 if (previous) {
-                    previous.addEventListener('click', function (event) {
+                    previous.addEventListener('click', function(event) {
                         event.preventDefault();
                         ignHomeExploreCarouselManualScroll('previous');
                     });
@@ -1679,20 +1722,20 @@
 
                 // NEXT
                 if (next) {
-                    next.addEventListener('click', function (event) {
+                    next.addEventListener('click', function(event) {
                         event.preventDefault();
                         ignHomeExploreCarouselManualScroll('next');
                     });
                 }
 
                 // MOUSE ENTER
-                section.addEventListener('mouseenter', function () {
+                section.addEventListener('mouseenter', function() {
                     clearTimeout(resumeTimer);
                     ignHomeExploreCarouselPause();
                 });
 
                 // MOUSE LEAVE
-                section.addEventListener('mouseleave', function () {
+                section.addEventListener('mouseleave', function() {
                     if (!userInteracting) {
                         paused = true;
                         ignHomeExploreCarouselResume();
@@ -1700,32 +1743,32 @@
                 });
 
                 // POINTER START
-                viewport.addEventListener('pointerdown', function () {
+                viewport.addEventListener('pointerdown', function() {
                     ignHomeExploreCarouselStartInteraction();
                 }, {
                     passive: true
                 });
 
                 // POINTER END
-                viewport.addEventListener('pointerup', function () {
+                viewport.addEventListener('pointerup', function() {
                     ignHomeExploreCarouselEndInteraction();
                 }, {
                     passive: true
                 });
 
                 // POINTER CANCEL
-                viewport.addEventListener('pointercancel', function () {
+                viewport.addEventListener('pointercancel', function() {
                     ignHomeExploreCarouselEndInteraction();
                 }, {
                     passive: true
                 });
 
                 // WHEEL
-                viewport.addEventListener('wheel', function () {
+                viewport.addEventListener('wheel', function() {
                     ignHomeExploreCarouselStartInteraction();
                     clearTimeout(resumeTimer);
 
-                    resumeTimer = setTimeout(function () {
+                    resumeTimer = setTimeout(function() {
                         userInteracting = false;
                         paused = true;
                         ignHomeExploreCarouselResume();
@@ -1735,11 +1778,11 @@
                 });
 
                 // KEYBOARD FOCUS
-                section.addEventListener('focusin', function () {
+                section.addEventListener('focusin', function() {
                     ignHomeExploreCarouselPause();
                 });
 
-                section.addEventListener('focusout', function (event) {
+                section.addEventListener('focusout', function(event) {
                     if (!section.contains(event.relatedTarget) && !userInteracting) {
                         paused = true;
                         ignHomeExploreCarouselResume();
@@ -1747,7 +1790,7 @@
                 });
 
                 // VISIBILITY
-                document.addEventListener('visibilitychange', function () {
+                document.addEventListener('visibilitychange', function() {
                     if (document.hidden) {
                         ignHomeExploreCarouselPause();
                     } else if (
@@ -1760,7 +1803,7 @@
                 });
 
                 // WINDOW RESIZE
-                window.addEventListener('resize', function () {
+                window.addEventListener('resize', function() {
                     ignHomeExploreCarouselCalculateWidth();
                 }, {
                     passive: true
@@ -1785,32 +1828,33 @@
 
 
 <script>
-
     /* IGNITION HOME FAQ ACCORDION START */
 
-    document.addEventListener('DOMContentLoaded', function () {
+    document.addEventListener('DOMContentLoaded', function() {
 
         const faqSections = document.querySelectorAll('.ign-home-faq-section');
 
-        faqSections.forEach(function (section) {
+        faqSections.forEach(function(section) {
 
             const faqItems = section.querySelectorAll('.ign-home-faq-item');
 
-            faqItems.forEach(function (item) {
+            faqItems.forEach(function(item) {
 
                 const question = item.querySelector('.ign-home-faq-question');
                 const icon = item.querySelector('.ign-home-faq-icon');
 
-                question.addEventListener('click', function () {
+                question.addEventListener('click', function() {
 
                     const isActive = item.classList.contains('active');
 
-                    faqItems.forEach(function (faqItem) {
+                    faqItems.forEach(function(faqItem) {
 
                         faqItem.classList.remove('active');
 
-                        const faqButton = faqItem.querySelector('.ign-home-faq-question');
-                        const faqIcon = faqItem.querySelector('.ign-home-faq-icon');
+                        const faqButton = faqItem.querySelector(
+                            '.ign-home-faq-question');
+                        const faqIcon = faqItem.querySelector(
+                            '.ign-home-faq-icon');
 
                         faqButton.setAttribute('aria-expanded', 'false');
                         faqIcon.textContent = '+';
@@ -1834,5 +1878,4 @@
     });
 
     /* IGNITION HOME FAQ ACCORDION END */
-
 </script>

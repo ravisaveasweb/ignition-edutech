@@ -1,0 +1,309 @@
+
+/* IGNITION EDUTECH | DASHBOARD WELCOME | PREMIUM UI */
+
+.fi-body:has(.ign-dashboard-welcome) {
+    --ign-welcome-bg: #ffffff;
+    --ign-welcome-bg-end: #f5f8fc;
+    --ign-welcome-border: #e4eaf2;
+    --ign-welcome-heading: #0a2540;
+    --ign-welcome-text: #52647a;
+    --ign-welcome-muted: #8492a6;
+    --ign-welcome-accent: #eb933a;
+    --ign-welcome-accent-dark: #d7791f;
+    --ign-welcome-icon-bg: #fff3e5;
+    --ign-welcome-shadow: 0 8px 28px rgba(10,37,64,.055);
+    --ign-welcome-shadow-hover: 0 13px 34px rgba(10,37,64,.09);
+}
+
+.dark .fi-body:has(.ign-dashboard-welcome) {
+    --ign-welcome-bg: #17283b;
+    --ign-welcome-bg-end: #132238;
+    --ign-welcome-border: #2c4057;
+    --ign-welcome-heading: #f1f5f9;
+    --ign-welcome-text: #b5c1d0;
+    --ign-welcome-muted: #8fa1b6;
+    --ign-welcome-icon-bg: rgba(235,147,58,.13);
+    --ign-welcome-shadow: 0 8px 28px rgba(0,0,0,.16);
+    --ign-welcome-shadow-hover: 0 13px 34px rgba(0,0,0,.23);
+}
+
+/* .fi-body:has(.ign-dashboard-welcome) .fi-wi:has(.ign-dashboard-welcome) {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    grid-column: 1 / -1;
+} */
+
+/* .fi-body:has(.ign-dashboard-welcome) .fi-wi:has(.ign-dashboard-welcome) {
+    grid-column: 1 / -1 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+} */
+
+.fi-body:has(.ign-dashboard-welcome) .fi-wi:has(.ign-dashboard-welcome) {
+    grid-column: 1 / -1;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+}
+
+.fi-body:has(.ign-dashboard-welcome) .ign-dashboard-welcome {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    box-sizing: border-box;
+    width: 100%;
+    min-width: 0;
+    padding: 32px 36px;
+    border: 1px solid var(--ign-welcome-border);
+    border-radius: 20px;
+    background: linear-gradient(115deg,var(--ign-welcome-bg),var(--ign-welcome-bg-end));
+    color: var(--ign-welcome-heading);
+    box-shadow: var(--ign-welcome-shadow);
+    transition: border-color .25s ease,box-shadow .25s ease;
+}
+
+.fi-body:has(.ign-dashboard-welcome) .ign-dashboard-welcome:hover {
+    border-color: rgba(235,147,58,.38);
+    box-shadow: var(--ign-welcome-shadow-hover);
+}
+
+.fi-body:has(.ign-dashboard-welcome) .ign-dashboard-welcome::before {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: linear-gradient(90deg,#d7791f,#eb933a 38%,#f5c48d 72%,transparent);
+    content: "";
+}
+
+.fi-body:has(.ign-dashboard-welcome) .ign-dashboard-welcome::after {
+    position: absolute;
+    z-index: -1;
+    top: -125px;
+    right: 65px;
+    width: 285px;
+    height: 285px;
+    border: 1px solid rgba(235,147,58,.10);
+    border-radius: 50%;
+    background: radial-gradient(circle,rgba(235,147,58,.065),rgba(235,147,58,.01) 68%);
+    box-shadow: 0 0 0 32px rgba(235,147,58,.018),0 0 0 65px rgba(235,147,58,.012);
+    content: "";
+    pointer-events: none;
+}
+
+.fi-body:has(.ign-dashboard-welcome) .ign-dashboard-welcome-content {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    width: 100%;
+    min-width: 0;
+}
+
+.fi-body:has(.ign-dashboard-welcome) .ign-dashboard-welcome-info {
+    min-width: 0;
+}
+
+.fi-body:has(.ign-dashboard-welcome) .ign-dashboard-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    margin-bottom: 13px;
+    color: var(--ign-welcome-accent-dark);
+    font-size: 10px;
+    font-weight: 750;
+    letter-spacing: 1.8px;
+    line-height: 1.5;
+    text-transform: uppercase;
+}
+
+.fi-body:has(.ign-dashboard-welcome) .ign-dashboard-eyebrow::before {
+    width: 7px;
+    height: 7px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: var(--ign-welcome-accent);
+    box-shadow: 0 0 0 4px rgba(235,147,58,.13);
+    content: "";
+}
+
+.fi-body:has(.ign-dashboard-welcome) .ign-dashboard-welcome h2 {
+    margin: 0;
+    color: var(--ign-welcome-heading);
+    font-size: clamp(23px,2.1vw,29px);
+    font-weight: 750;
+    line-height: 1.3;
+    letter-spacing: -.9px;
+}
+
+.fi-body:has(.ign-dashboard-welcome) .ign-dashboard-welcome p {
+    max-width: 680px;
+    margin: 11px 0 0;
+    color: var(--ign-welcome-text);
+    font-size: 13px;
+    font-weight: 450;
+    line-height: 1.8;
+}
+
+.fi-body:has(.ign-dashboard-welcome) .ign-dashboard-date {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-top: 21px;
+    color: var(--ign-welcome-muted);
+    font-size: 11.5px;
+    font-weight: 600;
+    line-height: 1.6;
+}
+
+.fi-body:has(.ign-dashboard-welcome) .ign-dashboard-date svg {
+    width: 15px;
+    height: 15px;
+    flex-shrink: 0;
+    color: var(--ign-welcome-accent);
+}
+
+.fi-body:has(.ign-dashboard-welcome) .ign-dashboard-welcome-icon {
+    position: relative;
+    display: grid;
+    width: 88px;
+    height: 88px;
+    flex-shrink: 0;
+    place-items: center;
+    border: 1px solid rgba(235,147,58,.22);
+    border-radius: 25px;
+    background: linear-gradient(145deg,var(--ign-welcome-icon-bg),rgba(235,147,58,.07));
+    color: var(--ign-welcome-accent);
+    box-shadow: 0 10px 25px rgba(235,147,58,.10);
+    transition: transform .25s ease,box-shadow .25s ease;
+}
+
+.fi-body:has(.ign-dashboard-welcome) .ign-dashboard-welcome-icon::before {
+    position: absolute;
+    inset: 6px;
+    border: 1px solid rgba(235,147,58,.10);
+    border-radius: 19px;
+    content: "";
+    pointer-events: none;
+}
+
+.fi-body:has(.ign-dashboard-welcome) .ign-dashboard-welcome:hover .ign-dashboard-welcome-icon {
+    transform: translateY(-3px);
+    box-shadow: 0 14px 30px rgba(235,147,58,.17);
+}
+
+.dark .fi-body:has(.ign-dashboard-welcome) .ign-dashboard-eyebrow {
+    color: #f5b66e;
+}
+
+.dark .fi-body:has(.ign-dashboard-welcome) .ign-dashboard-welcome::after {
+    border-color: rgba(235,147,58,.14);
+    background: radial-gradient(circle,rgba(235,147,58,.075),rgba(235,147,58,.01) 68%);
+}
+
+.dark .fi-body:has(.ign-dashboard-welcome) .ign-dashboard-welcome-icon {
+    box-shadow: 0 10px 25px rgba(0,0,0,.15);
+}
+
+@media (max-width: 1024px) {
+    .fi-body:has(.ign-dashboard-welcome) .ign-dashboard-welcome {
+        padding: 27px 28px;
+    }
+
+    .fi-body:has(.ign-dashboard-welcome) .ign-dashboard-welcome-icon {
+        width: 74px;
+        height: 74px;
+        border-radius: 21px;
+    }
+}
+
+@media (max-width: 640px) {
+    .fi-body:has(.ign-dashboard-welcome) .ign-dashboard-welcome {
+        padding: 23px 19px;
+        border-radius: 16px;
+    }
+
+    .fi-body:has(.ign-dashboard-welcome) .ign-dashboard-welcome-content {
+        gap: 13px;
+    }
+
+    .fi-body:has(.ign-dashboard-welcome) .ign-dashboard-welcome h2 {
+        font-size: 21px;
+        line-height: 1.4;
+        letter-spacing: -.45px;
+    }
+
+    .fi-body:has(.ign-dashboard-welcome) .ign-dashboard-welcome p {
+        margin-top: 8px;
+        font-size: 12px;
+        line-height: 1.7;
+    }
+
+    .fi-body:has(.ign-dashboard-welcome) .ign-dashboard-eyebrow {
+        margin-bottom: 10px;
+        font-size: 9px;
+        letter-spacing: 1.3px;
+    }
+
+    .fi-body:has(.ign-dashboard-welcome) .ign-dashboard-date {
+        gap: 7px;
+        margin-top: 15px;
+        font-size: 10.5px;
+    }
+
+    .fi-body:has(.ign-dashboard-welcome) .ign-dashboard-welcome-icon {
+        width: 49px;
+        height: 49px;
+        border-radius: 15px;
+    }
+
+    .fi-body:has(.ign-dashboard-welcome) .ign-dashboard-welcome-icon svg {
+        width: 25px;
+        height: 25px;
+    }
+
+    .fi-body:has(.ign-dashboard-welcome) .ign-dashboard-welcome-icon::before {
+        inset: 4px;
+        border-radius: 11px;
+    }
+
+    .fi-body:has(.ign-dashboard-welcome) .ign-dashboard-welcome::after {
+        top: -100px;
+        right: -100px;
+        width: 220px;
+        height: 220px;
+    }
+}
+
+@media (max-width: 380px) {
+    .fi-body:has(.ign-dashboard-welcome) .ign-dashboard-welcome {
+        padding: 20px 15px;
+    }
+
+    .fi-body:has(.ign-dashboard-welcome) .ign-dashboard-welcome-content {
+        gap: 9px;
+    }
+
+    .fi-body:has(.ign-dashboard-welcome) .ign-dashboard-welcome-icon {
+        width: 42px;
+        height: 42px;
+        border-radius: 12px;
+    }
+
+    .fi-body:has(.ign-dashboard-welcome) .ign-dashboard-welcome h2 {
+        font-size: 19px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .fi-body:has(.ign-dashboard-welcome) .ign-dashboard-welcome,
+    .fi-body:has(.ign-dashboard-welcome) .ign-dashboard-welcome-icon {
+        transition: none;
+    }
+}

@@ -8,8 +8,13 @@ use Filament\Widgets\StatsOverviewWidget\Stat;
 
 class EnquirySectionStats extends StatsOverviewWidget
 {
+
+        protected static ?int $sort = 10;
     protected function getStats(): array
     {
+
+    
+    
         return [
             Stat::make(
                 'Study India',

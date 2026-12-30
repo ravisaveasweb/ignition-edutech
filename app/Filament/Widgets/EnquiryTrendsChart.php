@@ -8,9 +8,18 @@ use Filament\Widgets\ChartWidget;
 
 class EnquiryTrendsChart extends ChartWidget
 {
-    protected ?string $heading = 'Enquiry Trends - Last 7 Days';
-    protected int|string|array $columnSpan = 'full';
-    
+    protected static ?int $sort = 21;
+
+    protected ?string $heading = 'Enquiry Trends';
+
+    protected ?string $description = 'Student enquiries received over the last 7 days';
+
+    protected int | string | array $columnSpan = [
+        'default' => 'full',
+        'xl' => 1,
+    ];
+
+    protected ?string $maxHeight = '300px';
 
     protected function getData(): array
     {
@@ -42,6 +51,9 @@ class EnquiryTrendsChart extends ChartWidget
                     'backgroundColor' => 'rgba(235, 147, 58, 0.15)',
                     'fill' => true,
                     'tension' => 0.4,
+                    'pointRadius' => 4,
+                    'pointHoverRadius' => 6,
+                    'pointBackgroundColor' => '#eb933a',
                 ],
             ],
             'labels' => $labels,
@@ -51,5 +63,26 @@ class EnquiryTrendsChart extends ChartWidget
     protected function getType(): string
     {
         return 'line';
+    }
+
+    protected function getOptions(): array
+    {
+        return [
+            'responsive' => true,
+            'maintainAspectRatio' => false,
+            'plugins' => [
+                'legend' => [
+                    'display' => false,
+                ],
+            ],
+            'scales' => [
+                'y' => [
+                    'beginAtZero' => true,
+                    'ticks' => [
+                        'precision' => 0,
+                    ],
+                ],
+            ],
+        ];
     }
 }

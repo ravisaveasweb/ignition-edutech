@@ -19,6 +19,11 @@ class ScholarshipResource extends Resource
     protected static ?string $model = Scholarship::class;
 
     protected static string|BackedEnum|null $navigationIcon = Heroicon::AcademicCap;
+    
+      public static function shouldRegisterNavigation(): bool
+    {
+        return false;
+    }
 
     public static function form(Schema $schema): Schema
     {

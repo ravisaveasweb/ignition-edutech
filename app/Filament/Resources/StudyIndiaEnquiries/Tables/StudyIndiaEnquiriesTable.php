@@ -30,7 +30,7 @@ class StudyIndiaEnquiriesTable
                     ->sortable()
                     ->toggleable()
                      ->extraCellAttributes([
-                        'class' => 'ign-counselling-table-scope',
+                        'class' => 'ign-study-india-table-scope',
                     ]),
 
                 TextColumn::make('name')

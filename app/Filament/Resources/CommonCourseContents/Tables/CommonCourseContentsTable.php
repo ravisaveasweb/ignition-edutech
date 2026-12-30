@@ -21,6 +21,9 @@ class CommonCourseContentsTable
     {
         return $table
             ->defaultSort('sort_order', 'asc')
+            ->extraAttributes([
+                'class' => 'ign-course-contents-table-scope',
+            ])
 
             ->columns([
 

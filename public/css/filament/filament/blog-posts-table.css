@@ -1,119 +1,170 @@
 
+/* IGNITION EDUTECH | BLOG POSTS | PREMIUM FILAMENT TABLE */
 
-:root {
-    --ign-blog-posts-table-navy: #0a2540;
-    --ign-blog-posts-table-orange: #eb933a;
-    --ign-blog-posts-table-dark-orange: #d7791f;
-    --ign-blog-posts-table-border: #e2e8f0;
-    --ign-blog-posts-table-muted: #718096;
-    --ign-blog-posts-table-bg: #ffffff;
-    --ign-blog-posts-table-heading: #f0f4f9;
-}
-
-/* Main Table Wrapper */
+/* Light theme */
 .fi-ta:has(.ign-blog-posts-table-scope) {
-    overflow: hidden;
-    border: 1px solid var(--ign-blog-posts-table-border) !important;
-    border-radius: 16px !important;
-    background: var(--ign-blog-posts-table-bg);
-    box-shadow: 0 5px 24px rgba(10, 37, 64, 0.07);
-    transition: box-shadow 0.25s ease;
+    --ign-bp-navy: #0a2540;
+    --ign-bp-orange: #eb933a;
+    --ign-bp-orange-dark: #d7791f;
+    --ign-bp-border: #e2e8f0;
+    --ign-bp-border-strong: #cbd5e1;
+    --ign-bp-surface: #ffffff;
+    --ign-bp-heading: #f0f4f9;
+    --ign-bp-row: #ffffff;
+    --ign-bp-row-alt: #f8fafc;
+    --ign-bp-hover: #fff7ed;
+    --ign-bp-text: #26384a;
+    --ign-bp-muted: #718096;
+    --ign-bp-input: #ffffff;
+    --ign-bp-pagination: #f8fafc;
+    --ign-bp-shadow: 0 5px 24px rgba(10,37,64,.07);
+    background: var(--ign-bp-surface) !important;
+    border: 1px solid var(--ign-bp-border) !important;
+    border-radius: 14px !important;
+    box-shadow: var(--ign-bp-shadow) !important;
+    overflow: hidden !important;
 }
 
-.fi-ta:has(.ign-blog-posts-table-scope):hover {
-    box-shadow: 0 8px 28px rgba(10, 37, 64, 0.10);
+/* Dark theme */
+.dark .fi-ta:has(.ign-blog-posts-table-scope) {
+    --ign-bp-border: #334155;
+    --ign-bp-border-strong: #475569;
+    --ign-bp-surface: #111c2c;
+    --ign-bp-heading: #1b293b;
+    --ign-bp-row: #111c2c;
+    --ign-bp-row-alt: #162235;
+    --ign-bp-hover: #263447;
+    --ign-bp-text: #dbe4ef;
+    --ign-bp-muted: #94a3b8;
+    --ign-bp-input: #172437;
+    --ign-bp-pagination: #172437;
+    --ign-bp-shadow: 0 5px 24px rgba(0,0,0,.2);
+}
+
+/* Main surfaces */
+.fi-ta:has(.ign-blog-posts-table-scope) .fi-ta-header,
+.fi-ta:has(.ign-blog-posts-table-scope) .fi-ta-content,
+.fi-ta:has(.ign-blog-posts-table-scope) .fi-ta-ctn {
+    background: var(--ign-bp-surface) !important;
 }
 
 /* Toolbar */
 .fi-ta:has(.ign-blog-posts-table-scope) .fi-ta-header {
-    padding: 17px 20px !important;
-    background: #ffffff;
-    border-bottom: 1px solid var(--ign-blog-posts-table-border);
+    padding: 16px 20px !important;
+    border-bottom: 1px solid var(--ign-bp-border) !important;
 }
 
-/* Search Input */
+/* Search and filters */
 .fi-ta:has(.ign-blog-posts-table-scope) .fi-input-wrp {
-    border: 1px solid #dce4ee !important;
+    background: var(--ign-bp-input) !important;
+    border: 1px solid var(--ign-bp-border-strong) !important;
     border-radius: 9px !important;
-    background: #ffffff;
     box-shadow: none !important;
-    transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
 .fi-ta:has(.ign-blog-posts-table-scope) .fi-input-wrp:focus-within {
-    border-color: var(--ign-blog-posts-table-orange) !important;
-    box-shadow: 0 0 0 3px rgba(235, 147, 58, 0.13) !important;
+    border-color: var(--ign-bp-orange) !important;
+    box-shadow: 0 0 0 3px rgba(235,147,58,.13) !important;
 }
 
-/* Table Scrolling */
+.fi-ta:has(.ign-blog-posts-table-scope) .fi-input-wrp input,
+.fi-ta:has(.ign-blog-posts-table-scope) .fi-input-wrp input::placeholder {
+    color: var(--ign-bp-text) !important;
+}
+
+/* Table scrolling */
 .fi-ta:has(.ign-blog-posts-table-scope) .fi-ta-content {
     overflow-x: auto !important;
-    background: #ffffff;
+    scrollbar-width: thin;
+    scrollbar-color: var(--ign-bp-orange) var(--ign-bp-heading);
 }
 
-/* Table Structure */
+.fi-ta:has(.ign-blog-posts-table-scope) .fi-ta-content::-webkit-scrollbar {
+    height: 7px;
+}
+
+.fi-ta:has(.ign-blog-posts-table-scope) .fi-ta-content::-webkit-scrollbar-track {
+    background: var(--ign-bp-heading);
+}
+
+.fi-ta:has(.ign-blog-posts-table-scope) .fi-ta-content::-webkit-scrollbar-thumb {
+    background: var(--ign-bp-orange);
+    border-radius: 20px;
+}
+
+/* Table structure */
 .fi-ta:has(.ign-blog-posts-table-scope) .fi-ta-table {
     width: 100%;
     min-width: 1100px;
+    background: var(--ign-bp-surface) !important;
     border-collapse: separate !important;
     border-spacing: 0 !important;
 }
 
-/* Table Headings */
+/* Table headings */
 .fi-ta:has(.ign-blog-posts-table-scope) .fi-ta-table thead th {
-    padding: 16px 14px !important;
-    background: var(--ign-blog-posts-table-heading) !important;
-    color: var(--ign-blog-posts-table-navy) !important;
+    padding: 14px !important;
+    background: var(--ign-bp-heading) !important;
+    color: var(--ign-bp-navy) !important;
     font-size: 11px !important;
-    font-weight: 750 !important;
-    letter-spacing: 0.35px;
-    text-transform: uppercase;
+    font-weight: 700 !important;
+    letter-spacing: .04em !important;
+    text-transform: uppercase !important;
     white-space: nowrap;
-    border-bottom: 1px solid #d9e2ed !important;
-    border-right: 1px solid #e5ebf2 !important;
+    border-bottom: 1px solid var(--ign-bp-border-strong) !important;
+    border-right: 1px solid var(--ign-bp-border) !important;
 }
 
-/* Heading Hover */
-.fi-ta:has(.ign-blog-posts-table-scope) .fi-ta-table thead th:hover {
-    background: #eaf0f7 !important;
+.dark .fi-ta:has(.ign-blog-posts-table-scope) .fi-ta-table thead th {
+    color: #e2e8f0 !important;
 }
 
-/* Table Body Cells */
+/* Header icons */
+.fi-ta:has(.ign-blog-posts-table-scope) .fi-ta-table thead th svg {
+    color: var(--ign-bp-orange) !important;
+}
+
+/* Table body */
 .fi-ta:has(.ign-blog-posts-table-scope) .fi-ta-table tbody td {
-    /* padding: 17px 14px !important; */
-    color: #26384a;
-    font-size: 12px;
-    vertical-align: middle;
-    background: #ffffff;
-    border-bottom: 1px solid #e8edf3 !important;
-    border-right: 1px solid #edf1f5 !important;
-    transition: background-color 0.2s ease;
+    padding: 14px !important;
+    color: var(--ign-bp-text) !important;
+    font-size: 12px !important;
+    vertical-align: middle !important;
+    background: var(--ign-bp-row) !important;
+    border-bottom: 1px solid var(--ign-bp-border) !important;
+    border-right: 1px solid var(--ign-bp-border) !important;
 }
 
-/* Last Column Border */
+.fi-ta:has(.ign-blog-posts-table-scope) .fi-ta-table tbody tr:nth-child(even) td {
+    background: var(--ign-bp-row-alt) !important;
+}
+
+.fi-ta:has(.ign-blog-posts-table-scope) .fi-ta-table tbody tr:hover td {
+    background: var(--ign-bp-hover) !important;
+}
+
+/* Table borders */
 .fi-ta:has(.ign-blog-posts-table-scope) .fi-ta-table th:last-child,
 .fi-ta:has(.ign-blog-posts-table-scope) .fi-ta-table td:last-child {
     border-right: none !important;
 }
 
-/* Last Row Border */
 .fi-ta:has(.ign-blog-posts-table-scope) .fi-ta-table tbody tr:last-child td {
     border-bottom: none !important;
 }
 
-/* Row Hover */
-.fi-ta:has(.ign-blog-posts-table-scope) .fi-ta-table tbody tr:hover td {
-    background: #fff9f1 !important;
-}
-
-/* Post Title */
+/* Post title */
 .fi-ta:has(.ign-blog-posts-table-scope) .ign-blog-posts-table-title .fi-ta-text-item {
-    color: var(--ign-blog-posts-table-navy);
-    font-size: 12px;
-    font-weight: 700;
+    color: var(--ign-bp-navy) !important;
+    font-size: 12px !important;
+    font-weight: 700 !important;
 }
 
-/* Post Image */
+.dark .fi-ta:has(.ign-blog-posts-table-scope) .ign-blog-posts-table-title .fi-ta-text-item {
+    color: #e2e8f0 !important;
+}
+
+/* Images */
 .fi-ta:has(.ign-blog-posts-table-scope) .fi-ta-table img {
     border-radius: 8px;
     object-fit: cover;
@@ -125,58 +176,53 @@
     border-radius: 7px !important;
     font-size: 10px !important;
     font-weight: 700 !important;
-    border: 1px solid rgba(10, 37, 64, 0.08);
-    transition: transform 0.2s ease;
+    border: 1px solid rgba(10,37,64,.08);
 }
 
-.fi-ta:has(.ign-blog-posts-table-scope) .fi-badge:hover {
-    transform: translateY(-1px);
-}
-
-/* Table Links */
+/* Links */
 .fi-ta:has(.ign-blog-posts-table-scope) .fi-ta-table a {
     text-decoration: none;
-    transition: color 0.2s ease;
 }
 
 .fi-ta:has(.ign-blog-posts-table-scope) .fi-ta-table a:hover {
-    color: var(--ign-blog-posts-table-dark-orange) !important;
+    color: var(--ign-bp-orange-dark) !important;
 }
 
-/* Action Buttons */
+/* Actions */
+.fi-ta:has(.ign-blog-posts-table-scope) .fi-ta-actions {
+    gap: 7px !important;
+}
+
 .fi-ta:has(.ign-blog-posts-table-scope) .fi-icon-btn {
     border-radius: 8px !important;
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
-}
-
-.fi-ta:has(.ign-blog-posts-table-scope) .fi-icon-btn:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 3px 9px rgba(10, 37, 64, 0.12);
 }
 
 /* Pagination */
 .fi-ta:has(.ign-blog-posts-table-scope) .fi-ta-pagination {
-    padding: 15px 20px !important;
-    background: #f9fbfd;
-    border-top: 1px solid var(--ign-blog-posts-table-border);
+    padding: 14px 20px !important;
+    background: var(--ign-bp-pagination) !important;
+    border-top: 1px solid var(--ign-bp-border) !important;
 }
 
-/* Empty State */
+/* Empty state */
 .fi-ta:has(.ign-blog-posts-table-scope) .fi-ta-empty-state {
-    padding: 45px 20px;
+    padding: 40px 20px;
+    background: var(--ign-bp-surface) !important;
 }
 
-/* Filter Dropdown */
-.fi-ta:has(.ign-blog-posts-table-scope) .fi-dropdown-panel {
-    border: 1px solid var(--ign-blog-posts-table-border);
-    border-radius: 12px;
-    box-shadow: 0 10px 30px rgba(10, 37, 64, 0.12);
+/* Dropdowns */
+.fi-ta:has(.ign-blog-posts-table-scope) .fi-dropdown-panel,
+.fi-ta:has(.ign-blog-posts-table-scope) .fi-dropdown-list {
+    background: var(--ign-bp-surface) !important;
+    border: 1px solid var(--ign-bp-border) !important;
+    border-radius: 10px !important;
+    box-shadow: var(--ign-bp-shadow) !important;
 }
 
-/* Responsive */
+/* Mobile */
 @media (max-width: 767px) {
     .fi-ta:has(.ign-blog-posts-table-scope) {
-        border-radius: 11px !important;
+        border-radius: 10px !important;
     }
 
     .fi-ta:has(.ign-blog-posts-table-scope) .fi-ta-header {
@@ -188,62 +234,23 @@
     }
 
     .fi-ta:has(.ign-blog-posts-table-scope) .fi-ta-table thead th {
-        padding: 13px 11px !important;
+        padding: 12px 11px !important;
         font-size: 10px !important;
     }
 
     .fi-ta:has(.ign-blog-posts-table-scope) .fi-ta-table tbody td {
-        padding: 14px 11px !important;
+        padding: 12px 11px !important;
     }
 
     .fi-ta:has(.ign-blog-posts-table-scope) .fi-ta-pagination {
-        padding: 12px !important;
+        padding: 11px 12px !important;
     }
 }
 
-/* Dark Mode */
-.dark .fi-ta:has(.ign-blog-posts-table-scope) {
-    background: #111c2c;
-    border-color: #334155 !important;
-}
-
-.dark .fi-ta:has(.ign-blog-posts-table-scope) .fi-ta-header,
-.dark .fi-ta:has(.ign-blog-posts-table-scope) .fi-ta-content {
-    background: #111c2c;
-}
-
-.dark .fi-ta:has(.ign-blog-posts-table-scope) .fi-ta-table thead th {
-    color: #e2e8f0 !important;
-    background: #1e293b !important;
-    border-color: #334155 !important;
-}
-
-.dark .fi-ta:has(.ign-blog-posts-table-scope) .fi-ta-table tbody td {
-    color: #e2e8f0;
-    background: #111c2c;
-    border-color: #334155 !important;
-}
-
-.dark .fi-ta:has(.ign-blog-posts-table-scope) .fi-ta-table tbody tr:hover td {
-    background: #263447 !important;
-}
-
-.dark .fi-ta:has(.ign-blog-posts-table-scope) .fi-ta-text-item {
-    color: #f1f5f9;
-}
-
-.dark .fi-ta:has(.ign-blog-posts-table-scope) .fi-ta-pagination {
-    background: #172437;
-    border-color: #334155;
-}
-
-/* Reduced Motion */
-@media (prefers-reduced-motion: reduce) {
-    .fi-ta:has(.ign-blog-posts-table-scope),
-    .fi-ta:has(.ign-blog-posts-table-scope) *,
-    .fi-ta:has(.ign-blog-posts-table-scope) *::before,
-    .fi-ta:has(.ign-blog-posts-table-scope) *::after {
-        animation: none !important;
-        transition: none !important;
-    }
+/* Prevent table transition flash */
+.fi-ta:has(.ign-blog-posts-table-scope),
+.fi-ta:has(.ign-blog-posts-table-scope) *,
+.fi-ta:has(.ign-blog-posts-table-scope) *::before,
+.fi-ta:has(.ign-blog-posts-table-scope) *::after {
+    transition: none !important;
 }

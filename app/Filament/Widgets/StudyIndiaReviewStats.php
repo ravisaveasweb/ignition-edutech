@@ -8,11 +8,17 @@ use Filament\Widgets\StatsOverviewWidget\Stat;
 
 class StudyIndiaReviewStats extends StatsOverviewWidget
 {
+
+    protected static ?int $sort = 40;
+    protected int | string | array $columnSpan = [
+    'default' => 'full',
+    'xl' => 1,
+];
     protected function getStats(): array
     {
         return [
             Stat::make(
-                'Total Reviews',
+                'Study India Total Reviews',
                 StudyIndiaReview::count()
             )
                 ->description('All submitted reviews')

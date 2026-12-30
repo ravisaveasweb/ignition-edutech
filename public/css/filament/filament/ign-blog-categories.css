@@ -1,194 +1,244 @@
 
+/* IGNITION EDUTECH | BLOG CATEGORIES | PREMIUM TABLE */
 
+/* Light theme */
 .ign-blog-categories-table {
-    --ign-blog-categories-navy: #0a2540;
-    --ign-blog-categories-orange: #eb933a;
-    --ign-blog-categories-dark-orange: #d7791f;
-    --ign-blog-categories-border: #d8e0e9;
+    --ign-bc-navy: #0a2540;
+    --ign-bc-orange: #eb933a;
+    --ign-bc-orange-dark: #d7791f;
+    --ign-bc-border: #e2e8f0;
+    --ign-bc-border-strong: #cbd5e1;
+    --ign-bc-surface: #ffffff;
+    --ign-bc-heading: #f1f5f9;
+    --ign-bc-row-even: #f7f9fc;
+    --ign-bc-row-odd: #ffffff;
+    --ign-bc-hover: #fff5e9;
+    --ign-bc-text: #243b53;
+    --ign-bc-muted: #718096;
+    --ign-bc-input: #ffffff;
+    --ign-bc-pagination: #f1f5f9;
+    --ign-bc-action-bg: #edf3f9;
+    --ign-bc-action-text: #0a2540;
+    --ign-bc-shadow: 0 5px 20px rgba(10,37,64,.07);
 }
 
-/* Main table container */
+/* Dark theme */
+.dark .ign-blog-categories-table {
+    --ign-bc-border: #334155;
+    --ign-bc-border-strong: #405168;
+    --ign-bc-surface: #111c2c;
+    --ign-bc-heading: #1b293b;
+    --ign-bc-row-even: #162336;
+    --ign-bc-row-odd: #111c2c;
+    --ign-bc-hover: #26364a;
+    --ign-bc-text: #dbe4ef;
+    --ign-bc-muted: #94a3b8;
+    --ign-bc-input: #172437;
+    --ign-bc-pagination: #172437;
+    --ign-bc-action-bg: #1e293b;
+    --ign-bc-action-text: #e2e8f0;
+    --ign-bc-shadow: 0 5px 20px rgba(0,0,0,.18);
+}
 
+/* Container */
 .ign-blog-categories-table .fi-ta-ctn {
-    background: #ffffff;
-    border: 1px solid #cbd5e1;
-    border-radius: 13px;
-    box-shadow: 0 5px 20px rgba(10, 37, 64, 0.08);
-    overflow: hidden;
+    overflow: hidden !important;
+    background: var(--ign-bc-surface) !important;
+    border: 1px solid var(--ign-bc-border) !important;
+    border-radius: 13px !important;
+    box-shadow: var(--ign-bc-shadow) !important;
 }
 
-/* Table header */
+/* Table surfaces */
+.ign-blog-categories-table .fi-ta-content,
+.ign-blog-categories-table .fi-ta-table {
+    background: var(--ign-bc-surface) !important;
+}
 
+.ign-blog-categories-table .fi-ta-content {
+    overflow-x: auto !important;
+    scrollbar-width: thin;
+    scrollbar-color: var(--ign-bc-orange) var(--ign-bc-border);
+}
+
+.ign-blog-categories-table .fi-ta-content::-webkit-scrollbar {
+    height: 7px;
+}
+
+.ign-blog-categories-table .fi-ta-content::-webkit-scrollbar-track {
+    background: var(--ign-bc-border);
+}
+
+.ign-blog-categories-table .fi-ta-content::-webkit-scrollbar-thumb {
+    background: var(--ign-bc-orange);
+    border-radius: 20px;
+}
+
+/* Header */
 .ign-blog-categories-table .fi-ta-header-cell {
-    /* background: #0a2540 !important; */
-    padding: 17px 20px;
-    border-right: 1px solid #cbd5e1;
-    border-bottom: 3px solid #cbd5e1;
+    padding: 14px 16px !important;
+    background: var(--ign-bc-heading) !important;
+    border-right: 1px solid var(--ign-bc-border) !important;
+    border-bottom: 1px solid var(--ign-bc-border-strong) !important;
 }
 
 .ign-blog-categories-table .fi-ta-header-cell:last-child {
-    border-right: none;
+    border-right: none !important;
 }
 
 .ign-blog-categories-table .fi-ta-header-cell label,
 .ign-blog-categories-table .fi-ta-header-cell .fi-ta-header-cell-label,
-.ign-blog-categories-table .fi-ta-header-cell .fi-sortable {
-    color: #ffffff !important;
-    font-size: 12px;
-    font-weight: 700;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
+.ign-blog-categories-table .fi-ta-header-cell .fi-sortable,
+.ign-blog-categories-table .fi-ta-header-cell .fi-ta-header-cell-label span {
+    color: var(--ign-bc-navy) !important;
+    font-size: 11px !important;
+    font-weight: 700 !important;
+    letter-spacing: .035em !important;
+    line-height: 1.4 !important;
+    text-transform: uppercase !important;
 }
 
-/* Sorting icons */
-
 .ign-blog-categories-table .fi-ta-header-cell svg {
-    color: #f4ad61 !important;
+    color: var(--ign-bc-orange) !important;
 }
 
 /* Body cells */
-
 .ign-blog-categories-table .fi-ta-cell {
-    padding: 18px 20px;
-    border-right: 1px solid #e0e6ed;
-    border-bottom: 1px solid #dce3eb;
-    color: #243b53;
-    vertical-align: middle;
+    padding: 13px 16px !important;
+    color: var(--ign-bc-text) !important;
+    background: transparent !important;
+    border-right: 1px solid var(--ign-bc-border) !important;
+    border-bottom: 1px solid var(--ign-bc-border) !important;
+    vertical-align: middle !important;
 }
 
 .ign-blog-categories-table .fi-ta-cell:last-child {
-    border-right: none;
+    border-right: none !important;
 }
 
-/* Alternating row background */
+.ign-blog-categories-table .fi-ta-cell .fi-size-sm {
+    color: var(--ign-bc-text) !important;
+    font-weight: 500 !important;
+}
+
+.ign-blog-categories-table .fi-ta-cell .fi-icon {
+    color: var(--ign-bc-muted) !important;
+}
+
+/* Rows */
+.ign-blog-categories-table .fi-ta-row {
+    background: var(--ign-bc-row-odd) !important;
+}
 
 .ign-blog-categories-table .fi-ta-row:nth-child(even) {
-    background: #f4f7fb;
-}
-
-.ign-blog-categories-table .fi-ta-row:nth-child(odd) {
-    background: #ffffff;
-}
-
-/* Hover effect */
-
-.ign-blog-categories-table .fi-ta-row {
-    transition: background 0.2s ease, box-shadow 0.2s ease;
+    background: var(--ign-bc-row-even) !important;
 }
 
 .ign-blog-categories-table .fi-ta-row:hover {
-    background: #fff3e5 !important;
-    box-shadow: inset 4px 0 0 #eb933a;
+    background: var(--ign-bc-hover) !important;
 }
 
-/* Category text */
-
-.ign-blog-categories-table .fi-ta-cell .fi-size-sm {
-    color: #0a2540;
-    font-weight: 500;
+.ign-blog-categories-table .fi-ta-row:hover .fi-ta-cell {
+    background: transparent !important;
 }
 
-/* Visibility icons */
-
-.ign-blog-categories-table .fi-ta-cell .fi-icon {
-    transition: transform 0.2s ease;
-}
-
-.ign-blog-categories-table .fi-ta-row:hover .fi-ta-cell .fi-icon {
-    transform: scale(1.12);
-}
-
-/* Action group */
-
+/* Actions */
 .ign-blog-categories-table .fi-ta-actions {
-    gap: 8px;
+    gap: 7px !important;
 }
 
 .ign-blog-categories-table .fi-ta-actions .fi-icon-btn {
-    background: #edf3f9;
-    border: 1px solid #d2deeb;
-    border-radius: 8px;
-    color: #0a2540;
-    transition: all 0.2s ease;
+    color: var(--ign-bc-action-text) !important;
+    background: var(--ign-bc-action-bg) !important;
+    border: 1px solid var(--ign-bc-border) !important;
+    border-radius: 7px !important;
 }
 
 .ign-blog-categories-table .fi-ta-actions .fi-icon-btn:hover {
-    background: #eb933a;
-    border-color: #d7791f;
-    color: #ffffff;
-    transform: translateY(-2px);
+    color: #fff !important;
+    background: var(--ign-bc-orange) !important;
+    border-color: var(--ign-bc-orange-dark) !important;
 }
 
-/* Dropdown menu */
-
+/* Dropdown */
 .ign-blog-categories-table .fi-dropdown-list {
-    border: 1px solid #dce3eb;
-    border-radius: 10px;
-    box-shadow: 0 10px 25px rgba(10, 37, 64, 0.15);
+    color: var(--ign-bc-text) !important;
+    background: var(--ign-bc-surface) !important;
+    border: 1px solid var(--ign-bc-border) !important;
+    border-radius: 10px !important;
+    box-shadow: var(--ign-bc-shadow) !important;
 }
 
 .ign-blog-categories-table .fi-dropdown-list-item:hover {
-    background: #fff3e5;
-    color: #0a2540;
+    color: var(--ign-bc-text) !important;
+    background: var(--ign-bc-hover) !important;
 }
 
-/* Pagination */
-
-.ign-blog-categories-table .fi-ta-pagination {
-    padding: 17px 20px;
-    background: #f1f5f9;
-    border-top: 1px solid #d8e0e9;
-}
-
-/* Search input */
-
+/* Search and filters */
 .ign-blog-categories-table .fi-input-wrp {
-    border: 1px solid #cbd5e1;
-    border-radius: 9px;
+    background: var(--ign-bc-input) !important;
+    border: 1px solid var(--ign-bc-border-strong) !important;
+    border-radius: 8px !important;
+    box-shadow: none !important;
+}
+
+.ign-blog-categories-table .fi-input-wrp input {
+    color: var(--ign-bc-text) !important;
+    background: transparent !important;
+}
+
+.ign-blog-categories-table .fi-input-wrp input::placeholder {
+    color: var(--ign-bc-muted) !important;
 }
 
 .ign-blog-categories-table .fi-input-wrp:focus-within {
-    border-color: #eb933a;
-    box-shadow: 0 0 0 3px rgba(235, 147, 58, 0.15);
+    border-color: var(--ign-bc-orange) !important;
+    box-shadow: 0 0 0 3px rgba(235,147,58,.12) !important;
+}
+
+/* Pagination */
+.ign-blog-categories-table .fi-ta-pagination {
+    padding: 13px 16px !important;
+    color: var(--ign-bc-text) !important;
+    background: var(--ign-bc-pagination) !important;
+    border-top: 1px solid var(--ign-bc-border) !important;
 }
 
 /* Bulk selection */
-
 .ign-blog-categories-table .fi-ta-selection-indicator {
-    border: 1px solid #eb933a;
-    border-radius: 9px;
-    background: #fff3e5;
+    color: var(--ign-bc-text) !important;
+    background: var(--ign-bc-hover) !important;
+    border: 1px solid var(--ign-bc-orange) !important;
+    border-radius: 8px !important;
 }
 
-/* Horizontal scrollbar */
-
-.ign-blog-categories-table .fi-ta-content {
-    overflow-x: auto;
-    scrollbar-width: thin;
-    scrollbar-color: #eb933a #e8edf3;
+.ign-blog-categories-table input[type="checkbox"] {
+    accent-color: var(--ign-bc-orange) !important;
 }
 
-.ign-blog-categories-table .fi-ta-content::-webkit-scrollbar {
-    height: 8px;
-}
-
-.ign-blog-categories-table .fi-ta-content::-webkit-scrollbar-track {
-    background: #e8edf3;
-}
-
-.ign-blog-categories-table .fi-ta-content::-webkit-scrollbar-thumb {
-    background: #eb933a;
-    border-radius: 20px;
-}
-
-/* Responsive */
-
+/* Mobile */
 @media (max-width: 767px) {
+    .ign-blog-categories-table .fi-ta-ctn {
+        border-radius: 9px !important;
+    }
+
     .ign-blog-categories-table .fi-ta-header-cell {
-        padding: 14px 15px;
+        padding: 12px !important;
     }
 
     .ign-blog-categories-table .fi-ta-cell {
-        padding: 15px;
+        padding: 11px 12px !important;
     }
+
+    .ign-blog-categories-table .fi-ta-pagination {
+        padding: 11px 12px !important;
+    }
+}
+
+/* Prevent table-level transition flash */
+.ign-blog-categories-table,
+.ign-blog-categories-table *,
+.ign-blog-categories-table *::before,
+.ign-blog-categories-table *::after {
+    transition: none !important;
 }

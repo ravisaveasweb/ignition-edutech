@@ -1,0 +1,211 @@
+
+/* IGNITION EDUTECH | SUCCESS STORIES DASHBOARD | PREMIUM CARDS */
+
+/* 1. THEME VARIABLES */
+.fi-ta.ign-success-stories-dashboard-cards-scope {
+    --ign-ss-card-bg: #ffffff;
+    --ign-ss-card-border: #e5eaf1;
+    --ign-ss-card-heading: #0a2540;
+    --ign-ss-card-text: #64748b;
+    --ign-ss-card-muted: #94a3b8;
+    --ign-ss-card-divider: #edf1f5;
+    --ign-ss-card-hover: #fdfefe;
+    --ign-ss-card-shadow: 0 3px 12px rgba(15, 23, 42, 0.035);
+    --ign-ss-card-shadow-hover: 0 12px 30px rgba(15, 23, 42, 0.085);
+}
+
+.dark .fi-ta.ign-success-stories-dashboard-cards-scope {
+    --ign-ss-card-bg: #172337;
+    --ign-ss-card-border: #2b3b52;
+    --ign-ss-card-heading: #f1f5f9;
+    --ign-ss-card-text: #b1bdcd;
+    --ign-ss-card-muted: #8292a8;
+    --ign-ss-card-divider: #2b3b52;
+    --ign-ss-card-hover: #1c2b40;
+    --ign-ss-card-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+    --ign-ss-card-shadow-hover: 0 12px 30px rgba(0, 0, 0, 0.22);
+}
+
+/* 2. TABLE CONTAINER */
+.fi-ta.ign-success-stories-dashboard-cards-scope .fi-ta-content {
+    background: transparent !important;
+    border: 0 !important;
+    box-shadow: none !important;
+}
+
+.fi-ta.ign-success-stories-dashboard-cards-scope .fi-ta-header {
+    display: none !important;
+}
+
+/* 3. CARD GRID */
+.fi-ta.ign-success-stories-dashboard-cards-scope .fi-ta-tbody {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 22px !important;
+    padding: 5px !important;
+    background: transparent !important;
+    border: 0 !important;
+}
+
+/* 4. CARD DESIGN */
+.fi-ta.ign-success-stories-dashboard-cards-scope .fi-ta-row {
+    position: relative !important;
+    display: flex !important;
+    flex-direction: column !important;
+    background: var(--ign-ss-card-bg) !important;
+    border: 1px solid var(--ign-ss-card-border) !important;
+    border-radius: 16px !important;
+    overflow: hidden !important;
+    box-shadow: var(--ign-ss-card-shadow) !important;
+    transition: border-color 0.22s ease, box-shadow 0.22s ease, transform 0.22s ease !important;
+}
+
+.fi-ta.ign-success-stories-dashboard-cards-scope .fi-ta-row:hover {
+    transform: translateY(-3px) !important;
+    background: var(--ign-ss-card-hover) !important;
+    border-color: #eb933a !important;
+    box-shadow: var(--ign-ss-card-shadow-hover) !important;
+}
+
+/* 5. REMOVE DEFAULT CELL STYLING */
+.fi-ta.ign-success-stories-dashboard-cards-scope .fi-ta-cell {
+    padding: 0 !important;
+    border: 0 !important;
+}
+
+/* 6. CARD BODY */
+.fi-ta.ign-success-stories-dashboard-cards-scope .ign-success-stories-dashboard-card-body {
+    display: flex !important;
+    flex: 1 !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 5px !important;
+    min-height: 205px !important;
+    padding: 26px 22px 20px !important;
+    text-align: center !important;
+}
+
+/* 7. STUDENT NAME */
+.fi-ta.ign-success-stories-dashboard-cards-scope .ign-success-stories-dashboard-card-name {
+    color: var(--ign-ss-card-heading) !important;
+    font-size: 16px !important;
+    font-weight: 750 !important;
+    line-height: 1.5 !important;
+    letter-spacing: -0.25px !important;
+    text-align: center !important;
+}
+
+/* 8. COURSE */
+.fi-ta.ign-success-stories-dashboard-cards-scope .ign-success-stories-dashboard-card-course {
+    margin-top: 5px !important;
+    color: var(--ign-ss-card-text) !important;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    line-height: 1.5 !important;
+    text-align: center !important;
+}
+
+/* 9. COLLEGE */
+.fi-ta.ign-success-stories-dashboard-cards-scope .ign-success-stories-dashboard-card-college {
+    margin-top: 2px !important;
+    max-width: 100% !important;
+    color: var(--ign-ss-card-text) !important;
+    font-size: 12.5px !important;
+    font-weight: 450 !important;
+    line-height: 1.6 !important;
+    text-align: center !important;
+}
+
+/* 10. COUNTRY */
+.fi-ta.ign-success-stories-dashboard-cards-scope .ign-success-stories-dashboard-card-country {
+    margin-top: 7px !important;
+    color: var(--ign-ss-card-muted) !important;
+    font-size: 12px !important;
+    font-weight: 500 !important;
+    line-height: 1.5 !important;
+    text-align: center !important;
+}
+
+/* 11. RATING */
+.fi-ta.ign-success-stories-dashboard-cards-scope .ign-success-stories-dashboard-card-rating {
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    margin-top: 13px !important;
+    padding: 7px 13px !important;
+    border: 1px solid rgba(235, 147, 58, 0.20) !important;
+    border-radius: 30px !important;
+    background: rgba(235, 147, 58, 0.09) !important;
+    color: #d98525 !important;
+    font-size: 13px !important;
+    font-weight: 750 !important;
+    line-height: 1.4 !important;
+    text-align: center !important;
+}
+
+.dark .fi-ta.ign-success-stories-dashboard-cards-scope .ign-success-stories-dashboard-card-rating {
+    color: #f5b45e !important;
+    background: rgba(235, 147, 58, 0.13) !important;
+    border-color: rgba(235, 147, 58, 0.25) !important;
+}
+
+/* 12. ACTION AREA */
+.fi-ta.ign-success-stories-dashboard-cards-scope .fi-ta-record-actions,
+.fi-ta.ign-success-stories-dashboard-cards-scope .fi-ta-actions {
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    gap: 10px !important;
+    padding: 13px 16px !important;
+    border-top: 1px solid var(--ign-ss-card-divider) !important;
+    background: transparent !important;
+}
+
+/* 13. ACTION BUTTONS */
+.fi-ta.ign-success-stories-dashboard-cards-scope .fi-ta-record-actions .fi-btn,
+.fi-ta.ign-success-stories-dashboard-cards-scope .fi-ta-actions .fi-btn {
+    min-height: 32px !important;
+    padding: 6px 13px !important;
+    border-radius: 7px !important;
+    font-size: 11.5px !important;
+    font-weight: 650 !important;
+    box-shadow: none !important;
+    transition: background-color 0.2s ease, transform 0.2s ease !important;
+}
+
+.fi-ta.ign-success-stories-dashboard-cards-scope .fi-ta-record-actions .fi-btn:hover {
+    transform: translateY(-1px) !important;
+}
+
+/* 14. RESPONSIVE TABLET */
+@media (max-width: 1100px) {
+    .fi-ta.ign-success-stories-dashboard-cards-scope .fi-ta-tbody {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 18px !important;
+    }
+}
+
+/* 15. RESPONSIVE MOBILE */
+@media (max-width: 640px) {
+    .fi-ta.ign-success-stories-dashboard-cards-scope .fi-ta-tbody {
+        grid-template-columns: 1fr !important;
+        gap: 14px !important;
+        padding: 3px !important;
+    }
+
+    .fi-ta.ign-success-stories-dashboard-cards-scope .ign-success-stories-dashboard-card-body {
+        min-height: 180px !important;
+        padding: 23px 18px !important;
+    }
+
+    .fi-ta.ign-success-stories-dashboard-cards-scope .fi-ta-row:hover {
+        transform: none !important;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .fi-ta.ign-success-stories-dashboard-cards-scope .fi-ta-row {
+        transition: none !important;
+    }
+}

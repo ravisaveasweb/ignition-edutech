@@ -18,6 +18,9 @@ class CommonUniversityProgramsTable
     public static function configure(Table $table): Table
     {
         return $table
+            ->extraAttributes([
+                'class' => 'ign-university-programs-grid-scope',
+            ])
             ->columns([
                 ImageColumn::make('image')
                     ->label('Program Image')
@@ -46,6 +49,12 @@ class CommonUniversityProgramsTable
                             )
                         );
                     })
+
+                    ->url(fn(CommonUniversityProgram $record) => $record->university
+                        ? route('common-universities.show', $record->university->slug)
+                        : null)
+                    ->openUrlInNewTab()
+
                     ->height(50)
                     ->width(65)
                     ->square(true)
@@ -53,19 +62,27 @@ class CommonUniversityProgramsTable
                         'style' => 'object-fit: contain;',
                     ])
                     ->placeholder('No Image'),
-                    
+
 
                 TextColumn::make('name')
                     ->label('Program')
                     ->searchable()
                     ->sortable()
                     ->description(fn($record) => $record->slug)
-                    ->weight('bold'),
+                    ->weight('bold')
+                    ->url(fn(CommonUniversityProgram $record) => $record->university
+                        ? route('common-universities.show', $record->university->slug)
+                        : null)
+                    ->openUrlInNewTab(),
 
                 TextColumn::make('university.name')
                     ->label('University')
                     ->searchable()
-                    ->sortable(),
+                    ->sortable()
+                    ->url(fn(CommonUniversityProgram $record) => $record->university
+                        ? url('/universities/' . $record->university->slug)
+                        : null)
+                    ->openUrlInNewTab(),
 
                 TextColumn::make('category')
                     ->badge()

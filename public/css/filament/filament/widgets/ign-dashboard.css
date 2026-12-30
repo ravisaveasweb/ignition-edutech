@@ -1,0 +1,125 @@
+
+/* IGNITION EDUTECH | ADMIN DASHBOARD | GENERAL WIDGET UI */
+
+.fi-body:has(.ign-dashboard-welcome) {
+    --ign-dashboard-accent: #eb933a;
+    --ign-dashboard-navy: #0a2540;
+    --ign-dashboard-bg: #ffffff;
+    --ign-dashboard-border: #e5eaf1;
+    --ign-dashboard-muted: #64748b;
+    --ign-dashboard-shadow: 0 3px 14px rgba(15,23,42,.045);
+    --ign-dashboard-shadow-hover: 0 8px 24px rgba(15,23,42,.075);
+}
+
+.dark .fi-body:has(.ign-dashboard-welcome) {
+    --ign-dashboard-bg: #111c2d;
+    --ign-dashboard-border: #29394d;
+    --ign-dashboard-muted: #94a3b8;
+    --ign-dashboard-shadow: 0 3px 14px rgba(0,0,0,.12);
+    --ign-dashboard-shadow-hover: 0 8px 24px rgba(0,0,0,.20);
+}
+
+.fi-body:has(.ign-dashboard-welcome) .fi-wi {
+    min-width: 0;
+    margin-bottom: 0;
+}
+
+.fi-body:has(.ign-dashboard-welcome) .fi-wi-stats-overview,
+.fi-body:has(.ign-dashboard-welcome) .fi-wi-chart,
+.fi-body:has(.ign-dashboard-welcome) .fi-wi-table {
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid var(--ign-dashboard-border);
+    border-radius: 16px;
+    background: var(--ign-dashboard-bg);
+    box-shadow: var(--ign-dashboard-shadow);
+    transition: border-color .2s ease,box-shadow .2s ease;
+}
+
+.fi-body:has(.ign-dashboard-welcome) .fi-wi-stats-overview:hover,
+.fi-body:has(.ign-dashboard-welcome) .fi-wi-chart:hover,
+.fi-body:has(.ign-dashboard-welcome) .fi-wi-table:hover {
+    border-color: rgba(235,147,58,.45);
+    box-shadow: var(--ign-dashboard-shadow-hover);
+}
+
+.fi-body:has(.ign-dashboard-welcome) .fi-wi-stats-overview .fi-section,
+.fi-body:has(.ign-dashboard-welcome) .fi-wi-chart .fi-section,
+.fi-body:has(.ign-dashboard-welcome) .fi-wi-table .fi-section {
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+}
+
+.fi-body:has(.ign-dashboard-welcome) .fi-wi-chart .fi-section-header {
+    padding: 19px 21px 13px;
+    border-bottom: 1px solid var(--ign-dashboard-border);
+    background: transparent;
+}
+
+.fi-body:has(.ign-dashboard-welcome) .fi-wi-chart .fi-section-content {
+    padding: 18px 20px 20px;
+}
+
+.fi-body:has(.ign-dashboard-welcome) .fi-wi-stats-overview .fi-section-content {
+    padding: 18px;
+}
+
+.fi-body:has(.ign-dashboard-welcome) .fi-wi-table .fi-section-content {
+    padding: 0;
+}
+
+.fi-body:has(.ign-dashboard-welcome) .fi-wi .fi-section-header-heading {
+    color: var(--ign-dashboard-navy);
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: -.2px;
+}
+
+.dark .fi-body:has(.ign-dashboard-welcome) .fi-wi .fi-section-header-heading {
+    color: #f1f5f9;
+}
+
+.fi-body:has(.ign-dashboard-welcome) .fi-wi .fi-section-header-description {
+    color: var(--ign-dashboard-muted);
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+@media (max-width: 1024px) {
+    .fi-body:has(.ign-dashboard-welcome) .fi-wi-stats-overview,
+    .fi-body:has(.ign-dashboard-welcome) .fi-wi-chart,
+    .fi-body:has(.ign-dashboard-welcome) .fi-wi-table {
+        border-radius: 14px;
+    }
+
+    .fi-body:has(.ign-dashboard-welcome) .fi-wi-chart .fi-section-header {
+        padding: 16px 17px 11px;
+    }
+}
+
+@media (max-width: 767px) {
+    .fi-body:has(.ign-dashboard-welcome) .fi-wi-stats-overview,
+    .fi-body:has(.ign-dashboard-welcome) .fi-wi-chart,
+    .fi-body:has(.ign-dashboard-welcome) .fi-wi-table {
+        border-radius: 12px;
+    }
+
+    .fi-body:has(.ign-dashboard-welcome) .fi-wi-chart .fi-section-header {
+        padding: 15px 15px 10px;
+    }
+
+    .fi-body:has(.ign-dashboard-welcome) .fi-wi-chart .fi-section-content,
+    .fi-body:has(.ign-dashboard-welcome) .fi-wi-stats-overview .fi-section-content {
+        padding: 14px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .fi-body:has(.ign-dashboard-welcome) .fi-wi-stats-overview,
+    .fi-body:has(.ign-dashboard-welcome) .fi-wi-chart,
+    .fi-body:has(.ign-dashboard-welcome) .fi-wi-table {
+        transition: none;
+    }
+}

@@ -8,14 +8,22 @@ use Filament\Widgets\StatsOverviewWidget\Stat;
 
 class StudyAbroadReviewStats extends StatsOverviewWidget
 {
+
+    protected static ?int $sort = 41;
+    protected int | string | array $columnSpan = [
+    'default' => 'full',
+    'xl' => 1,
+];
     protected function getStats(): array
     {
+
+
         $query = StudyAbroadReview::query();
 
         return [
             // TOTAL REVIEWS
             Stat::make(
-                'Total Reviews',
+                'Study Abroad Total Reviews',
                 (clone $query)->count()
             )
                 ->description('All submitted reviews')
@@ -39,8 +47,8 @@ class StudyAbroadReviewStats extends StatsOverviewWidget
                 (clone $query)->where('status', 'approved')->count()
             )
                 ->description('Published reviews')
-                ->descriptionIcon('heroicon-m-clock')
-                ->descriptionIcon('heroicon-m-check-circle')->color('success'),
+                ->descriptionIcon('heroicon-m-check-circle')
+                ->color('success'),
 
             // REJECTED REVIEWS
             Stat::make(

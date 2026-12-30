@@ -6,12 +6,13 @@ use Filament\Http\Middleware\Authenticate;
 use Filament\Http\Middleware\AuthenticateSession;
 use Filament\Http\Middleware\DisableBladeIconComponents;
 use Filament\Http\Middleware\DispatchServingFilamentEvent;
-use Filament\Pages\Dashboard;
+// use Filament\Pages\Dashboard;
+use App\Filament\Pages\Dashboard;
 use Filament\Panel;
 use Filament\PanelProvider;
 use Filament\Support\Colors\Color;
-use Filament\Widgets\AccountWidget;
-use Filament\Widgets\FilamentInfoWidget;
+// use Filament\Widgets\AccountWidget;
+// use Filament\Widgets\FilamentInfoWidget;
 use Illuminate\Cookie\Middleware\AddQueuedCookiesToResponse;
 use Illuminate\Cookie\Middleware\EncryptCookies;
 use Illuminate\Foundation\Http\Middleware\VerifyCsrfToken;
@@ -21,6 +22,7 @@ use Illuminate\View\Middleware\ShareErrorsFromSession;
 use Filament\Support\Assets\Css;
 use Filament\View\PanelsRenderHook;
 use Illuminate\Support\HtmlString;
+
 
 
 class AdminPanelProvider extends PanelProvider
@@ -34,9 +36,17 @@ class AdminPanelProvider extends PanelProvider
             ->favicon(asset('img/logo/favicon.png'))
             ->login()
             ->authGuard('web')
+
             ->colors([
-                'primary' => Color::Blue,
+                'primary' => Color::hex('#eb933a'),  // Ignition Brand Orange
+                'gray'    => Color::hex('#0a2540'),  // Ignition Navy
+                'success' => Color::hex('#16a34a'),  // Success Green
+                'warning' => Color::hex('#e99a32'),  // Brand Amber
+                'danger'  => Color::hex('#dc2626'),  // Alert Red
+                'info'    => Color::hex('#75c4e6'),  // Muted Brand Blue
             ])
+
+
 
             // Load Font Awesome in the admin page head
             ->renderHook(
@@ -116,6 +126,25 @@ class AdminPanelProvider extends PanelProvider
                     asset('css/filament/filament/ign-states-table.css')
                 ),
 
+                Css::make(
+                    'ign-dashboard',
+                    asset('css/filament/filament/widgets/dashboard.css')
+                ),
+
+                Css::make(
+                    'ign-dashboard',
+                    asset('css/filament/filament/widgets/ign-dashboard.css')
+                ),
+
+                Css::make(
+                    'success-stories-cards',
+                    asset('css/filament/filament/widgets/success-stories-cards.css')
+                ),
+
+                Css::make(
+                    'ign-dashboard-theme',
+                    asset('css/filament/filament/widgets/ign-dashboard-theme.css')
+                ),
 
             ])
 
@@ -132,15 +161,17 @@ class AdminPanelProvider extends PanelProvider
             // ->databaseNotifications()
             ->discoverResources(in: app_path('Filament/Resources'), for: 'App\Filament\Resources')
             ->discoverPages(in: app_path('Filament/Pages'), for: 'App\Filament\Pages')
+
             ->pages([
                 Dashboard::class,
             ])
             ->discoverWidgets(in: app_path('Filament/Widgets'), for: 'App\Filament\Widgets')
-            ->widgets([
-                AccountWidget::class,
-                FilamentInfoWidget::class,
+            // ->widgets([
+            //     AccountWidget::class,
+            //     FilamentInfoWidget::class,
 
-            ])
+            // ])
+
             ->middleware([
                 EncryptCookies::class,
                 AddQueuedCookiesToResponse::class,

@@ -19,6 +19,10 @@ class CommonUniversitiesTable
     {
         return $table
             ->defaultSort('sort_order', 'asc')
+            ->extraAttributes([
+                'class' => 'ign-common-universities-grid-scope',
+            ])
+
             ->columns([
                 ImageColumn::make('logo')
                     ->label('Logo')
@@ -47,6 +51,10 @@ class CommonUniversitiesTable
                             )
                         );
                     })
+
+                    ->url(fn(CommonUniversity $record) => url('/universities/' . $record->slug))
+                    ->openUrlInNewTab()
+
                     ->height(55)
                     ->width(75)
                     ->square(true)
@@ -61,7 +69,10 @@ class CommonUniversitiesTable
                     ->searchable()
                     ->sortable()
                     ->weight('bold')
-                    ->description(fn($record) => $record->slug),
+                    ->description(fn($record) => $record->slug)
+                    ->url(fn (CommonUniversity $record) => url('/universities/' . $record->slug))
+                  ->openUrlInNewTab(),
+                    
 
                 TextColumn::make('education_type')
                     ->label('Education Type')

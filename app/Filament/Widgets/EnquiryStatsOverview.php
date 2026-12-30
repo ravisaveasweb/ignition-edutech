@@ -8,21 +8,35 @@ use Filament\Widgets\StatsOverviewWidget\Stat;
 
 class EnquiryStatsOverview extends StatsOverviewWidget
 {
-    protected function getStats(): array
-    {
-        $total = Enquiry::count();
-        $today = Enquiry::whereDate('created_at', today())->count();
 
-        return [
-            Stat::make('Total Enquiries', number_format($total))
-                ->description('All student enquiries')
-                ->descriptionIcon('heroicon-m-users')
-                ->color('primary'),
+    protected static ?int $sort = 11;
+   
+protected function getStats(): array
+{
+    $total = Enquiry::count();
 
-            Stat::make("Today's Enquiries", number_format($today))
-                ->description('Enquiries received today')
-                ->descriptionIcon('heroicon-m-calendar-days')
-                ->color('success'),
-        ];
-    }
+    $today = Enquiry::whereDate('created_at', today())->count();
+
+    $thisMonth = Enquiry::whereMonth('created_at', now()->month)
+        ->whereYear('created_at', now()->year)
+        ->count();
+
+    return [
+        Stat::make('Total Enquiries', number_format($total))
+            ->description('All student enquiries')
+            ->descriptionIcon('heroicon-m-users')
+            ->color('primary'),
+
+        Stat::make("Today's Enquiries", number_format($today))
+            ->description('Received today')
+            ->descriptionIcon('heroicon-m-calendar-days')
+            ->color('success'),
+
+        Stat::make('This Month', number_format($thisMonth))
+            ->description('Enquiries received this month')
+            ->descriptionIcon('heroicon-m-chart-bar')
+            ->color('warning'),
+    ];
+}
+
 }

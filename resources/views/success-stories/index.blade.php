@@ -12,6 +12,36 @@
     <x-study-india-header /> 
 @endif
 
+@php
+    $resolveSuccessStoryImage = function ($imagePath, $fallback) {
+        $imagePath = trim((string) $imagePath);
+
+        if ($imagePath === '') {
+            $imagePath = $fallback;
+        }
+
+        if (str_starts_with($imagePath, 'http://') || str_starts_with($imagePath, 'https://')) {
+            return $imagePath;
+        }
+
+        $imagePath = ltrim(str_replace('\\', '/', $imagePath), '/');
+
+        if (str_starts_with($imagePath, 'storage/')) {
+            return asset($imagePath);
+        }
+
+        if (str_starts_with($imagePath, 'success-stories/')) {
+            return asset('storage/' . $imagePath);
+        }
+
+        if (str_starts_with($imagePath, 'img/')) {
+            return asset($imagePath);
+        }
+
+        return asset('img/success-stories/' . $imagePath);
+    };
+@endphp
+
 <main class="ign-ss-page">
 
     {{-- 1. HERO --}}
@@ -107,8 +137,15 @@
 
             @if ($featuredStory)
                 <div class="ign-ss-featured-card">
+                    @php
+                        $featuredImage = $featuredStory->banner_image ?: $featuredStory->student_image;
+                        $featuredImageUrl = $resolveSuccessStoryImage(
+                            $featuredImage,
+                            'success_stories_ inspiring2.png'
+                        );
+                    @endphp
                     <div class="ign-ss-featured-image">
-                        <img src="{{ asset('img/success-stories/' . ($featuredStory->banner_image ?: ($featuredStory->student_image ?: 'success_stories_ inspiring2.png'))) }}"
+                        <img src="{{ $featuredImageUrl }}"
                             alt="{{ $featuredStory->student_name }}" loading="lazy">
                         <span class="ign-ss-featured-badge">Featured Student Story</span>
                     </div>
@@ -169,8 +206,14 @@
             <div class="ign-ss-story-grid" id="ign-ss-story-grid">
                 @forelse($stories as $story)
                     <article class="ign-ss-story-card" data-category="{{ $story->category }}">
+                        @php
+                            $storyImageUrl = $resolveSuccessStoryImage(
+                                $story->student_image,
+                                'students-1.png'
+                            );
+                        @endphp
                         <div class="ign-ss-story-image">
-                            <img src="{{ asset('img/success-stories/' . ($story->student_image ?: 'students-1.jpg')) }}"
+                            <img src="{{ $storyImageUrl }}"
                                 alt="{{ $story->student_name }}" loading="lazy">
                             <span class="ign-ss-story-tag">
                                 {{ ucwords(str_replace('-', ' ', $story->category)) }}

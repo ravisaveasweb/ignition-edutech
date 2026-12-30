@@ -19,6 +19,10 @@ class CommonCourseUniversitiesTable
     {
         return $table
             ->defaultSort('sort_order', 'asc')
+            ->extraAttributes([
+                'class' => 'ign-course-universities-table-scope',
+            ])
+
 
             ->columns([
 
@@ -48,7 +52,7 @@ class CommonCourseUniversitiesTable
                     })
                     ->circular()
                     ->size(45)
-                     ->url(fn($record) => route('common-universities.show', [
+                    ->url(fn($record) => route('common-universities.show', [
                         'slug' => $record->slug,
                     ]))
                     ->openUrlInNewTab(),

@@ -22,7 +22,7 @@ class StudyIndiaReviewResource extends Resource
 
     protected static ?string $recordTitleAttribute = 'college_name';
 
-    protected static string|\UnitEnum|null $navigationGroup = 'Admissions';
+    protected static string|\UnitEnum|null $navigationGroup = 'Reviews';
 
     protected static ?string $navigationLabel = 'Study India Reviews';
 

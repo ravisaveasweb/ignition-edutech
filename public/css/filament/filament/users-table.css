@@ -1,51 +1,82 @@
 
+/* IGNITION EDUTECH | USERS MANAGEMENT | PREMIUM TABLE */
+
+/* 1. LIGHT THEME */
 :root {
     --ign-users-grid-navy: #0a2540;
     --ign-users-grid-orange: #eb933a;
+    --ign-users-grid-bg: #ffffff;
+    --ign-users-grid-header: #f3f6fa;
+    --ign-users-grid-hover: #fff8ef;
     --ign-users-grid-border: #e5edf5;
-    --ign-users-grid-heading: #f0f4f9;
+    --ign-users-grid-border-strong: #d7e1ec;
+    --ign-users-grid-text: #26384a;
+    --ign-users-grid-muted: #64748b;
+    --ign-users-grid-input: #ffffff;
+    --ign-users-grid-pagination: #f8fafc;
+    --ign-users-grid-shadow: 0 5px 22px rgba(10, 37, 64, 0.06);
 }
 
-/* Main Table Wrapper */
+/* 2. DARK THEME */
+.dark {
+    --ign-users-grid-bg: #111c2c;
+    --ign-users-grid-header: #1b293b;
+    --ign-users-grid-hover: #223247;
+    --ign-users-grid-border: #334155;
+    --ign-users-grid-border-strong: #405168;
+    --ign-users-grid-text: #dbe4ef;
+    --ign-users-grid-muted: #94a3b8;
+    --ign-users-grid-input: #172437;
+    --ign-users-grid-pagination: #172437;
+    --ign-users-grid-shadow: 0 5px 22px rgba(0, 0, 0, 0.16);
+}
+
+/* 3. MAIN TABLE */
 .fi-ta:has(.ign-users-grid-scope) {
     overflow: hidden;
+    background: var(--ign-users-grid-bg) !important;
     border: 1px solid var(--ign-users-grid-border) !important;
     border-radius: 14px !important;
-    background: #ffffff;
-    box-shadow: 0 5px 24px rgba(10, 37, 64, 0.07);
-    transition: box-shadow 0.25s ease;
+    box-shadow: var(--ign-users-grid-shadow) !important;
+    transition: none !important;
 }
 
-.fi-ta:has(.ign-users-grid-scope):hover {
-    box-shadow: 0 8px 28px rgba(10, 37, 64, 0.10);
-}
-
-/* Toolbar */
+/* 4. TOOLBAR */
 .fi-ta:has(.ign-users-grid-scope) .fi-ta-header {
-    padding: 17px 20px !important;
-    background: #ffffff;
-    border-bottom: 1px solid var(--ign-users-grid-border);
+    padding: 16px 20px !important;
+    background: var(--ign-users-grid-bg) !important;
+    border-bottom: 1px solid var(--ign-users-grid-border) !important;
 }
 
-/* Search Input */
+/* 5. SEARCH AND FILTER INPUTS */
 .fi-ta:has(.ign-users-grid-scope) .fi-input-wrp {
-    border: 1px solid #dce4ee !important;
+    background: var(--ign-users-grid-input) !important;
+    border: 1px solid var(--ign-users-grid-border-strong) !important;
     border-radius: 9px !important;
-    background: #ffffff;
     box-shadow: none !important;
+}
+
+.fi-ta:has(.ign-users-grid-scope) .fi-input-wrp input,
+.fi-ta:has(.ign-users-grid-scope) .fi-input-wrp textarea {
+    color: var(--ign-users-grid-text) !important;
+}
+
+.fi-ta:has(.ign-users-grid-scope) .fi-input-wrp input::placeholder {
+    color: var(--ign-users-grid-muted) !important;
 }
 
 .fi-ta:has(.ign-users-grid-scope) .fi-input-wrp:focus-within {
     border-color: var(--ign-users-grid-orange) !important;
-    box-shadow: 0 0 0 3px rgba(235, 147, 58, 0.13) !important;
+    box-shadow: 0 0 0 3px rgba(235, 147, 58, 0.12) !important;
 }
 
-/* Horizontal Scrolling */
+/* 6. TABLE SCROLL */
 .fi-ta:has(.ign-users-grid-scope) .fi-ta-content {
     overflow-x: auto !important;
+    background: var(--ign-users-grid-bg) !important;
 }
 
-/* Table Structure */
+/* 7. TABLE STRUCTURE */
 .fi-ta:has(.ign-users-grid-scope) .fi-ta-table {
     width: 100% !important;
     min-width: 1100px !important;
@@ -53,91 +84,92 @@
     border-spacing: 0 !important;
 }
 
-/* Table Headings */
+/* 8. TABLE HEADINGS */
 .fi-ta:has(.ign-users-grid-scope) .fi-ta-table thead th {
-    padding: 16px 14px !important;
-    background: var(--ign-users-grid-heading) !important;
+    padding: 14px 13px !important;
     color: var(--ign-users-grid-navy) !important;
-    font-size: 11px !important;
-    font-weight: 750 !important;
-    letter-spacing: 0.35px;
-    text-transform: uppercase;
-    white-space: nowrap;
-
+    background: var(--ign-users-grid-header) !important;
     border-right: 1px solid var(--ign-users-grid-border) !important;
-    border-bottom: 1px solid #d9e2ed !important;
+    border-bottom: 1px solid var(--ign-users-grid-border-strong) !important;
+    font-size: 11px !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.3px !important;
+    text-transform: uppercase !important;
+    white-space: nowrap !important;
 }
 
-/* Table Body Cells */
-.fi-ta:has(.ign-users-grid-scope) .fi-ta-table tbody td {
-    /* padding: 19px 14px !important; */
-    color: #26384a;
-    font-size: 12px !important;
-    vertical-align: middle !important;
-    background: #ffffff !important;
+.dark .fi-ta:has(.ign-users-grid-scope) .fi-ta-table thead th {
+    color: #e2e8f0 !important;
+}
 
+/* 9. BODY CELLS */
+.fi-ta:has(.ign-users-grid-scope) .fi-ta-table tbody td {
+    padding: 15px 13px !important;
+    color: var(--ign-users-grid-text) !important;
+    background: var(--ign-users-grid-bg) !important;
     border-right: 1px solid var(--ign-users-grid-border) !important;
     border-bottom: 1px solid var(--ign-users-grid-border) !important;
-
-    transition: background-color 0.2s ease;
+    font-size: 12px !important;
+    vertical-align: middle !important;
 }
 
-/* Checkbox Column */
+/* 10. CHECKBOX COLUMN */
 .fi-ta:has(.ign-users-grid-scope) .fi-ta-table th:first-child,
 .fi-ta:has(.ign-users-grid-scope) .fi-ta-table td:first-child {
     border-right: 1px solid var(--ign-users-grid-border) !important;
 }
 
-/* Last Column */
+/* 11. LAST COLUMN */
 .fi-ta:has(.ign-users-grid-scope) .fi-ta-table th:last-child,
 .fi-ta:has(.ign-users-grid-scope) .fi-ta-table td:last-child {
     border-right: none !important;
 }
 
-/* Last Row */
+/* 12. LAST ROW */
 .fi-ta:has(.ign-users-grid-scope) .fi-ta-table tbody tr:last-child td {
     border-bottom: none !important;
 }
 
-/* Row Hover */
+/* 13. ROW HOVER */
 .fi-ta:has(.ign-users-grid-scope) .fi-ta-table tbody tr:hover td {
-    background: #fff9f1 !important;
+    background: var(--ign-users-grid-hover) !important;
 }
 
-/* User Name */
+/* 14. USER NAME */
 .fi-ta:has(.ign-users-grid-scope) .ign-users-grid-name .fi-ta-text-item {
-    color: var(--ign-users-grid-navy);
-    /* font-weight: 750; */
+    color: var(--ign-users-grid-navy) !important;
 }
 
-/* Badges */
+.dark .fi-ta:has(.ign-users-grid-scope) .ign-users-grid-name .fi-ta-text-item {
+    color: #e2e8f0 !important;
+}
+
+/* 15. BADGES */
 .fi-ta:has(.ign-users-grid-scope) .fi-badge {
     padding: 5px 9px !important;
     border-radius: 7px !important;
     font-size: 10px !important;
     font-weight: 700 !important;
-    border: 1px solid rgba(10, 37, 64, 0.08);
 }
 
-/* Action Buttons */
+/* 16. ACTION BUTTONS */
 .fi-ta:has(.ign-users-grid-scope) .fi-icon-btn {
     border-radius: 8px !important;
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    transition: background-color 0.15s ease, color 0.15s ease !important;
 }
 
 .fi-ta:has(.ign-users-grid-scope) .fi-icon-btn:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 3px 9px rgba(10, 37, 64, 0.12);
+    background: var(--ign-users-grid-hover) !important;
 }
 
-/* Pagination */
+/* 17. PAGINATION */
 .fi-ta:has(.ign-users-grid-scope) .fi-ta-pagination {
-    padding: 15px 20px !important;
-    background: #f9fbfd;
-    border-top: 1px solid var(--ign-users-grid-border);
+    padding: 14px 20px !important;
+    background: var(--ign-users-grid-pagination) !important;
+    border-top: 1px solid var(--ign-users-grid-border) !important;
 }
 
-/* Responsive */
+/* 18. RESPONSIVE */
 @media (max-width: 767px) {
     .fi-ta:has(.ign-users-grid-scope) {
         border-radius: 11px !important;
@@ -152,46 +184,19 @@
     }
 
     .fi-ta:has(.ign-users-grid-scope) .fi-ta-table thead th {
-        padding: 13px 11px !important;
+        padding: 12px 10px !important;
     }
 
     .fi-ta:has(.ign-users-grid-scope) .fi-ta-table tbody td {
-        padding: 15px 11px !important;
+        padding: 13px 10px !important;
+    }
+
+    .fi-ta:has(.ign-users-grid-scope) .fi-ta-pagination {
+        padding: 12px !important;
     }
 }
 
-/* Dark Mode */
-.dark .fi-ta:has(.ign-users-grid-scope) {
-    background: #111c2c;
-    border-color: #334155 !important;
-}
-
-.dark .fi-ta:has(.ign-users-grid-scope) .fi-ta-header {
-    background: #111c2c;
-}
-
-.dark .fi-ta:has(.ign-users-grid-scope) .fi-ta-table thead th {
-    color: #e2e8f0 !important;
-    background: #1e293b !important;
-    border-color: #334155 !important;
-}
-
-.dark .fi-ta:has(.ign-users-grid-scope) .fi-ta-table tbody td {
-    color: #e2e8f0;
-    background: #111c2c !important;
-    border-color: #334155 !important;
-}
-
-.dark .fi-ta:has(.ign-users-grid-scope) .fi-ta-table tbody tr:hover td {
-    background: #263447 !important;
-}
-
-.dark .fi-ta:has(.ign-users-grid-scope) .fi-ta-pagination {
-    background: #172437;
-    border-color: #334155;
-}
-
-/* Reduced Motion */
+/* 19. REDUCED MOTION */
 @media (prefers-reduced-motion: reduce) {
     .fi-ta:has(.ign-users-grid-scope),
     .fi-ta:has(.ign-users-grid-scope) * {

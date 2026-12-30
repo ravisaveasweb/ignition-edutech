@@ -23,7 +23,7 @@ class StudyAbroadReviewResource extends Resource
 
     protected static ?string $recordTitleAttribute = 'university_name';
 
-    protected static string|\UnitEnum|null $navigationGroup = 'Admissions';
+    protected static string|\UnitEnum|null $navigationGroup = 'Reviews';
 
     protected static ?string $navigationLabel = 'Study Abroad Reviews';
 

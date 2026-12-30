@@ -23,6 +23,7 @@ class SuccessStoryResource extends Resource
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
 
     protected static ?string $recordTitleAttribute = 'student_name';
+    protected static string|\UnitEnum|null $navigationGroup = 'Success Stories & Reviews';
 
     protected static ?string $navigationLabel = 'Success Stories';
 

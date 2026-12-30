@@ -27,7 +27,7 @@ class StudyIndiaReviewsTable
                     ->iconColor('gray')
                     ->toggleable()
                     ->extraCellAttributes([
-                        'class' => 'ign-counselling-table-scope',
+                        'class' => 'ign-study-india-reviews-table-scope',
                     ]),
 
                 TextColumn::make('student_name')

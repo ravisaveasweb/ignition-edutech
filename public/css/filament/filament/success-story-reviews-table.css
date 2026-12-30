@@ -1,206 +1,262 @@
 
-.fi-ta.ign-success-story-reviews-table-scope .fi-ta-content {
-    border: 1px solid #dbe3ec !important;
-    background: #ffffff !important;
-    overflow-x: auto !important
+/* IGNITION EDUTECH | SUCCESS STORY REVIEWS | PREMIUM TABLE */
+
+/* 1. Light theme */
+.fi-ta.ign-success-story-reviews-table-scope {
+    --ign-ssr-bg: #ffffff;
+    --ign-ssr-header: #f6f8fb;
+    --ign-ssr-alt: #fbfcfe;
+    --ign-ssr-hover: #fff8f1;
+    --ign-ssr-border: #e2e8f0;
+    --ign-ssr-border-strong: #d5dee9;
+    --ign-ssr-heading: #0a2540;
+    --ign-ssr-text: #334155;
+    --ign-ssr-muted: #64748b;
+    --ign-ssr-input: #ffffff;
+    --ign-ssr-input-text: #0f172a;
 }
 
+/* 2. Dark theme */
+.dark .fi-ta.ign-success-story-reviews-table-scope {
+    --ign-ssr-bg: #111827;
+    --ign-ssr-header: #1b2638;
+    --ign-ssr-alt: #172235;
+    --ign-ssr-hover: #202e42;
+    --ign-ssr-border: #334155;
+    --ign-ssr-border-strong: #40516a;
+    --ign-ssr-heading: #f8fafc;
+    --ign-ssr-text: #cbd5e1;
+    --ign-ssr-muted: #94a3b8;
+    --ign-ssr-input: #1e293b;
+    --ign-ssr-input-text: #f8fafc;
+}
+
+/* 3. Table wrapper */
+.fi-ta.ign-success-story-reviews-table-scope {
+    background-color: var(--ign-ssr-bg) !important;
+    color: var(--ign-ssr-text);
+}
+
+.fi-ta.ign-success-story-reviews-table-scope .fi-ta-ctn {
+    background-color: var(--ign-ssr-bg) !important;
+    border: 1px solid var(--ign-ssr-border) !important;
+    border-radius: 12px !important;
+    overflow: hidden !important;
+    box-shadow: 0 2px 8px rgba(10, 37, 64, 0.04);
+}
+
+.fi-ta.ign-success-story-reviews-table-scope .fi-ta-content {
+    background-color: var(--ign-ssr-bg) !important;
+    border-color: var(--ign-ssr-border) !important;
+    overflow-x: auto !important;
+    -webkit-overflow-scrolling: touch;
+}
+
+/* 4. Table structure */
 .fi-ta.ign-success-story-reviews-table-scope .fi-ta-table {
     width: 100% !important;
     border-collapse: separate !important;
-    border-spacing: 0 !important
+    border-spacing: 0 !important;
 }
 
+/* 5. Header */
 .fi-ta.ign-success-story-reviews-table-scope .fi-ta-header-cell {
-    background: #f8fafc !important;
-    border-right: 1px solid #dbe3ec !important;
-    border-bottom: 1px solid #cbd5e1 !important;
-    padding-top: 13px !important;
-    padding-bottom: 13px !important;
-    vertical-align: middle !important
+    background-color: var(--ign-ssr-header) !important;
+    border-right: 1px solid var(--ign-ssr-border) !important;
+    border-bottom: 1px solid var(--ign-ssr-border-strong) !important;
+    padding: 12px !important;
+    vertical-align: middle !important;
 }
 
 .fi-ta.ign-success-story-reviews-table-scope .fi-ta-header-cell:last-child {
-    border-right: none !important
+    border-right: 0 !important;
 }
 
 .fi-ta.ign-success-story-reviews-table-scope .fi-ta-header-cell-label {
-    color: #0a2540 !important;
+    color: var(--ign-ssr-heading) !important;
     font-size: 12px !important;
     font-weight: 700 !important;
-    letter-spacing: 0.02em
+    letter-spacing: 0.015em !important;
+}
+
+/* 6. Body */
+.fi-ta.ign-success-story-reviews-table-scope .fi-ta-row {
+    background-color: var(--ign-ssr-bg) !important;
 }
 
 .fi-ta.ign-success-story-reviews-table-scope .fi-ta-cell {
-    border-right: 1px solid #e2e8f0 !important;
-    border-bottom: 1px solid #e2e8f0 !important;
-    padding-top: 14px !important;
-    padding-bottom: 14px !important;
+    background-color: var(--ign-ssr-bg) !important;
+    color: var(--ign-ssr-text) !important;
+    border-right: 1px solid var(--ign-ssr-border) !important;
+    border-bottom: 1px solid var(--ign-ssr-border) !important;
+    padding: 13px 12px !important;
     vertical-align: middle !important;
-    background: #ffffff
 }
 
 .fi-ta.ign-success-story-reviews-table-scope .fi-ta-cell:last-child {
-    border-right: none !important
-}
-
-.fi-ta.ign-success-story-reviews-table-scope .fi-ta-row:last-child .fi-ta-cell {
-    border-bottom: none !important
-}
-
-.fi-ta.ign-success-story-reviews-table-scope .fi-ta-row {
-    transition: background-color 0.18s ease, box-shadow 0.18s ease
-}
-
-.fi-ta.ign-success-story-reviews-table-scope .fi-ta-row:hover .fi-ta-cell {
-    background: #f7f9fc !important
+    border-right: 0 !important;
 }
 
 .fi-ta.ign-success-story-reviews-table-scope .fi-ta-row:nth-child(even) .fi-ta-cell {
-    background: #fcfdff
+    background-color: var(--ign-ssr-alt) !important;
 }
 
 .fi-ta.ign-success-story-reviews-table-scope .fi-ta-row:hover .fi-ta-cell {
-    background: #f7f9fc !important
+    background-color: var(--ign-ssr-hover) !important;
 }
 
+.fi-ta.ign-success-story-reviews-table-scope .fi-ta-row:last-child .fi-ta-cell {
+    border-bottom: 0 !important;
+}
+
+/* 7. Student image */
 .fi-ta.ign-success-story-reviews-table-scope .fi-ta-cell:first-child img {
-    border: 2px solid #ffffff !important;
-    box-shadow: 0 2px 8px rgba(10, 37, 64, 0.14);
-    object-fit: cover
+    border: 2px solid var(--ign-ssr-border-strong) !important;
+    border-radius: 7px !important;
+    object-fit: cover;
+    box-shadow: 0 2px 7px rgba(10, 37, 64, 0.10);
 }
 
-.fi-ta.ign-success-story-reviews-table-scope .fi-ta-cell:nth-child(2) {
-    color: #0a2540 !important
-}
-
+/* 8. Student name and description */
 .fi-ta.ign-success-story-reviews-table-scope .fi-ta-cell:nth-child(2) .fi-ta-text {
-    font-weight: 700 !important
+    color: var(--ign-ssr-heading) !important;
+    font-weight: 700 !important;
 }
 
 .fi-ta.ign-success-story-reviews-table-scope .fi-ta-cell:nth-child(2) .fi-ta-col-description {
-    color: #64748b !important;
+    color: var(--ign-ssr-muted) !important;
     font-size: 12px !important;
-    margin-top: 3px !important
+    margin-top: 3px !important;
 }
 
 .fi-ta.ign-success-story-reviews-table-scope .fi-ta-cell:nth-child(3),
 .fi-ta.ign-success-story-reviews-table-scope .fi-ta-cell:nth-child(4) {
-    color: #334155 !important;
+    color: var(--ign-ssr-text) !important;
     font-size: 13px !important;
-    line-height: 1.5 !important
+    line-height: 1.5 !important;
 }
 
+/* 9. Badges */
 .fi-ta.ign-success-story-reviews-table-scope .fi-badge {
     border-radius: 999px !important;
     font-size: 11px !important;
     font-weight: 600 !important;
-    padding-left: 9px !important;
-    padding-right: 9px !important;
-    white-space: nowrap
+    padding: 4px 9px !important;
+    white-space: nowrap;
 }
 
+/* 10. Rating */
 .fi-ta.ign-success-story-reviews-table-scope .fi-ta-cell:nth-child(6) {
+    text-align: center !important;
     white-space: nowrap !important;
-    text-align: center !important
 }
 
 .fi-ta.ign-success-story-reviews-table-scope .fi-ta-cell:nth-child(6) .fi-ta-text {
+    color: #d97706 !important;
     font-size: 13px !important;
     font-weight: 700 !important;
-    white-space: nowrap !important
 }
 
-
+/* 11. Toggle columns */
 .fi-ta.ign-success-story-reviews-table-scope .fi-ta-cell:nth-child(7),
 .fi-ta.ign-success-story-reviews-table-scope .fi-ta-cell:nth-child(8) {
-    text-align: center !important
+    text-align: center !important;
 }
 
 .fi-ta.ign-success-story-reviews-table-scope .fi-toggle {
-    margin-left: auto !important;
-    margin-right: auto !important
+    margin-inline: auto !important;
 }
 
-.fi-ta.ign-success-story-reviews-table-scope .fi-ta-cell:nth-child(9) {
-    text-align: center !important
-}
-
-.fi-ta.ign-success-story-reviews-table-scope .fi-ta-record-action {
-    border-radius: 8px !important;
-    transition: background-color 0.18s ease, color 0.18s ease, transform 0.18s ease
-}
-
-.fi-ta.ign-success-story-reviews-table-scope .fi-ta-record-action:hover {
-    transform: translateY(-1px)
-}
-
+/* 12. Actions */
 .fi-ta.ign-success-story-reviews-table-scope .fi-ta-cell:last-child {
-    text-align: center !important
+    text-align: center !important;
 }
 
+.fi-ta.ign-success-story-reviews-table-scope .fi-ta-record-action,
+.fi-ta.ign-success-story-reviews-table-scope .fi-icon-btn {
+    border-radius: 7px !important;
+}
+
+/* Dark edit actions */
+.dark .fi-ta.ign-success-story-reviews-table-scope .fi-ta-record-action:not(.fi-color-danger),
+.dark .fi-ta.ign-success-story-reviews-table-scope .fi-icon-btn:not(.fi-color-danger) {
+    background-color: #1d4ed8 !important;
+    border: 1px solid #3b82f6 !important;
+    color: #ffffff !important;
+}
+
+.dark .fi-ta.ign-success-story-reviews-table-scope .fi-ta-record-action:not(.fi-color-danger) svg,
+.dark .fi-ta.ign-success-story-reviews-table-scope .fi-icon-btn:not(.fi-color-danger) svg {
+    color: #ffffff !important;
+}
+
+/* Dark delete actions */
+.dark .fi-ta.ign-success-story-reviews-table-scope .fi-color-danger {
+    background-color: #991b1b !important;
+    border: 1px solid #ef4444 !important;
+    color: #ffffff !important;
+}
+
+.dark .fi-ta.ign-success-story-reviews-table-scope .fi-color-danger svg {
+    color: #ffffff !important;
+}
+
+/* 13. Toolbar */
 .fi-ta.ign-success-story-reviews-table-scope .fi-ta-header-toolbar {
-    background: #ffffff !important;
-    border-bottom: 1px solid #dbe3ec !important
+    background-color: var(--ign-ssr-bg) !important;
+    border-bottom: 1px solid var(--ign-ssr-border) !important;
 }
 
+/* 14. Inputs */
 .fi-ta.ign-success-story-reviews-table-scope .fi-input {
-    border-color: #dbe3ec !important;
+    /* background-color: var(--ign-ssr-input) !important; */
+    color: var(--ign-ssr-input-text) !important;
+    /* border-color: var(--ign-ssr-border) !important; */
     border-radius: 8px !important;
-    transition: border-color 0.18s ease, box-shadow 0.18s ease
+}
+
+.fi-ta.ign-success-story-reviews-table-scope .fi-input::placeholder {
+    color: var(--ign-ssr-muted) !important;
 }
 
 .fi-ta.ign-success-story-reviews-table-scope .fi-input:focus {
-    border-color: #eb933a !important;
-    box-shadow: 0 0 0 3px rgba(235, 147, 58, 0.12) !important
+    /* border-color: #eb933a !important; */
+    /* box-shadow: 0 0 0 3px rgba(235, 147, 58, 0.12) !important; */
 }
 
 .fi-ta.ign-success-story-reviews-table-scope .fi-btn {
-    border-radius: 8px !important
+    border-radius: 8px !important;
 }
 
+/* 15. Pagination */
 .fi-ta.ign-success-story-reviews-table-scope .fi-pagination {
-    padding: 14px 16px !important;
-    border-top: 1px solid #dbe3ec !important;
-    background: #ffffff !important
+    background-color: var(--ign-ssr-bg) !important;
+    border-top: 1px solid var(--ign-ssr-border) !important;
+    color: var(--ign-ssr-text) !important;
+    padding: 13px 16px !important;
 }
 
-.fi-ta.ign-success-story-reviews-table-scope .fi-pagination-item {
-    border-radius: 7px !important
-}
-
+/* 16. Empty state */
 .fi-ta.ign-success-story-reviews-table-scope .fi-ta-empty-state {
-    padding-top: 45px !important;
-    padding-bottom: 45px !important
+    background-color: var(--ign-ssr-bg) !important;
+    color: var(--ign-ssr-muted) !important;
+    padding-block: 40px !important;
 }
 
-@media (max-width:1024px) {
+/* 17. Responsive */
+@media (max-width: 1024px) {
     .fi-ta.ign-success-story-reviews-table-scope .fi-ta-table {
-        min-width: 1000px !important
-    }
-
-    .fi-ta.ign-success-story-reviews-table-scope .fi-ta-cell {
-        padding-left: 12px !important;
-        padding-right: 12px !important
+        min-width: 1000px !important;
     }
 }
 
-@media (max-width:768px) {
-    .fi-ta.ign-success-story-reviews-table-scope .fi-ta-content {
-        overflow-x: auto !important;
-        -webkit-overflow-scrolling: touch
-    }
-
+@media (max-width: 768px) {
     .fi-ta.ign-success-story-reviews-table-scope .fi-ta-table {
-        min-width: 950px !important
-    }
-
-    .fi-ta.ign-success-story-reviews-table-scope .fi-ta-header-cell-label {
-        font-size: 11px !important
+        min-width: 950px !important;
     }
 
     .fi-ta.ign-success-story-reviews-table-scope .fi-ta-cell {
-        padding-top: 12px !important;
-        padding-bottom: 12px !important
+        padding-top: 11px !important;
+        padding-bottom: 11px !important;
     }
 }

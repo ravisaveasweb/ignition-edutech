@@ -48,7 +48,7 @@
 
     $authorities = [
         [
-            // 'icon' => 'fa-landmark',
+            'slug' => 'ugc',
             'image' => 'img/university-recognitions/grants-commissions.jpg',
             'name' => 'University Grants Commission',
             'description' =>
@@ -56,28 +56,28 @@
             'website' => 'https://www.ugc.gov.in/',
         ],
         [
-            // 'icon' => 'fa-award',
+            'slug' => 'naac',
             'image' => 'img/university-recognitions/naac.jpg',
             'name' => 'National Assessment and Accreditation Council',
             'description' => 'Assesses and accredits higher education institutions through its applicable framework.',
             'website' => 'https://www.naac.gov.in/',
         ],
         [
-            // 'icon' => 'fa-gears',
+            'slug' => 'aicte',
             'image' => 'img/university-recognitions/aicte.jpg',
             'name' => 'All India Council for Technical Education',
             'description' => 'Oversees technical education within its statutory and regulatory responsibilities.',
             'website' => 'https://www.aicte-india.org/',
         ],
         [
-            // 'icon' => 'fa-laptop',
+            'slug' => 'ugc-deb',
             'image' => 'img/university-recognitions/eductaions-bureau.jpg',
             'name' => 'Distance Education Bureau',
             'description' => 'Handles regulatory functions concerning Open and Distance Learning and online education.',
             'website' => 'https://deb.ugc.ac.in/',
         ],
         [
-            // 'icon' => 'fa-certificate',
+            'slug' => 'nba',
             'image' => 'img/university-recognitions/national-board.jpg',
             'name' => 'National Board of Accreditation',
             'description' =>
@@ -85,7 +85,7 @@
             'website' => 'https://www.nbaind.org/',
         ],
         [
-            // 'icon' => 'fa-chart-bar',
+            'slug' => 'nirf',
             'image' => 'img/university-recognitions/nirf.jpg',
             'name' => 'National Institutional Ranking Framework',
             'description' =>
@@ -393,7 +393,7 @@
             <div class="ur-authority-grid">
 
                 @foreach ($authorities as $authority)
-                    <article class="ur-authority-card">
+                    <article class="ur-authority-card" id="ur-{{ $authority['slug'] }}">
 
                         <div class="ur-authority-symbol">
                             {{-- <i class="fas {{ $authority['icon'] }}"></i> --}}

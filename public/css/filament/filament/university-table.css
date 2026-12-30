@@ -1,129 +1,385 @@
 
-/* =========================================
-   UNIVERSITIES TABLE - HORIZONTAL & VERTICAL GRID
-========================================= */
 
 :root {
-    --ign-university-grid-border: #e5edf5;
-    --ign-university-grid-heading: #f0f4f9;
-    --ign-university-grid-navy: #0a2540;
+    --ign-uni-grid-border: #e6ebf2;
+    --ign-uni-grid-border-strong: #d7e0eb;
+    --ign-uni-grid-heading: #f3f6fa;
+    --ign-uni-grid-surface: #ffffff;
+    --ign-uni-grid-hover: #fff8ef;
+    --ign-uni-grid-text: #34465a;
+    --ign-uni-grid-navy: #0a2540;
+    --ign-uni-grid-muted: #8795a6;
+    --ign-uni-grid-orange: #eb933a;
+    --ign-uni-grid-orange-dark: #d7791f;
+    --ign-uni-grid-soft-orange: #fff1df;
+    --ign-uni-grid-shadow: 0 5px 22px rgb(10 37 64 / 5%);
 }
 
-/* Table wrapper */
-.fi-ta:has(.ign-university-grid-scope) {
+.dark {
+    --ign-uni-grid-border: #29394d;
+    --ign-uni-grid-border-strong: #3a4c62;
+    --ign-uni-grid-heading: #1a2a3e;
+    --ign-uni-grid-surface: #111f30;
+    --ign-uni-grid-hover: #1b3045;
+    --ign-uni-grid-text: #dce5ef;
+    --ign-uni-grid-navy: #f1f5fa;
+    --ign-uni-grid-muted: #91a2b5;
+    --ign-uni-grid-soft-orange: #392b1e;
+    --ign-uni-grid-shadow: 0 8px 25px rgb(0 0 0 / 17%);
+}
+
+:is(.ign-common-universities-grid-scope, .ign-university-programs-grid-scope, .ign-university-content-grid-scope) {
+    min-width: 0;
+    color: var(--ign-uni-grid-text);
+    font-family: inherit;
+}
+
+:is(.ign-common-universities-grid-scope, .ign-university-programs-grid-scope, .ign-university-content-grid-scope) .fi-ta {
     overflow: hidden;
-    border: 1px solid var(--ign-university-grid-border) !important;
-    border-radius: 12px !important;
-    background: #ffffff;
+    border: 1px solid var(--ign-uni-grid-border) !important;
+    border-radius: 13px !important;
+    background: var(--ign-uni-grid-surface) !important;
+    box-shadow: var(--ign-uni-grid-shadow) !important;
 }
 
-/* Horizontal scrolling */
-.fi-ta:has(.ign-university-grid-scope) .fi-ta-content {
+/* TOOLBAR */
+:is(.ign-common-universities-grid-scope, .ign-university-programs-grid-scope, .ign-university-content-grid-scope) .fi-ta-header {
+    background: var(--ign-uni-grid-surface) !important;
+    border-bottom: 1px solid var(--ign-uni-grid-border) !important;
+}
+
+:is(.ign-common-universities-grid-scope, .ign-university-programs-grid-scope, .ign-university-content-grid-scope) .fi-ta-header-toolbar {
+    padding: 15px 17px !important;
+    gap: 11px !important;
+    background: var(--ign-uni-grid-surface) !important;
+}
+
+/* SEARCH AND FILTERS */
+:is(.ign-common-universities-grid-scope, .ign-university-programs-grid-scope, .ign-university-content-grid-scope) .fi-input-wrp {
+    min-height: 37px;
+    border: 1px solid var(--ign-uni-grid-border-strong) !important;
+    border-radius: 8px !important;
+    background: var(--ign-uni-grid-surface) !important;
+    box-shadow: none !important;
+    transition: border-color .2s ease, box-shadow .2s ease;
+}
+
+:is(.ign-common-universities-grid-scope, .ign-university-programs-grid-scope, .ign-university-content-grid-scope) .fi-input-wrp:hover {
+    border-color: #aebfd1 !important;
+}
+
+:is(.ign-common-universities-grid-scope, .ign-university-programs-grid-scope, .ign-university-content-grid-scope) .fi-input-wrp:focus-within {
+    border-color: var(--ign-uni-grid-orange) !important;
+    box-shadow: 0 0 0 3px rgb(235 147 58 / 12%) !important;
+}
+
+:is(.ign-common-universities-grid-scope, .ign-university-programs-grid-scope, .ign-university-content-grid-scope) .fi-input-wrp input {
+    color: var(--ign-uni-grid-text) !important;
+    font-size: 12px !important;
+    font-weight: 500;
+}
+
+:is(.ign-common-universities-grid-scope, .ign-university-programs-grid-scope, .ign-university-content-grid-scope) .fi-input-wrp input::placeholder {
+    color: var(--ign-uni-grid-muted) !important;
+    font-weight: 400;
+}
+
+/* TABLE SCROLL */
+:is(.ign-common-universities-grid-scope, .ign-university-programs-grid-scope, .ign-university-content-grid-scope) .fi-ta-content {
     overflow-x: auto !important;
+    scrollbar-width: thin;
+    scrollbar-color: #aab8c8 transparent;
 }
 
-/* Table structure */
-.fi-ta:has(.ign-university-grid-scope) .fi-ta-table {
+:is(.ign-common-universities-grid-scope, .ign-university-programs-grid-scope, .ign-university-content-grid-scope) .fi-ta-content::-webkit-scrollbar {
+    height: 6px;
+}
+
+:is(.ign-common-universities-grid-scope, .ign-university-programs-grid-scope, .ign-university-content-grid-scope) .fi-ta-content::-webkit-scrollbar-thumb {
+    background: #aab8c8;
+    border-radius: 20px;
+}
+
+:is(.ign-common-universities-grid-scope, .ign-university-programs-grid-scope, .ign-university-content-grid-scope) .fi-ta-content::-webkit-scrollbar-thumb:hover {
+    background: var(--ign-uni-grid-orange);
+}
+
+/* TABLE FOUNDATION */
+:is(.ign-common-universities-grid-scope, .ign-university-programs-grid-scope, .ign-university-content-grid-scope) .fi-ta-table {
     width: 100% !important;
-    min-width: 1250px !important;
+    min-width: 1100px !important;
     border-collapse: separate !important;
     border-spacing: 0 !important;
+    background: var(--ign-uni-grid-surface) !important;
 }
 
-/* Table headings - vertical and horizontal borders */
-.fi-ta:has(.ign-university-grid-scope) .fi-ta-table thead th {
-    background: var(--ign-university-grid-heading) !important;
-    color: var(--ign-university-grid-navy) !important;
-    font-size: 11px !important;
-    font-weight: 700 !important;
-    padding: 16px 14px !important;
+/* TABLE HEADERS */
+:is(.ign-common-universities-grid-scope, .ign-university-programs-grid-scope, .ign-university-content-grid-scope) .fi-ta-table thead th {
+    position: relative;
+    padding: 12px 11px !important;
+    background: var(--ign-uni-grid-heading) !important;
+    color: var(--ign-uni-grid-navy) !important;
+    font-size: 9px !important;
+    font-weight: 750 !important;
+    letter-spacing: .065em;
+    text-transform: uppercase;
     white-space: nowrap;
-
-    border-right: 1px solid var(--ign-university-grid-border) !important;
-    border-bottom: 1px solid #d9e2ed !important;
-}
-
-/* Table body cells - vertical and horizontal borders */
-.fi-ta:has(.ign-university-grid-scope) .fi-ta-table tbody td {
-    background: #ffffff !important;
-    color: #26384a;
-    font-size: 12px !important;
-    /* padding: 19px 14px !important; */
     vertical-align: middle !important;
-
-    border-right: 1px solid var(--ign-university-grid-border) !important;
-    border-bottom: 1px solid var(--ign-university-grid-border) !important;
+    border-right: 1px solid var(--ign-uni-grid-border) !important;
+    border-bottom: 1px solid var(--ign-uni-grid-border-strong) !important;
 }
 
-/* Checkbox column borders */
-.fi-ta:has(.ign-university-grid-scope) .fi-ta-table th:first-child,
-.fi-ta:has(.ign-university-grid-scope) .fi-ta-table td:first-child {
-    border-right: 1px solid var(--ign-university-grid-border) !important;
+:is(.ign-common-universities-grid-scope, .ign-university-programs-grid-scope, .ign-university-content-grid-scope) .fi-ta-header-cell-label {
+    color: var(--ign-uni-grid-navy) !important;
+    font-weight: 750 !important;
+    letter-spacing: .05em;
 }
 
-/* Remove right border from last column */
-.fi-ta:has(.ign-university-grid-scope) .fi-ta-table th:last-child,
-.fi-ta:has(.ign-university-grid-scope) .fi-ta-table td:last-child {
-    border-right: none !important;
+/* SORTING */
+:is(.ign-common-universities-grid-scope, .ign-university-programs-grid-scope, .ign-university-content-grid-scope) .fi-ta-header-cell button {
+    color: var(--ign-uni-grid-navy) !important;
+    transition: color .2s ease;
 }
 
-/* Remove bottom border from last row */
-.fi-ta:has(.ign-university-grid-scope) .fi-ta-table tbody tr:last-child td {
-    border-bottom: none !important;
+:is(.ign-common-universities-grid-scope, .ign-university-programs-grid-scope, .ign-university-content-grid-scope) .fi-ta-header-cell button:hover {
+    color: var(--ign-uni-grid-orange-dark) !important;
 }
 
-/* Row hover */
-.fi-ta:has(.ign-university-grid-scope) .fi-ta-table tbody tr:hover td {
-    background: #fff9f1 !important;
+:is(.ign-common-universities-grid-scope, .ign-university-programs-grid-scope, .ign-university-content-grid-scope) .fi-ta-header-cell svg {
+    color: var(--ign-uni-grid-muted) !important;
 }
 
-/* University name */
-.fi-ta:has(.ign-university-grid-scope) .fi-ta-table tbody td:first-child .fi-ta-text-item {
-    color: var(--ign-university-grid-navy);
-    font-weight: 700;
+/* TABLE BODY */
+:is(.ign-common-universities-grid-scope, .ign-university-programs-grid-scope, .ign-university-content-grid-scope) .fi-ta-table tbody tr {
+    background: var(--ign-uni-grid-surface) !important;
+    transition: background-color .18s ease;
 }
 
-/* Badges */
-.fi-ta:has(.ign-university-grid-scope) .fi-badge {
-    border-radius: 7px !important;
-    font-size: 10px !important;
+:is(.ign-common-universities-grid-scope, .ign-university-programs-grid-scope, .ign-university-content-grid-scope) .fi-ta-table tbody td {
+    padding: 11px 11px !important;
+    background: var(--ign-uni-grid-surface) !important;
+    color: var(--ign-uni-grid-text) !important;
+    font-size: 11px !important;
+    line-height: 1.5;
+    vertical-align: middle !important;
+    border-right: 1px solid var(--ign-uni-grid-border) !important;
+    border-bottom: 1px solid var(--ign-uni-grid-border) !important;
+}
+
+/* ROW HOVER */
+:is(.ign-common-universities-grid-scope, .ign-university-programs-grid-scope, .ign-university-content-grid-scope) .fi-ta-table tbody tr:hover td {
+    background: var(--ign-uni-grid-hover) !important;
+}
+
+/* FIRST COLUMN */
+:is(.ign-common-universities-grid-scope, .ign-university-programs-grid-scope, .ign-university-content-grid-scope) .fi-ta-table tbody td:first-child .fi-ta-text-item {
+    color: var(--ign-uni-grid-navy) !important;
     font-weight: 700 !important;
-    padding: 5px 9px !important;
 }
 
-/* Action buttons */
-.fi-ta:has(.ign-university-grid-scope) .fi-icon-btn {
+:is(.ign-common-universities-grid-scope, .ign-university-programs-grid-scope, .ign-university-content-grid-scope) .fi-ta-cell .fi-ta-text-item {
+    color: var(--ign-uni-grid-text) !important;
+    line-height: 1.5;
+}
+
+/* MUTED TEXT */
+:is(.ign-common-universities-grid-scope, .ign-university-programs-grid-scope, .ign-university-content-grid-scope) .fi-ta-cell .text-gray-500,
+:is(.ign-common-universities-grid-scope, .ign-university-programs-grid-scope, .ign-university-content-grid-scope) .fi-ta-cell .text-gray-400 {
+    color: var(--ign-uni-grid-muted) !important;
+}
+
+/* BADGES */
+:is(.ign-common-universities-grid-scope, .ign-university-programs-grid-scope, .ign-university-content-grid-scope) .fi-badge {
+    padding: 4px 8px !important;
+    border-radius: 6px !important;
+    font-size: 9px !important;
+    font-weight: 700 !important;
+    letter-spacing: .015em;
+    white-space: nowrap;
+}
+
+/* IMAGES */
+:is(.ign-common-universities-grid-scope, .ign-university-programs-grid-scope, .ign-university-content-grid-scope) .fi-ta-image {
+    border: 1px solid var(--ign-uni-grid-border) !important;
     border-radius: 8px !important;
+    object-fit: cover;
+    background: #fff;
+    box-shadow: 0 2px 7px rgb(10 37 64 / 6%);
+    transition: transform .2s ease, box-shadow .2s ease;
 }
 
-/* Responsive */
+:is(.ign-common-universities-grid-scope, .ign-university-programs-grid-scope, .ign-university-content-grid-scope) .fi-ta-image:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 12px rgb(10 37 64 / 10%);
+}
+
+:is(.ign-common-universities-grid-scope, .ign-university-programs-grid-scope, .ign-university-content-grid-scope) .fi-avatar {
+    border: 1px solid var(--ign-uni-grid-border) !important;
+    box-shadow: 0 2px 7px rgb(10 37 64 / 6%);
+}
+
+/* LINKS */
+:is(.ign-common-universities-grid-scope, .ign-university-programs-grid-scope, .ign-university-content-grid-scope) .fi-ta-cell a {
+    color: var(--ign-uni-grid-orange-dark) !important;
+    font-weight: 650;
+    text-decoration: none;
+    transition: color .2s ease;
+}
+
+:is(.ign-common-universities-grid-scope, .ign-university-programs-grid-scope, .ign-university-content-grid-scope) .fi-ta-cell a:hover {
+    color: var(--ign-uni-grid-orange) !important;
+    text-decoration: underline;
+}
+
+/* ACTIONS */
+:is(.ign-common-universities-grid-scope, .ign-university-programs-grid-scope, .ign-university-content-grid-scope) .fi-ta-actions {
+    display: flex !important;
+    align-items: center !important;
+    gap: 5px !important;
+    flex-wrap: nowrap;
+}
+
+:is(.ign-common-universities-grid-scope, .ign-university-programs-grid-scope, .ign-university-content-grid-scope) .fi-ta-actions .fi-icon-btn {
+    width: 29px;
+    height: 29px;
+    border: 1px solid var(--ign-uni-grid-border) !important;
+    border-radius: 7px !important;
+    background: var(--ign-uni-grid-surface) !important;
+    box-shadow: 0 1px 2px rgb(10 37 64 / 4%);
+    transition: all .2s ease !important;
+}
+
+:is(.ign-common-universities-grid-scope, .ign-university-programs-grid-scope, .ign-university-content-grid-scope) .fi-ta-actions .fi-icon-btn:hover {
+    border-color: var(--ign-uni-grid-orange) !important;
+    background: var(--ign-uni-grid-soft-orange) !important;
+    color: var(--ign-uni-grid-orange-dark) !important;
+    transform: translateY(-1px);
+    box-shadow: 0 3px 8px rgb(235 147 58 / 12%);
+}
+
+/* TABLE EDGES */
+:is(.ign-common-universities-grid-scope, .ign-university-programs-grid-scope, .ign-university-content-grid-scope) .fi-ta-table th:last-child,
+:is(.ign-common-universities-grid-scope, .ign-university-programs-grid-scope, .ign-university-content-grid-scope) .fi-ta-table td:last-child {
+    border-right: 0 !important;
+}
+
+:is(.ign-common-universities-grid-scope, .ign-university-programs-grid-scope, .ign-university-content-grid-scope) .fi-ta-table tbody tr:last-child td {
+    border-bottom: 0 !important;
+}
+
+/* CHECKBOXES */
+:is(.ign-common-universities-grid-scope, .ign-university-programs-grid-scope, .ign-university-content-grid-scope) input[type="checkbox"] {
+    accent-color: var(--ign-uni-grid-orange) !important;
+}
+
+/* PAGINATION */
+:is(.ign-common-universities-grid-scope, .ign-university-programs-grid-scope, .ign-university-content-grid-scope) .fi-pagination {
+    padding: 12px 16px !important;
+    background: var(--ign-uni-grid-surface) !important;
+    border-top: 1px solid var(--ign-uni-grid-border) !important;
+}
+
+:is(.ign-common-universities-grid-scope, .ign-university-programs-grid-scope, .ign-university-content-grid-scope) .fi-pagination button {
+    min-width: 30px;
+    min-height: 30px;
+    border-radius: 7px !important;
+    transition: all .2s ease;
+}
+
+/* EMPTY STATE */
+:is(.ign-common-universities-grid-scope, .ign-university-programs-grid-scope, .ign-university-content-grid-scope) .fi-ta-empty-state {
+    padding: 36px 18px !important;
+    background: var(--ign-uni-grid-surface) !important;
+    color: var(--ign-uni-grid-muted) !important;
+}
+
+/* DARK MODE */
+.dark :is(.ign-common-universities-grid-scope, .ign-university-programs-grid-scope, .ign-university-content-grid-scope) .fi-ta,
+.dark :is(.ign-common-universities-grid-scope, .ign-university-programs-grid-scope, .ign-university-content-grid-scope) .fi-ta-header,
+.dark :is(.ign-common-universities-grid-scope, .ign-university-programs-grid-scope, .ign-university-content-grid-scope) .fi-pagination {
+    background: var(--ign-uni-grid-surface) !important;
+    border-color: var(--ign-uni-grid-border) !important;
+}
+
+.dark :is(.ign-common-universities-grid-scope, .ign-university-programs-grid-scope, .ign-university-content-grid-scope) .fi-ta-table thead th {
+    background: var(--ign-uni-grid-heading) !important;
+    color: var(--ign-uni-grid-navy) !important;
+    border-color: var(--ign-uni-grid-border) !important;
+}
+
+.dark :is(.ign-common-universities-grid-scope, .ign-university-programs-grid-scope, .ign-university-content-grid-scope) .fi-ta-table tbody td {
+    background: var(--ign-uni-grid-surface) !important;
+    color: var(--ign-uni-grid-text) !important;
+    border-color: var(--ign-uni-grid-border) !important;
+}
+
+.dark :is(.ign-common-universities-grid-scope, .ign-university-programs-grid-scope, .ign-university-content-grid-scope) .fi-ta-table tbody tr:hover td {
+    background: var(--ign-uni-grid-hover) !important;
+}
+
+.dark :is(.ign-common-universities-grid-scope, .ign-university-programs-grid-scope, .ign-university-content-grid-scope) .fi-ta-actions .fi-icon-btn {
+    background: #17283b !important;
+    border-color: var(--ign-uni-grid-border-strong) !important;
+}
+
+.dark :is(.ign-common-universities-grid-scope, .ign-university-programs-grid-scope, .ign-university-content-grid-scope) .fi-ta-actions .fi-icon-btn:hover {
+    background: var(--ign-uni-grid-soft-orange) !important;
+    border-color: var(--ign-uni-grid-orange) !important;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1024px) {
+    :is(.ign-common-universities-grid-scope, .ign-university-programs-grid-scope, .ign-university-content-grid-scope) .fi-ta-table {
+        min-width: 1050px !important;
+    }
+
+    :is(.ign-common-universities-grid-scope, .ign-university-programs-grid-scope, .ign-university-content-grid-scope) .fi-ta-table thead th {
+        padding: 11px 10px !important;
+    }
+
+    :is(.ign-common-universities-grid-scope, .ign-university-programs-grid-scope, .ign-university-content-grid-scope) .fi-ta-table tbody td {
+        padding: 10px !important;
+    }
+}
+
 @media (max-width: 767px) {
-    .fi-ta:has(.ign-university-grid-scope) .fi-ta-table {
-        min-width: 1150px !important;
+    :is(.ign-common-universities-grid-scope, .ign-university-programs-grid-scope, .ign-university-content-grid-scope) .fi-ta {
+        border-radius: 10px !important;
     }
 
-    .fi-ta:has(.ign-university-grid-scope) .fi-ta-table thead th {
-        padding: 13px 11px !important;
+    :is(.ign-common-universities-grid-scope, .ign-university-programs-grid-scope, .ign-university-content-grid-scope) .fi-ta-table {
+        min-width: 1000px !important;
     }
 
-    .fi-ta:has(.ign-university-grid-scope) .fi-ta-table tbody td {
-        padding: 15px 11px !important;
+    :is(.ign-common-universities-grid-scope, .ign-university-programs-grid-scope, .ign-university-content-grid-scope) .fi-ta-table thead th {
+        padding: 10px 9px !important;
+        font-size: 9px !important;
+    }
+
+    :is(.ign-common-universities-grid-scope, .ign-university-programs-grid-scope, .ign-university-content-grid-scope) .fi-ta-table tbody td {
+        padding: 10px 9px !important;
+        font-size: 10px !important;
+    }
+
+    :is(.ign-common-universities-grid-scope, .ign-university-programs-grid-scope, .ign-university-content-grid-scope) .fi-ta-header-toolbar {
+        padding: 11px !important;
+        gap: 8px !important;
+    }
+
+    :is(.ign-common-universities-grid-scope, .ign-university-programs-grid-scope, .ign-university-content-grid-scope) .fi-pagination {
+        padding: 10px !important;
     }
 }
 
-/* Dark mode */
-.dark .fi-ta:has(.ign-university-grid-scope) .fi-ta-table thead th {
-    background: #1e293b !important;
-    color: #e2e8f0 !important;
-    border-color: #334155 !important;
+/* REDUCED MOTION */
+@media (prefers-reduced-motion: reduce) {
+
+    :is(.ign-common-universities-grid-scope, .ign-university-programs-grid-scope, .ign-university-content-grid-scope) *,
+    :is(.ign-common-universities-grid-scope, .ign-university-programs-grid-scope, .ign-university-content-grid-scope) *::before,
+    :is(.ign-common-universities-grid-scope, .ign-university-programs-grid-scope, .ign-university-content-grid-scope) *::after {
+        transition-duration: .01ms !important;
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+    }
 }
 
-.dark .fi-ta:has(.ign-university-grid-scope) .fi-ta-table tbody td {
-    background: #111c2c !important;
-    color: #e2e8f0 !important;
-    border-color: #334155 !important;
-}
-
-.dark .fi-ta:has(.ign-university-grid-scope) .fi-ta-table tbody tr:hover td {
-    background: #263447 !important;
-}

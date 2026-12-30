@@ -1,0 +1,76 @@
+
+/* IGNITION EDUTECH | DASHBOARD | PREMIUM THEME */
+
+.fi-body:has(.ign-dashboard-welcome) {
+    --ign-theme-primary: #0a2540;
+    --ign-theme-accent: #eb933a;
+    --ign-theme-page: #f4f7fb;
+    --ign-theme-card: #ffffff;
+    --ign-theme-border: #e5eaf1;
+    --ign-theme-text: #0a2540;
+    --ign-theme-muted: #64748b;
+}
+
+/* LIGHT DASHBOARD */
+
+.fi-body:has(.ign-dashboard-welcome) .fi-main {
+    background: var(--ign-theme-page);
+}
+
+.fi-body:has(.ign-dashboard-welcome) .fi-header-heading {
+    color: var(--ign-theme-primary);
+    font-weight: 750;
+    letter-spacing: -.5px;
+}
+
+.fi-body:has(.ign-dashboard-welcome) .fi-section,
+.fi-body:has(.ign-dashboard-welcome) .fi-wi-stats-overview,
+.fi-body:has(.ign-dashboard-welcome) .fi-wi-chart,
+.fi-body:has(.ign-dashboard-welcome) .fi-wi-table {
+    border-color: var(--ign-theme-border);
+}
+
+/* TOPBAR */
+
+.fi-topbar {
+    border-bottom: 1px solid #e5eaf1;
+}
+
+/* SIDEBAR */
+
+.fi-sidebar {
+    border-right: 1px solid #e5eaf1;
+}
+
+/* DARK DASHBOARD */
+
+.dark .fi-body:has(.ign-dashboard-welcome) {
+    --ign-theme-page: #0d1928;
+    --ign-theme-card: #17283b;
+    --ign-theme-border: #2c4057;
+    --ign-theme-text: #f1f5f9;
+    --ign-theme-muted: #a5b4c5;
+}
+
+.dark .fi-body:has(.ign-dashboard-welcome) .fi-main {
+    background: var(--ign-theme-page);
+}
+
+.dark .fi-body:has(.ign-dashboard-welcome) .fi-header-heading {
+    color: #f1f5f9;
+}
+
+.dark .fi-topbar,
+.dark .fi-sidebar {
+    border-color: #29394d;
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+    .fi-body:has(.ign-dashboard-welcome) *,
+    .fi-topbar,
+    .fi-sidebar {
+        transition: none !important;
+    }
+}

@@ -16,6 +16,9 @@ class CommonCourseDetailsTable
     {
         return $table
             ->defaultSort('created_at', 'desc')
+            ->extraAttributes([
+                'class' => 'ign-course-details-table-scope',
+            ])
 
             ->columns([
 

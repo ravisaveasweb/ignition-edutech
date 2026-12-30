@@ -1,384 +1,1090 @@
+/* Ignition Edutech - Premium Academics Course Management Tables */
 
-/* ============================================================
-   IGNITION EDUTECH
-   GLOBAL FILAMENT TABLE DESIGN
-   Premium SaaS Admin Dashboard
-   Navy: #0a2540 | Orange: #eb933a
-============================================================ */
-
+/* 1. Theme Variables */
 :root {
-    --ign-ta-navy: #0a2540;
-    --ign-ta-orange: #eb933a;
-    --ign-ta-orange-dark: #d7791f;
-
-    --ign-ta-text: #26384b;
-    --ign-ta-muted: #718096;
-
-    --ign-ta-border: #e4eaf1;
-    --ign-ta-border-strong: #dce4ed;
-
-    --ign-ta-surface: #ffffff;
-    --ign-ta-soft: #f7f9fc;
-    --ign-ta-hover: #fffaf5;
+    --ign-course-ta-navy: #0a2540;
+    --ign-course-ta-orange: #eb933a;
+    --ign-course-ta-orange-dark: #d7791f;
+    --ign-course-ta-text: #26384b;
+    --ign-course-ta-muted: #718096;
+    --ign-course-ta-border: #e4eaf1;
+    --ign-course-ta-border-strong: #cbd5e1;
+    --ign-course-ta-grid: #d7e0ea;
+    --ign-course-ta-surface: #fff;
+    --ign-course-ta-soft: #f7f9fc;
+    --ign-course-ta-hover: #fff7ed;
+    --ign-course-ta-input: #fff;
+    --ign-course-ta-header: #eef3f8;
+    --ign-course-ta-view-bg: #dcfce7;
+    --ign-course-ta-view-text: #15803d;
+    --ign-course-ta-view-border: #86efac;
+    --ign-course-ta-edit-bg: #dbeafe;
+    --ign-course-ta-edit-text: #1d4ed8;
+    --ign-course-ta-edit-border: #93c5fd;
+    --ign-course-ta-delete-bg: #fee2e2;
+    --ign-course-ta-delete-text: #dc2626;
+    --ign-course-ta-delete-border: #fca5a5;
 }
 
-/* ============================================================
-   MAIN TABLE CONTAINER
-============================================================ */
+/* 2. Dark Theme */
+.dark {
+    --ign-course-ta-navy: #f1f5f9;
+    --ign-course-ta-text: #e2e8f0;
+    --ign-course-ta-muted: #94a3b8;
+    --ign-course-ta-border: #334155;
+    --ign-course-ta-border-strong: #475569;
+    --ign-course-ta-grid: #3b4a5f;
+    --ign-course-ta-surface: #111827;
+    --ign-course-ta-soft: #1e293b;
+    --ign-course-ta-hover: #263449;
+    --ign-course-ta-input: #1e293b;
+    --ign-course-ta-header: #1e293b;
+    --ign-course-ta-view-bg: #14532d;
+    --ign-course-ta-view-text: #bbf7d0;
+    --ign-course-ta-view-border: #22c55e;
+    --ign-course-ta-edit-bg: #1e3a8a;
+    --ign-course-ta-edit-text: #bfdbfe;
+    --ign-course-ta-edit-border: #3b82f6;
+    --ign-course-ta-delete-bg: #7f1d1d;
+    --ign-course-ta-delete-text: #fecaca;
+    --ign-course-ta-delete-border: #ef4444;
+}
 
-.fi-ta-ctn {
-    background: var(--ign-ta-surface);
-    border: 1px solid var(--ign-ta-border);
-    border-radius: 15px;
+/* 3. Shared Table Scopes */
+:is(
+    .ign-common-courses-table-scope,
+    .ign-course-details-table-scope,
+    .ign-course-universities-table-scope,
+    .ign-course-contents-table-scope
+) {
+    color: var(--ign-course-ta-text);
+}
+
+:is(
+        .ign-common-courses-table-scope,
+        .ign-course-details-table-scope,
+        .ign-course-universities-table-scope,
+        .ign-course-contents-table-scope
+    )
+    .fi-ta {
+    background: var(--ign-course-ta-surface) !important;
+}
+
+:is(
+        .ign-common-courses-table-scope,
+        .ign-course-details-table-scope,
+        .ign-course-universities-table-scope,
+        .ign-course-contents-table-scope
+    )
+    .fi-ta-ctn {
+    background: var(--ign-course-ta-surface) !important;
+    border: 1px solid var(--ign-course-ta-border-strong) !important;
+    border-radius: 15px !important;
     overflow: hidden;
-    box-shadow: 0 5px 22px rgba(10, 37, 64, 0.045);
+    box-shadow: 0 5px 22px rgba(10, 37, 64, 0.06);
 }
 
-.fi-ta {
-    background: var(--ign-ta-surface);
+.dark
+    :is(
+        .ign-common-courses-table-scope,
+        .ign-course-details-table-scope,
+        .ign-course-universities-table-scope,
+        .ign-course-contents-table-scope
+    )
+    .fi-ta-ctn {
+    box-shadow: 0 5px 24px rgba(0, 0, 0, 0.22);
 }
 
-/* ============================================================
-   TABLE TOOLBAR
-============================================================ */
-
-.fi-ta-header-toolbar,
-.fi-ta-header {
+/* 4. Toolbar */
+:is(
+        .ign-common-courses-table-scope,
+        .ign-course-details-table-scope,
+        .ign-course-universities-table-scope,
+        .ign-course-contents-table-scope
+    )
+    .fi-ta-header-toolbar,
+:is(
+        .ign-common-courses-table-scope,
+        .ign-course-details-table-scope,
+        .ign-course-universities-table-scope,
+        .ign-course-contents-table-scope
+    )
+    .fi-ta-header {
     padding: 18px 22px;
-    background: #ffffff;
-    border-bottom: 1px solid var(--ign-ta-border);
+    background: var(--ign-course-ta-surface) !important;
+    border-bottom: 1px solid var(--ign-course-ta-border-strong) !important;
 }
 
-.fi-ta-header-toolbar {
+:is(
+        .ign-common-courses-table-scope,
+        .ign-course-details-table-scope,
+        .ign-course-universities-table-scope,
+        .ign-course-contents-table-scope
+    )
+    .fi-ta-header-toolbar {
     gap: 12px;
 }
 
-/* ============================================================
-   SEARCH FIELD
-============================================================ */
-
-.fi-ta-search-field input {
+/* 5. Search Input */
+:is(
+        .ign-common-courses-table-scope,
+        .ign-course-details-table-scope,
+        .ign-course-universities-table-scope,
+        .ign-course-contents-table-scope
+    )
+    .fi-ta-search-field
+    input {
     min-height: 43px;
-    /* border: 1px solid var(--ign-ta-border-strong); */
-    border-radius: 10px;
-    background: #ffffff;
-    color: var(--ign-ta-text);
+    /* border: 1px solid var(--ign-course-ta-border-strong) !important; */
+    border-radius: 10px !important;
+    background: var(--ign-course-ta-input) !important;
+    color: var(--ign-course-ta-text) !important;
     font-size: 13px;
-    transition: all 0.25s ease;
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
 }
 
-.fi-ta-search-field input:hover {
-    border-color: #cbd5e1;
+:is(
+        .ign-common-courses-table-scope,
+        .ign-course-details-table-scope,
+        .ign-course-universities-table-scope,
+        .ign-course-contents-table-scope
+    )
+    .fi-ta-search-field
+    input:hover {
+    border-color: var(--ign-course-ta-orange) !important;
 }
 
-.fi-ta-search-field input:focus {
-    /* border-color: var(--ign-ta-orange); */
-    /* box-shadow: 0 0 0 3px rgba(235, 147, 58, 0.12); */
+:is(
+        .ign-common-courses-table-scope,
+        .ign-course-details-table-scope,
+        .ign-course-universities-table-scope,
+        .ign-course-contents-table-scope
+    )
+    .fi-ta-search-field
+    input:focus {
+    /* border-color: var(--ign-course-ta-orange) !important; */
+    /* box-shadow: 0 0 0 3px rgba(235, 147, 58, .14) !important; */
 }
 
-.fi-ta-search-field input::placeholder {
-    color: #9aa7b5;
+:is(
+        .ign-common-courses-table-scope,
+        .ign-course-details-table-scope,
+        .ign-course-universities-table-scope,
+        .ign-course-contents-table-scope
+    )
+    .fi-ta-search-field
+    input::placeholder {
+    color: var(--ign-course-ta-muted) !important;
 }
 
-/* ============================================================
-   FILTER BUTTON
-============================================================ */
-
-.fi-ta-filters-trigger {
+/* 6. Filter Button */
+:is(
+        .ign-common-courses-table-scope,
+        .ign-course-details-table-scope,
+        .ign-course-universities-table-scope,
+        .ign-course-contents-table-scope
+    )
+    .fi-ta-filters-trigger {
     min-height: 43px;
     padding-inline: 15px;
-    border: 1px solid var(--ign-ta-border-strong);
-    border-radius: 10px;
+    border: 1px solid var(--ign-course-ta-border-strong) !important;
+    border-radius: 10px !important;
+    background: var(--ign-course-ta-surface) !important;
+    color: var(--ign-course-ta-text) !important;
     font-size: 12px;
     font-weight: 650;
-    transition: all 0.25s ease;
+    transition: all 0.2s ease;
 }
 
-.fi-ta-filters-trigger:hover {
-    color: var(--ign-ta-orange-dark);
-    background: #fff8f0;
-    border-color: var(--ign-ta-orange);
+:is(
+        .ign-common-courses-table-scope,
+        .ign-course-details-table-scope,
+        .ign-course-universities-table-scope,
+        .ign-course-contents-table-scope
+    )
+    .fi-ta-filters-trigger:hover {
+    color: var(--ign-course-ta-orange-dark) !important;
+    background: rgba(235, 147, 58, 0.1) !important;
+    border-color: var(--ign-course-ta-orange) !important;
 }
 
-/* ============================================================
-   TABLE STRUCTURE
-============================================================ */
+/* 7. Table Grid */
+:is(
+        .ign-common-courses-table-scope,
+        .ign-course-details-table-scope,
+        .ign-course-universities-table-scope,
+        .ign-course-contents-table-scope
+    )
+    .fi-ta-content {
+    background: var(--ign-course-ta-surface) !important;
+    border-top: 1px solid var(--ign-course-ta-grid);
+    border-bottom: 1px solid var(--ign-course-ta-grid);
+}
 
-.fi-ta-table {
+:is(
+        .ign-common-courses-table-scope,
+        .ign-course-details-table-scope,
+        .ign-course-universities-table-scope,
+        .ign-course-contents-table-scope
+    )
+    .fi-ta-table {
     width: 100%;
-    border-collapse: separate;
-    border-spacing: 0;
-    background: #ffffff;
+    border-collapse: separate !important;
+    border-spacing: 0 !important;
+    background: var(--ign-course-ta-surface) !important;
+    border: 1px solid var(--ign-course-ta-grid) !important;
 }
 
-/* ============================================================
-   TABLE HEADER
-============================================================ */
-
-.fi-ta-table thead {
-    background: var(--ign-ta-soft);
+/* 8. Table Header */
+:is(
+        .ign-common-courses-table-scope,
+        .ign-course-details-table-scope,
+        .ign-course-universities-table-scope,
+        .ign-course-contents-table-scope
+    )
+    .fi-ta-table
+    thead,
+:is(
+        .ign-common-courses-table-scope,
+        .ign-course-details-table-scope,
+        .ign-course-universities-table-scope,
+        .ign-course-contents-table-scope
+    )
+    .fi-ta-table
+    thead
+    th {
+    background: var(--ign-course-ta-header) !important;
 }
 
-.fi-ta-table thead th {
-    padding: 15px 18px;
-    background: #f7f9fc;
-    border-right: 1px solid var(--ign-ta-border);
-    border-bottom: 2px solid var(--ign-ta-border-strong);
+:is(
+        .ign-common-courses-table-scope,
+        .ign-course-details-table-scope,
+        .ign-course-universities-table-scope,
+        .ign-course-contents-table-scope
+    )
+    .fi-ta-table
+    thead
+    th {
+    padding: 15px 18px !important;
+    border-right: 1px solid var(--ign-course-ta-grid) !important;
+    border-bottom: 2px solid var(--ign-course-ta-orange) !important;
     white-space: nowrap;
     vertical-align: middle;
 }
 
-.fi-ta-table thead th:last-child {
-    border-right: none;
+:is(
+        .ign-common-courses-table-scope,
+        .ign-course-details-table-scope,
+        .ign-course-universities-table-scope,
+        .ign-course-contents-table-scope
+    )
+    .fi-ta-table
+    thead
+    th:last-child {
+    border-right: none !important;
 }
 
-.fi-ta-header-cell-label {
-    color: #526477;
+:is(
+        .ign-common-courses-table-scope,
+        .ign-course-details-table-scope,
+        .ign-course-universities-table-scope,
+        .ign-course-contents-table-scope
+    )
+    .fi-ta-header-cell-label {
+    color: var(--ign-course-ta-navy) !important;
     font-size: 10.5px;
     font-weight: 750;
     letter-spacing: 0.075em;
     text-transform: uppercase;
 }
 
-/* Sorting buttons */
-
-.fi-ta-header-cell button {
+/* 9. Sorting */
+:is(
+        .ign-common-courses-table-scope,
+        .ign-course-details-table-scope,
+        .ign-course-universities-table-scope,
+        .ign-course-contents-table-scope
+    )
+    .fi-ta-header-cell
+    button {
+    color: var(--ign-course-ta-text);
     transition: color 0.2s ease;
 }
 
-.fi-ta-header-cell button:hover {
-    color: var(--ign-ta-orange-dark);
+:is(
+        .ign-common-courses-table-scope,
+        .ign-course-details-table-scope,
+        .ign-course-universities-table-scope,
+        .ign-course-contents-table-scope
+    )
+    .fi-ta-header-cell
+    button:hover {
+    color: var(--ign-course-ta-orange-dark) !important;
 }
 
-/* ============================================================
-   TABLE BODY AND ROWS
-============================================================ */
-
-.fi-ta-table tbody {
-    background: #ffffff;
+/* 10. Rows and Alternating Background */
+:is(
+        .ign-common-courses-table-scope,
+        .ign-course-details-table-scope,
+        .ign-course-universities-table-scope,
+        .ign-course-contents-table-scope
+    )
+    .fi-ta-table
+    tbody {
+    background: var(--ign-course-ta-surface) !important;
 }
 
-.fi-ta-table tbody tr {
-    background: #ffffff;
-    transition: background 0.2s ease;
+:is(
+        .ign-common-courses-table-scope,
+        .ign-course-details-table-scope,
+        .ign-course-universities-table-scope,
+        .ign-course-contents-table-scope
+    )
+    .fi-ta-table
+    tbody
+    tr {
+    background: var(--ign-course-ta-surface) !important;
+    transition: background-color 0.2s ease;
 }
 
-.fi-ta-table tbody tr:hover {
-    background: var(--ign-ta-hover);
+:is(
+        .ign-common-courses-table-scope,
+        .ign-course-details-table-scope,
+        .ign-course-universities-table-scope,
+        .ign-course-contents-table-scope
+    )
+    .fi-ta-table
+    tbody
+    tr:nth-child(even)
+    td {
+    background: var(--ign-course-ta-soft) !important;
 }
 
-/* ============================================================
-   TABLE CELLS
-============================================================ */
+:is(
+        .ign-common-courses-table-scope,
+        .ign-course-details-table-scope,
+        .ign-course-universities-table-scope,
+        .ign-course-contents-table-scope
+    )
+    .fi-ta-table
+    tbody
+    tr:hover
+    td {
+    background: var(--ign-course-ta-hover) !important;
+}
 
-.fi-ta-table tbody td {
-    padding: 15px 18px;
-    color: var(--ign-ta-text);
+/* 11. Cell Grid Separators */
+:is(
+        .ign-common-courses-table-scope,
+        .ign-course-details-table-scope,
+        .ign-course-universities-table-scope,
+        .ign-course-contents-table-scope
+    )
+    .fi-ta-table
+    tbody
+    td {
+    padding: 15px 18px !important;
+    background: var(--ign-course-ta-surface);
+    color: var(--ign-course-ta-text) !important;
     font-size: 13px;
     vertical-align: middle;
-
-    /* Horizontal and vertical separators */
-    border-right: 1px solid var(--ign-ta-border);
-    border-bottom: 1px solid var(--ign-ta-border);
+    border-right: 1px solid var(--ign-course-ta-grid) !important;
+    border-bottom: 1px solid var(--ign-course-ta-grid) !important;
 }
 
-/* Remove last column vertical line */
-
-.fi-ta-table tbody td:last-child {
-    border-right: none;
+:is(
+        .ign-common-courses-table-scope,
+        .ign-course-details-table-scope,
+        .ign-course-universities-table-scope,
+        .ign-course-contents-table-scope
+    )
+    .fi-ta-table
+    tbody
+    td:last-child {
+    border-right: none !important;
 }
 
-/* Last row bottom line */
-
-.fi-ta-table tbody tr:last-child td {
-    border-bottom: none;
+:is(
+        .ign-common-courses-table-scope,
+        .ign-course-details-table-scope,
+        .ign-course-universities-table-scope,
+        .ign-course-contents-table-scope
+    )
+    .fi-ta-table
+    tbody
+    tr:last-child
+    td {
+    border-bottom: none !important;
 }
 
-/* Hover separator */
-
-.fi-ta-table tbody tr:hover td {
-    border-bottom-color: #f0d6b9;
-}
-
-/* ============================================================
-   TABLE TEXT
-============================================================ */
-
-.fi-ta-cell .fi-ta-text-item {
-    color: var(--ign-ta-text);
+/* 12. Cell Text and Links */
+:is(
+        .ign-common-courses-table-scope,
+        .ign-course-details-table-scope,
+        .ign-course-universities-table-scope,
+        .ign-course-contents-table-scope
+    )
+    .fi-ta-cell
+    .fi-ta-text-item {
+    color: var(--ign-course-ta-text) !important;
     font-weight: 550;
     line-height: 1.5;
 }
 
-.fi-ta-cell .text-gray-500,
-.fi-ta-cell .text-gray-400 {
-    color: var(--ign-ta-muted);
+:is(
+        .ign-common-courses-table-scope,
+        .ign-course-details-table-scope,
+        .ign-course-universities-table-scope,
+        .ign-course-contents-table-scope
+    )
+    .fi-ta-cell
+    .text-gray-500,
+:is(
+        .ign-common-courses-table-scope,
+        .ign-course-details-table-scope,
+        .ign-course-universities-table-scope,
+        .ign-course-contents-table-scope
+    )
+    .fi-ta-cell
+    .text-gray-400 {
+    color: var(--ign-course-ta-muted) !important;
 }
 
-/* Text links */
-
-.fi-ta-cell .fi-link {
-    color: var(--ign-ta-navy);
+:is(
+        .ign-common-courses-table-scope,
+        .ign-course-details-table-scope,
+        .ign-course-universities-table-scope,
+        .ign-course-contents-table-scope
+    )
+    .fi-ta-cell
+    .fi-link {
+    color: var(--ign-course-ta-navy) !important;
     font-weight: 650;
     transition: color 0.2s ease;
 }
 
-.fi-ta-cell .fi-link:hover {
-    color: var(--ign-ta-orange-dark);
+:is(
+        .ign-common-courses-table-scope,
+        .ign-course-details-table-scope,
+        .ign-course-universities-table-scope,
+        .ign-course-contents-table-scope
+    )
+    .fi-ta-cell
+    .fi-link:hover {
+    color: var(--ign-course-ta-orange-dark) !important;
 }
 
-/* ============================================================
-   TABLE IMAGES
-============================================================ */
-
-.fi-ta-cell img {
-    border: 1px solid var(--ign-ta-border);
-    border-radius: 10px;
-    object-fit: cover;
-    background: var(--ign-ta-soft);
-    transition: transform 0.25s ease, box-shadow 0.25s ease;
+/* 13. Images and Logos */
+:is(
+        .ign-common-courses-table-scope,
+        .ign-course-details-table-scope,
+        .ign-course-universities-table-scope,
+        .ign-course-contents-table-scope
+    )
+    .fi-ta-cell
+    img {
+    width: 52px !important;
+    height: 52px !important;
+    min-width: 52px;
+    padding: 5px !important;
+    object-fit: contain !important;
+    object-position: center !important;
+    background: #fff !important;
+    border: 1px solid #e2e8f0 !important;
+    border-radius: 11px !important;
+    box-shadow: 0 2px 7px rgba(10, 37, 64, 0.08);
+    transition: box-shadow 0.25s ease;
 }
 
-.fi-ta-row:hover .fi-ta-cell img {
-    transform: scale(1.04);
-    box-shadow: 0 4px 12px rgba(10, 37, 64, 0.10);
+.dark
+    :is(
+        .ign-common-courses-table-scope,
+        .ign-course-details-table-scope,
+        .ign-course-universities-table-scope,
+        .ign-course-contents-table-scope
+    )
+    .fi-ta-cell
+    img {
+    background: #fff !important;
+    border-color: #475569 !important;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
 }
 
-/* ============================================================
-   STATUS BADGES
-============================================================ */
+:is(
+        .ign-common-courses-table-scope,
+        .ign-course-details-table-scope,
+        .ign-course-universities-table-scope,
+        .ign-course-contents-table-scope
+    )
+    .fi-ta-row:hover
+    .fi-ta-cell
+    img {
+    box-shadow: 0 4px 12px rgba(10, 37, 64, 0.12);
+    transform: none !important;
+}
 
-.fi-ta-cell .fi-badge {
+/* 14. Badges */
+:is(
+        .ign-common-courses-table-scope,
+        .ign-course-details-table-scope,
+        .ign-course-universities-table-scope,
+        .ign-course-contents-table-scope
+    )
+    .fi-ta-cell
+    .fi-badge {
     padding: 5px 9px;
-    border-radius: 7px;
+    border-radius: 7px !important;
     font-size: 10.5px;
     font-weight: 700;
     letter-spacing: 0.015em;
 }
 
-/* ============================================================
-   ACTION BUTTONS
-============================================================ */
-
-.fi-ta-actions {
-    display: flex;
-    gap: 7px;
-    align-items: center;
-}
-
-.fi-ta-actions .fi-icon-btn {
-    width: 34px;
-    height: 34px;
-    border: 1px solid var(--ign-ta-border);
-    border-radius: 9px;
-    background: #ffffff;
-    transition: all 0.22s ease;
-}
-
-.fi-ta-actions .fi-icon-btn:hover {
-    transform: translateY(-2px);
-    border-color: #f3d2ad;
-    background: #fff8f0;
-    color: var(--ign-ta-orange-dark);
-    box-shadow: 0 3px 9px rgba(215, 121, 31, 0.09);
-}
-
-/* ============================================================
-   PAGINATION
-============================================================ */
-
-.fi-ta-pagination {
+/* 15. Pagination */
+:is(
+        .ign-common-courses-table-scope,
+        .ign-course-details-table-scope,
+        .ign-course-universities-table-scope,
+        .ign-course-contents-table-scope
+    )
+    .fi-ta-pagination {
     padding: 16px 22px;
-    background: #ffffff;
-    border-top: 1px solid var(--ign-ta-border-strong);
+    background: var(--ign-course-ta-surface) !important;
+    color: var(--ign-course-ta-text) !important;
+    border-top: 1px solid var(--ign-course-ta-border-strong) !important;
 }
 
-.fi-pagination-items button {
+:is(
+        .ign-common-courses-table-scope,
+        .ign-course-details-table-scope,
+        .ign-course-universities-table-scope,
+        .ign-course-contents-table-scope
+    )
+    .fi-pagination-items
+    button {
     min-width: 34px;
     min-height: 34px;
+    border: 1px solid var(--ign-course-ta-border) !important;
     border-radius: 8px;
+    background: var(--ign-course-ta-surface);
+    color: var(--ign-course-ta-text);
     font-size: 12px;
     transition: all 0.2s ease;
 }
 
-.fi-pagination-items button:hover {
-    color: var(--ign-ta-orange-dark);
-    background: #fff5e9;
+:is(
+        .ign-common-courses-table-scope,
+        .ign-course-details-table-scope,
+        .ign-course-universities-table-scope,
+        .ign-course-contents-table-scope
+    )
+    .fi-pagination-items
+    button:hover {
+    color: var(--ign-course-ta-orange-dark) !important;
+    background: rgba(235, 147, 58, 0.1) !important;
+    border-color: var(--ign-course-ta-orange) !important;
 }
 
-/* ============================================================
-   EMPTY STATE
-============================================================ */
-
-.fi-ta-empty-state {
+/* 16. Empty State */
+:is(
+        .ign-common-courses-table-scope,
+        .ign-course-details-table-scope,
+        .ign-course-universities-table-scope,
+        .ign-course-contents-table-scope
+    )
+    .fi-ta-empty-state {
     padding: 48px 20px;
 }
 
-.fi-ta-empty-state .fi-ta-empty-state-heading {
-    color: var(--ign-ta-navy);
+:is(
+        .ign-common-courses-table-scope,
+        .ign-course-details-table-scope,
+        .ign-course-universities-table-scope,
+        .ign-course-contents-table-scope
+    )
+    .fi-ta-empty-state
+    .fi-ta-empty-state-heading {
+    color: var(--ign-course-ta-navy) !important;
     font-size: 15px;
     font-weight: 700;
 }
 
-.fi-ta-empty-state .fi-ta-empty-state-description {
-    color: var(--ign-ta-muted);
+:is(
+        .ign-common-courses-table-scope,
+        .ign-course-details-table-scope,
+        .ign-course-universities-table-scope,
+        .ign-course-contents-table-scope
+    )
+    .fi-ta-empty-state
+    .fi-ta-empty-state-description {
+    color: var(--ign-course-ta-muted) !important;
     font-size: 12px;
 }
 
-/* ============================================================
-   TABLE CHECKBOXES
-============================================================ */
-
-.fi-ta-cell input[type="checkbox"],
-.fi-ta-header-cell input[type="checkbox"] {
-    accent-color: var(--ign-ta-orange);
+/* 17. Checkboxes */
+:is(
+        .ign-common-courses-table-scope,
+        .ign-course-details-table-scope,
+        .ign-course-universities-table-scope,
+        .ign-course-contents-table-scope
+    )
+    .fi-ta-cell
+    input[type="checkbox"],
+:is(
+        .ign-common-courses-table-scope,
+        .ign-course-details-table-scope,
+        .ign-course-universities-table-scope,
+        .ign-course-contents-table-scope
+    )
+    .fi-ta-header-cell
+    input[type="checkbox"] {
+    accent-color: var(--ign-course-ta-orange) !important;
 }
 
-/* ============================================================
-   RESPONSIVE DESIGN
-============================================================ */
+/* 18. Action Layout */
+:is(
+        .ign-common-courses-table-scope,
+        .ign-course-details-table-scope,
+        .ign-course-universities-table-scope,
+        .ign-course-contents-table-scope
+    )
+    .fi-ta-actions {
+    display: flex !important;
+    align-items: center !important;
+    gap: 7px !important;
+    flex-wrap: nowrap;
+}
 
+:is(
+        .ign-common-courses-table-scope,
+        .ign-course-details-table-scope,
+        .ign-course-universities-table-scope,
+        .ign-course-contents-table-scope
+    )
+    .fi-ta-actions
+    > *,
+:is(
+        .ign-common-courses-table-scope,
+        .ign-course-details-table-scope,
+        .ign-course-universities-table-scope,
+        .ign-course-contents-table-scope
+    )
+    .fi-ta-actions
+    > *
+    button,
+:is(
+        .ign-common-courses-table-scope,
+        .ign-course-details-table-scope,
+        .ign-course-universities-table-scope,
+        .ign-course-contents-table-scope
+    )
+    .fi-ta-actions
+    > *
+    a,
+:is(
+        .ign-common-courses-table-scope,
+        .ign-course-details-table-scope,
+        .ign-course-universities-table-scope,
+        .ign-course-contents-table-scope
+    )
+    .fi-ta-actions
+    .fi-ac-btn-action,
+:is(
+        .ign-common-courses-table-scope,
+        .ign-course-details-table-scope,
+        .ign-course-universities-table-scope,
+        .ign-course-contents-table-scope
+    )
+    .fi-ta-actions
+    .fi-btn,
+:is(
+        .ign-common-courses-table-scope,
+        .ign-course-details-table-scope,
+        .ign-course-universities-table-scope,
+        .ign-course-contents-table-scope
+    )
+    .fi-ta-actions
+    .fi-icon-btn {
+    border-radius: 8px !important;
+    font-weight: 650 !important;
+    transition:
+        background-color 0.2s ease,
+        border-color 0.2s ease,
+        color 0.2s ease,
+        transform 0.2s ease,
+        box-shadow 0.2s ease !important;
+}
+
+/* 19. View Action */
+:is(
+        .ign-common-courses-table-scope,
+        .ign-course-details-table-scope,
+        .ign-course-universities-table-scope,
+        .ign-course-contents-table-scope
+    )
+    .fi-ta-actions
+    > *:first-child,
+:is(
+        .ign-common-courses-table-scope,
+        .ign-course-details-table-scope,
+        .ign-course-universities-table-scope,
+        .ign-course-contents-table-scope
+    )
+    .fi-ta-actions
+    > *:first-child
+    button,
+:is(
+        .ign-common-courses-table-scope,
+        .ign-course-details-table-scope,
+        .ign-course-universities-table-scope,
+        .ign-course-contents-table-scope
+    )
+    .fi-ta-actions
+    > *:first-child
+    a {
+    background: var(--ign-course-ta-view-bg) !important;
+    color: var(--ign-course-ta-view-text) !important;
+    border: 1px solid var(--ign-course-ta-view-border) !important;
+}
+
+/* 20. Edit Action */
+:is(
+        .ign-common-courses-table-scope,
+        .ign-course-details-table-scope,
+        .ign-course-universities-table-scope,
+        .ign-course-contents-table-scope
+    )
+    .fi-ta-actions
+    > *:nth-child(2),
+:is(
+        .ign-common-courses-table-scope,
+        .ign-course-details-table-scope,
+        .ign-course-universities-table-scope,
+        .ign-course-contents-table-scope
+    )
+    .fi-ta-actions
+    > *:nth-child(2)
+    button,
+:is(
+        .ign-common-courses-table-scope,
+        .ign-course-details-table-scope,
+        .ign-course-universities-table-scope,
+        .ign-course-contents-table-scope
+    )
+    .fi-ta-actions
+    > *:nth-child(2)
+    a {
+    background: var(--ign-course-ta-edit-bg) !important;
+    color: var(--ign-course-ta-edit-text) !important;
+    border: 1px solid var(--ign-course-ta-edit-border) !important;
+}
+
+/* 21. Delete Action */
+:is(
+        .ign-common-courses-table-scope,
+        .ign-course-details-table-scope,
+        .ign-course-universities-table-scope,
+        .ign-course-contents-table-scope
+    )
+    .fi-ta-actions
+    > *:nth-child(3),
+:is(
+        .ign-common-courses-table-scope,
+        .ign-course-details-table-scope,
+        .ign-course-universities-table-scope,
+        .ign-course-contents-table-scope
+    )
+    .fi-ta-actions
+    > *:nth-child(3)
+    button,
+:is(
+        .ign-common-courses-table-scope,
+        .ign-course-details-table-scope,
+        .ign-course-universities-table-scope,
+        .ign-course-contents-table-scope
+    )
+    .fi-ta-actions
+    > *:nth-child(3)
+    a {
+    background: var(--ign-course-ta-delete-bg) !important;
+    color: var(--ign-course-ta-delete-text) !important;
+    border: 1px solid var(--ign-course-ta-delete-border) !important;
+}
+
+/* 22. Action Hover Effects */
+:is(
+        .ign-common-courses-table-scope,
+        .ign-course-details-table-scope,
+        .ign-course-universities-table-scope,
+        .ign-course-contents-table-scope
+    )
+    .fi-ta-actions
+    > *:first-child:hover,
+:is(
+        .ign-common-courses-table-scope,
+        .ign-course-details-table-scope,
+        .ign-course-universities-table-scope,
+        .ign-course-contents-table-scope
+    )
+    .fi-ta-actions
+    > *:first-child
+    button:hover,
+:is(
+        .ign-common-courses-table-scope,
+        .ign-course-details-table-scope,
+        .ign-course-universities-table-scope,
+        .ign-course-contents-table-scope
+    )
+    .fi-ta-actions
+    > *:first-child
+    a:hover {
+    background: #16a34a !important;
+    border-color: #16a34a !important;
+    color: #fff !important;
+    transform: translateY(-2px);
+    box-shadow: 0 3px 9px rgba(22, 163, 74, 0.18);
+}
+
+:is(
+        .ign-common-courses-table-scope,
+        .ign-course-details-table-scope,
+        .ign-course-universities-table-scope,
+        .ign-course-contents-table-scope
+    )
+    .fi-ta-actions
+    > *:nth-child(2):hover,
+:is(
+        .ign-common-courses-table-scope,
+        .ign-course-details-table-scope,
+        .ign-course-universities-table-scope,
+        .ign-course-contents-table-scope
+    )
+    .fi-ta-actions
+    > *:nth-child(2)
+    button:hover,
+:is(
+        .ign-common-courses-table-scope,
+        .ign-course-details-table-scope,
+        .ign-course-universities-table-scope,
+        .ign-course-contents-table-scope
+    )
+    .fi-ta-actions
+    > *:nth-child(2)
+    a:hover {
+    background: #2563eb !important;
+    border-color: #2563eb !important;
+    color: #fff !important;
+    transform: translateY(-2px);
+    box-shadow: 0 3px 9px rgba(37, 99, 235, 0.18);
+}
+
+:is(
+        .ign-common-courses-table-scope,
+        .ign-course-details-table-scope,
+        .ign-course-universities-table-scope,
+        .ign-course-contents-table-scope
+    )
+    .fi-ta-actions
+    > *:nth-child(3):hover,
+:is(
+        .ign-common-courses-table-scope,
+        .ign-course-details-table-scope,
+        .ign-course-universities-table-scope,
+        .ign-course-contents-table-scope
+    )
+    .fi-ta-actions
+    > *:nth-child(3)
+    button:hover,
+:is(
+        .ign-common-courses-table-scope,
+        .ign-course-details-table-scope,
+        .ign-course-universities-table-scope,
+        .ign-course-contents-table-scope
+    )
+    .fi-ta-actions
+    > *:nth-child(3)
+    a:hover {
+    background: #dc2626 !important;
+    border-color: #dc2626 !important;
+    color: #fff !important;
+    transform: translateY(-2px);
+    box-shadow: 0 3px 9px rgba(220, 38, 38, 0.18);
+}
+
+:is(
+        .ign-common-courses-table-scope,
+        .ign-course-details-table-scope,
+        .ign-course-universities-table-scope,
+        .ign-course-contents-table-scope
+    )
+    .fi-ta-actions
+    svg {
+    color: currentColor !important;
+}
+
+:is(
+        .ign-common-courses-table-scope,
+        .ign-course-details-table-scope,
+        .ign-course-universities-table-scope,
+        .ign-course-contents-table-scope
+    )
+    .fi-ta-actions
+    > *:hover
+    svg {
+    color: #fff !important;
+}
+
+/* 23. Responsive Tablet */
 @media (max-width: 1024px) {
-
-    .fi-ta-header-toolbar,
-    .fi-ta-header {
+    :is(
+            .ign-common-courses-table-scope,
+            .ign-course-details-table-scope,
+            .ign-course-universities-table-scope,
+            .ign-course-contents-table-scope
+        )
+        .fi-ta-header-toolbar,
+    :is(
+            .ign-common-courses-table-scope,
+            .ign-course-details-table-scope,
+            .ign-course-universities-table-scope,
+            .ign-course-contents-table-scope
+        )
+        .fi-ta-header {
         padding: 15px;
     }
 
-    .fi-ta-table tbody td {
-        padding: 13px 14px;
-    }
-
-    .fi-ta-table thead th {
-        padding: 13px 14px;
+    :is(
+            .ign-common-courses-table-scope,
+            .ign-course-details-table-scope,
+            .ign-course-universities-table-scope,
+            .ign-course-contents-table-scope
+        )
+        .fi-ta-table
+        tbody
+        td,
+    :is(
+            .ign-common-courses-table-scope,
+            .ign-course-details-table-scope,
+            .ign-course-universities-table-scope,
+            .ign-course-contents-table-scope
+        )
+        .fi-ta-table
+        thead
+        th {
+        padding: 13px 14px !important;
     }
 }
 
+/* 24. Responsive Mobile */
 @media (max-width: 768px) {
-
-    .fi-ta-ctn {
-        border-radius: 12px;
+    :is(
+            .ign-common-courses-table-scope,
+            .ign-course-details-table-scope,
+            .ign-course-universities-table-scope,
+            .ign-course-contents-table-scope
+        )
+        .fi-ta-ctn {
+        border-radius: 12px !important;
     }
 
-    .fi-ta-header-toolbar,
-    .fi-ta-header {
+    :is(
+            .ign-common-courses-table-scope,
+            .ign-course-details-table-scope,
+            .ign-course-universities-table-scope,
+            .ign-course-contents-table-scope
+        )
+        .fi-ta-header-toolbar,
+    :is(
+            .ign-common-courses-table-scope,
+            .ign-course-details-table-scope,
+            .ign-course-universities-table-scope,
+            .ign-course-contents-table-scope
+        )
+        .fi-ta-header {
         padding: 12px;
     }
 
-    .fi-ta-table tbody td {
-        padding: 11px 12px;
+    :is(
+            .ign-common-courses-table-scope,
+            .ign-course-details-table-scope,
+            .ign-course-universities-table-scope,
+            .ign-course-contents-table-scope
+        )
+        .fi-ta-content {
+        overflow-x: auto !important;
+    }
+
+    :is(
+            .ign-common-courses-table-scope,
+            .ign-course-details-table-scope,
+            .ign-course-universities-table-scope,
+            .ign-course-contents-table-scope
+        )
+        .fi-ta-table {
+        min-width: 900px;
+    }
+
+    :is(
+            .ign-common-courses-table-scope,
+            .ign-course-details-table-scope,
+            .ign-course-universities-table-scope,
+            .ign-course-contents-table-scope
+        )
+        .fi-ta-table
+        tbody
+        td {
+        padding: 11px 12px !important;
         font-size: 12px;
     }
 
-    .fi-ta-table thead th {
-        padding: 11px 12px;
+    :is(
+            .ign-common-courses-table-scope,
+            .ign-course-details-table-scope,
+            .ign-course-universities-table-scope,
+            .ign-course-contents-table-scope
+        )
+        .fi-ta-table
+        thead
+        th {
+        padding: 11px 12px !important;
     }
 
-    .fi-ta-pagination {
+    :is(
+            .ign-common-courses-table-scope,
+            .ign-course-details-table-scope,
+            .ign-course-universities-table-scope,
+            .ign-course-contents-table-scope
+        )
+        .fi-ta-pagination {
         padding: 12px;
     }
+}
 
-    .fi-ta-actions {
-        gap: 5px;
+/* 25. Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+    :is(
+            .ign-common-courses-table-scope,
+            .ign-course-details-table-scope,
+            .ign-course-universities-table-scope,
+            .ign-course-contents-table-scope
+        )
+        *,
+    :is(
+            .ign-common-courses-table-scope,
+            .ign-course-details-table-scope,
+            .ign-course-universities-table-scope,
+            .ign-course-contents-table-scope
+        )
+        *::before,
+    :is(
+            .ign-common-courses-table-scope,
+            .ign-course-details-table-scope,
+            .ign-course-universities-table-scope,
+            .ign-course-contents-table-scope
+        )
+        *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
     }
 }

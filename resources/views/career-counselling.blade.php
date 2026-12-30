@@ -43,7 +43,7 @@
                     <div class="hero-cta">
                         <a href="#" class="btn-psy ign-enquiry-popup-trigger"
                             data-source="Career Counselling - Hero Banner">Take the Assessment</a>
-                        <a href="#psy-pillars" class="btn-outline-psy">Explore the 5 pillars</a>
+                        <a href="#counsellingProcess" class="btn-outline-psy">Counselling Process</a>
                     </div>
                     <div class="stat-strip">
                         <div><strong>5</strong><span>Assessment pillars</span></div>
@@ -423,7 +423,7 @@
                     every step feeds the next.</p>
             </header>
 
-            <div class="ai-journey-grid">
+            <div class="ai-journey-grid" id="counsellingProcess">
 
                 <article class="ai-step-card">
                     <div class="ai-step-header">

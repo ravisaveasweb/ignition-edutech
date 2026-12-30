@@ -22,6 +22,8 @@ class SuccessStoryReviewResource extends Resource
 
     protected static ?string $recordTitleAttribute = 'student_name';
 
+    protected static string|\UnitEnum|null $navigationGroup = 'Success Stories & Reviews';
+
     protected static ?string $navigationLabel = 'Success Reviews ';
 
     protected static ?int $navigationSort = 2;

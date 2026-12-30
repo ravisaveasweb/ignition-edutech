@@ -329,7 +329,7 @@ textarea {
     color: var(--tp-common-black);
     padding-left: 24px;
     padding-right: 24px;
-    /* border: 1px solid #e4e2dc; */
+    border: 1px solid #e4e2dc;
 }
 
 input[type="text"]::-webkit-input-placeholder,

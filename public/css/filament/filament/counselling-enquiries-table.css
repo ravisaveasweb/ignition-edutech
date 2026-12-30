@@ -1,265 +1,735 @@
 
-/* Counselling Enquiries - Premium CRM UI */
+
+
+/* ============================================================
+   1. THEME VARIABLES
+============================================================ */
 
 :root {
-    --ign-counselling-navy: #0a2540;
-    --ign-counselling-orange: #eb933a;
-    --ign-counselling-dark-orange: #d7791f;
-    --ign-counselling-border: #e2e8f0;
-    --ign-counselling-muted: #718096;
-    --ign-counselling-bg: #ffffff;
-    --ign-counselling-soft-bg: #f5f8fc;
+    --ign-enq-navy: #0a2540;
+    --ign-enq-orange: #eb933a;
+    --ign-enq-dark-orange: #d7791f;
+
+    --ign-enq-border: #e2e8f0;
+    --ign-enq-muted: #718096;
+
+    --ign-enq-bg: #ffffff;
+    --ign-enq-soft-bg: #f5f8fc;
+
+    --ign-enq-heading-bg: #f0f4f9;
+    --ign-enq-heading-border: #d9e2ed;
+
+    --ign-enq-cell-text: #26384a;
+    --ign-enq-cell-border: #e8edf3;
+
+    --ign-enq-row-hover: #fff9f1;
+
+    --ign-enq-shadow:
+        0 5px 24px rgba(10, 37, 64, 0.07);
+
+    --ign-enq-shadow-hover:
+        0 8px 28px rgba(10, 37, 64, 0.10);
 }
 
-/* Main Table Wrapper */
-.fi-ta:has(.ign-counselling-table-scope) {
+
+:is(
+    .fi-ta:has(.ign-counselling-table-scope),
+    .fi-ta:has(.ign-study-india-table-scope),
+    .fi-ta:has(.ign-study-abroad-table-scope)
+) {
+    --ign-enq-current-bg: var(--ign-enq-bg);
+
     overflow: hidden;
-    border: 1px solid var(--ign-counselling-border) !important;
+    border: 1px solid var(--ign-enq-border) !important;
     border-radius: 16px !important;
-    background: var(--ign-counselling-bg);
-    box-shadow: 0 5px 24px rgba(10, 37, 64, 0.07);
-    transition: box-shadow 0.25s ease;
+
+    background: var(--ign-enq-current-bg);
+
+    box-shadow: var(--ign-enq-shadow);
+
+    transition:
+        box-shadow 0.25s ease,
+        border-color 0.25s ease;
 }
 
-.fi-ta:has(.ign-counselling-table-scope):hover {
-    box-shadow: 0 8px 28px rgba(10, 37, 64, 0.10);
+:is(
+    .fi-ta:has(.ign-counselling-table-scope),
+    .fi-ta:has(.ign-study-india-table-scope),
+    .fi-ta:has(.ign-study-abroad-table-scope)
+):hover {
+    box-shadow: var(--ign-enq-shadow-hover);
 }
 
-/* Toolbar */
-.fi-ta:has(.ign-counselling-table-scope) .fi-ta-header {
+
+/* ============================================================
+   3. TABLE TOOLBAR
+============================================================ */
+
+:is(
+    .fi-ta:has(.ign-counselling-table-scope),
+    .fi-ta:has(.ign-study-india-table-scope),
+    .fi-ta:has(.ign-study-abroad-table-scope)
+) .fi-ta-header {
     padding: 17px 20px !important;
+
     background: #ffffff;
-    border-bottom: 1px solid var(--ign-counselling-border);
+
+    border-bottom: 1px solid var(--ign-enq-border);
 }
 
-/* Search Input */
-.fi-ta:has(.ign-counselling-table-scope) .fi-input-wrp {
+
+/* ============================================================
+   4. SEARCH INPUT
+============================================================ */
+
+:is(
+    .fi-ta:has(.ign-counselling-table-scope),
+    .fi-ta:has(.ign-study-india-table-scope),
+    .fi-ta:has(.ign-study-abroad-table-scope)
+) .fi-input-wrp {
     border: 1px solid #dce4ee !important;
+
     border-radius: 9px !important;
+
     background: #ffffff;
+
     box-shadow: none !important;
-    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
 }
 
-.fi-ta:has(.ign-counselling-table-scope) .fi-input-wrp:focus-within {
-    border-color: var(--ign-counselling-orange) !important;
-    box-shadow: 0 0 0 3px rgba(235, 147, 58, 0.13) !important;
+:is(
+    .fi-ta:has(.ign-counselling-table-scope),
+    .fi-ta:has(.ign-study-india-table-scope),
+    .fi-ta:has(.ign-study-abroad-table-scope)
+) .fi-input-wrp:focus-within {
+    border-color: var(--ign-enq-orange) !important;
+
+    box-shadow:
+        0 0 0 3px rgba(235, 147, 58, 0.13) !important;
 }
 
-/* Table Scrolling */
-.fi-ta:has(.ign-counselling-table-scope) .fi-ta-content {
+
+/* ============================================================
+   5. TABLE CONTENT SCROLLING
+============================================================ */
+
+:is(
+    .fi-ta:has(.ign-counselling-table-scope),
+    .fi-ta:has(.ign-study-india-table-scope),
+    .fi-ta:has(.ign-study-abroad-table-scope)
+) .fi-ta-content {
     overflow-x: auto !important;
+
     background: #ffffff;
 }
 
-/* Table Structure */
-.fi-ta:has(.ign-counselling-table-scope) .fi-ta-table {
+
+/* ============================================================
+   6. TABLE STRUCTURE
+============================================================ */
+
+:is(
+    .fi-ta:has(.ign-counselling-table-scope),
+    .fi-ta:has(.ign-study-india-table-scope),
+    .fi-ta:has(.ign-study-abroad-table-scope)
+) .fi-ta-table {
     width: 100%;
+
     min-width: 1050px;
+
     border-collapse: separate !important;
+
     border-spacing: 0 !important;
 }
 
-/* Table Heading */
-.fi-ta:has(.ign-counselling-table-scope) .fi-ta-table thead th {
+
+/* ============================================================
+   7. TABLE HEADINGS
+============================================================ */
+
+:is(
+    .fi-ta:has(.ign-counselling-table-scope),
+    .fi-ta:has(.ign-study-india-table-scope),
+    .fi-ta:has(.ign-study-abroad-table-scope)
+) .fi-ta-table thead th {
     padding: 16px 14px !important;
-    background: #f0f4f9 !important;
-    color: var(--ign-counselling-navy) !important;
+
+    background: var(--ign-enq-heading-bg) !important;
+
+    color: var(--ign-enq-navy) !important;
+
     font-size: 11px !important;
+
     font-weight: 750 !important;
+
     letter-spacing: 0.35px;
+
     text-transform: uppercase;
+
     white-space: nowrap;
-    border-bottom: 1px solid #d9e2ed !important;
-    border-right: 1px solid #e5ebf2 !important;
+
+    border-bottom:
+        1px solid var(--ign-enq-heading-border) !important;
+
+    border-right:
+        1px solid #e5ebf2 !important;
 }
 
+
 /* Heading Hover */
-.fi-ta:has(.ign-counselling-table-scope) .fi-ta-table thead th:hover {
+
+:is(
+    .fi-ta:has(.ign-counselling-table-scope),
+    .fi-ta:has(.ign-study-india-table-scope),
+    .fi-ta:has(.ign-study-abroad-table-scope)
+) .fi-ta-table thead th:hover {
     background: #eaf0f7 !important;
 }
 
-/* Table Cells */
-.fi-ta:has(.ign-counselling-table-scope) .fi-ta-table tbody td {
+
+/* ============================================================
+   8. TABLE BODY CELLS
+============================================================ */
+
+:is(
+    .fi-ta:has(.ign-counselling-table-scope),
+    .fi-ta:has(.ign-study-india-table-scope),
+    .fi-ta:has(.ign-study-abroad-table-scope)
+) .fi-ta-table tbody td {
     padding: 17px 14px !important;
-    color: #26384a;
+
+    color: var(--ign-enq-cell-text);
+
     font-size: 12px;
+
     vertical-align: middle;
+
     background: #ffffff;
-    border-bottom: 1px solid #e8edf3 !important;
-    border-right: 1px solid #edf1f5 !important;
+
+    border-bottom:
+        1px solid var(--ign-enq-cell-border) !important;
+
+    border-right:
+        1px solid #edf1f5 !important;
+
     transition: background-color 0.2s ease;
 }
 
-/* Remove Last Column Border */
-.fi-ta:has(.ign-counselling-table-scope) .fi-ta-table th:last-child,
-.fi-ta:has(.ign-counselling-table-scope) .fi-ta-table td:last-child {
+
+/* ============================================================
+   9. TABLE BORDERS
+============================================================ */
+
+/* Remove last column border */
+
+:is(
+    .fi-ta:has(.ign-counselling-table-scope),
+    .fi-ta:has(.ign-study-india-table-scope),
+    .fi-ta:has(.ign-study-abroad-table-scope)
+) .fi-ta-table th:last-child,
+
+:is(
+    .fi-ta:has(.ign-counselling-table-scope),
+    .fi-ta:has(.ign-study-india-table-scope),
+    .fi-ta:has(.ign-study-abroad-table-scope)
+) .fi-ta-table td:last-child {
     border-right: none !important;
 }
 
-/* Last Row */
-.fi-ta:has(.ign-counselling-table-scope) .fi-ta-table tbody tr:last-child td {
+
+/* Remove last row border */
+
+:is(
+    .fi-ta:has(.ign-counselling-table-scope),
+    .fi-ta:has(.ign-study-india-table-scope),
+    .fi-ta:has(.ign-study-abroad-table-scope)
+) .fi-ta-table tbody tr:last-child td {
     border-bottom: none !important;
 }
 
-/* Row Hover */
-.fi-ta:has(.ign-counselling-table-scope) .fi-ta-table tbody tr:hover td {
-    background: #fff9f1 !important;
+
+/* ============================================================
+   10. ROW HOVER
+============================================================ */
+
+:is(
+    .fi-ta:has(.ign-counselling-table-scope),
+    .fi-ta:has(.ign-study-india-table-scope),
+    .fi-ta:has(.ign-study-abroad-table-scope)
+) .fi-ta-table tbody tr:hover td {
+    background: var(--ign-enq-row-hover) !important;
 }
 
-/* Student Name */
-.fi-ta:has(.ign-counselling-table-scope) .fi-ta-text-item {
-    color: var(--ign-counselling-navy);
+
+/* ============================================================
+   11. STUDENT NAME / PRIMARY TEXT
+============================================================ */
+
+:is(
+    .fi-ta:has(.ign-counselling-table-scope),
+    .fi-ta:has(.ign-study-india-table-scope),
+    .fi-ta:has(.ign-study-abroad-table-scope)
+) .fi-ta-text-item {
+    color: var(--ign-enq-navy);
+
     font-size: 12px;
+
     font-weight: 700;
 }
 
+
 /* Secondary Student Details */
-.fi-ta:has(.ign-counselling-table-scope) .fi-ta-text-item-description {
+
+:is(
+    .fi-ta:has(.ign-counselling-table-scope),
+    .fi-ta:has(.ign-study-india-table-scope),
+    .fi-ta:has(.ign-study-abroad-table-scope)
+) .fi-ta-text-item-description {
     margin-top: 4px;
-    color: var(--ign-counselling-muted);
+
+    color: var(--ign-enq-muted);
+
     font-size: 11px;
+
     font-weight: 400;
 }
 
-/* ID Cell */
-.fi-ta:has(.ign-counselling-table-scope) td:has(.ign-counselling-table-scope) {
-    color: var(--ign-counselling-navy);
-    font-weight: 750;
-}
 
-/* Table Links */
-.fi-ta:has(.ign-counselling-table-scope) .fi-ta-table a {
+/* ============================================================
+   12. TABLE LINKS
+============================================================ */
+
+:is(
+    .fi-ta:has(.ign-counselling-table-scope),
+    .fi-ta:has(.ign-study-india-table-scope),
+    .fi-ta:has(.ign-study-abroad-table-scope)
+) .fi-ta-table a {
     text-decoration: none;
+
     transition: color 0.2s ease;
 }
 
-.fi-ta:has(.ign-counselling-table-scope) .fi-ta-table a:hover {
-    color: var(--ign-counselling-dark-orange) !important;
+:is(
+    .fi-ta:has(.ign-counselling-table-scope),
+    .fi-ta:has(.ign-study-india-table-scope),
+    .fi-ta:has(.ign-study-abroad-table-scope)
+) .fi-ta-table a:hover {
+    color: var(--ign-enq-dark-orange) !important;
 }
 
-/* Category Badges */
-.fi-ta:has(.ign-counselling-table-scope) .fi-badge {
+
+/* ============================================================
+   13. CATEGORY AND STATUS BADGES
+============================================================ */
+
+:is(
+    .fi-ta:has(.ign-counselling-table-scope),
+    .fi-ta:has(.ign-study-india-table-scope),
+    .fi-ta:has(.ign-study-abroad-table-scope)
+) .fi-badge {
     padding: 5px 9px !important;
+
     border-radius: 7px !important;
+
     font-size: 10px !important;
+
     font-weight: 700 !important;
+
     border: 1px solid rgba(10, 37, 64, 0.08);
+
     transition: transform 0.2s ease;
 }
 
-.fi-ta:has(.ign-counselling-table-scope) .fi-badge:hover {
+:is(
+    .fi-ta:has(.ign-counselling-table-scope),
+    .fi-ta:has(.ign-study-india-table-scope),
+    .fi-ta:has(.ign-study-abroad-table-scope)
+) .fi-badge:hover {
     transform: translateY(-1px);
 }
 
-/* Table Icons */
-.fi-ta:has(.ign-counselling-table-scope) .fi-ta-text-item svg {
+
+/* ============================================================
+   14. TABLE ICONS
+============================================================ */
+
+:is(
+    .fi-ta:has(.ign-counselling-table-scope),
+    .fi-ta:has(.ign-study-india-table-scope),
+    .fi-ta:has(.ign-study-abroad-table-scope)
+) .fi-ta-text-item svg {
     flex-shrink: 0;
 }
 
-/* Row Action Buttons */
-.fi-ta:has(.ign-counselling-table-scope) .fi-icon-btn {
+
+/* ============================================================
+   15. ROW ACTION BUTTONS
+============================================================ */
+
+:is(
+    .fi-ta:has(.ign-counselling-table-scope),
+    .fi-ta:has(.ign-study-india-table-scope),
+    .fi-ta:has(.ign-study-abroad-table-scope)
+) .fi-icon-btn {
     border-radius: 8px !important;
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
 }
 
-.fi-ta:has(.ign-counselling-table-scope) .fi-icon-btn:hover {
+:is(
+    .fi-ta:has(.ign-counselling-table-scope),
+    .fi-ta:has(.ign-study-india-table-scope),
+    .fi-ta:has(.ign-study-abroad-table-scope)
+) .fi-icon-btn:hover {
     transform: translateY(-2px);
-    box-shadow: 0 3px 9px rgba(10, 37, 64, 0.12);
+
+    box-shadow:
+        0 3px 9px rgba(10, 37, 64, 0.12);
 }
 
-/* Pagination */
-.fi-ta:has(.ign-counselling-table-scope) .fi-ta-pagination {
+
+/* ============================================================
+   16. PAGINATION
+============================================================ */
+
+:is(
+    .fi-ta:has(.ign-counselling-table-scope),
+    .fi-ta:has(.ign-study-india-table-scope),
+    .fi-ta:has(.ign-study-abroad-table-scope)
+) .fi-ta-pagination {
     padding: 15px 20px !important;
+
     background: #f9fbfd;
-    border-top: 1px solid var(--ign-counselling-border);
+
+    border-top:
+        1px solid var(--ign-enq-border);
 }
 
-/* Empty State */
-.fi-ta:has(.ign-counselling-table-scope) .fi-ta-empty-state {
+
+/* ============================================================
+   17. EMPTY STATE
+============================================================ */
+
+:is(
+    .fi-ta:has(.ign-counselling-table-scope),
+    .fi-ta:has(.ign-study-india-table-scope),
+    .fi-ta:has(.ign-study-abroad-table-scope)
+) .fi-ta-empty-state {
     padding: 45px 20px;
 }
 
-/* Filter Dropdown */
-.fi-ta:has(.ign-counselling-table-scope) .fi-dropdown-panel {
-    border: 1px solid var(--ign-counselling-border);
+
+/* ============================================================
+   18. FILTER DROPDOWN
+============================================================ */
+
+:is(
+    .fi-ta:has(.ign-counselling-table-scope),
+    .fi-ta:has(.ign-study-india-table-scope),
+    .fi-ta:has(.ign-study-abroad-table-scope)
+) .fi-dropdown-panel {
+    border: 1px solid var(--ign-enq-border);
+
     border-radius: 12px;
-    box-shadow: 0 10px 30px rgba(10, 37, 64, 0.12);
+
+    box-shadow:
+        0 10px 30px rgba(10, 37, 64, 0.12);
 }
 
-/* Responsive Layout */
-@media (max-width: 767px) {
-    .fi-ta:has(.ign-counselling-table-scope) {
-        border-radius: 11px !important;
-    }
 
-    .fi-ta:has(.ign-counselling-table-scope) .fi-ta-header {
-        padding: 12px !important;
-    }
+/* ============================================================
+   19. DARK MODE - MAIN TABLE
+============================================================ */
 
-    .fi-ta:has(.ign-counselling-table-scope) .fi-ta-table {
-        min-width: 1000px;
-    }
-
-    .fi-ta:has(.ign-counselling-table-scope) .fi-ta-table thead th {
-        padding: 13px 11px !important;
-        font-size: 10px !important;
-    }
-
-    .fi-ta:has(.ign-counselling-table-scope) .fi-ta-table tbody td {
-        padding: 14px 11px !important;
-    }
-
-    .fi-ta:has(.ign-counselling-table-scope) .fi-ta-pagination {
-        padding: 12px !important;
-    }
-}
-
-/* Dark Mode */
-.dark .fi-ta:has(.ign-counselling-table-scope) {
+.dark :is(
+    .fi-ta:has(.ign-counselling-table-scope),
+    .fi-ta:has(.ign-study-india-table-scope),
+    .fi-ta:has(.ign-study-abroad-table-scope)
+) {
     background: #111c2c;
+
     border-color: #334155 !important;
+
+    box-shadow:
+        0 5px 24px rgba(0, 0, 0, 0.20);
 }
 
-.dark .fi-ta:has(.ign-counselling-table-scope) .fi-ta-header,
-.dark .fi-ta:has(.ign-counselling-table-scope) .fi-ta-content {
+
+/* Dark Toolbar and Content */
+
+.dark :is(
+    .fi-ta:has(.ign-counselling-table-scope),
+    .fi-ta:has(.ign-study-india-table-scope),
+    .fi-ta:has(.ign-study-abroad-table-scope)
+) .fi-ta-header,
+
+.dark :is(
+    .fi-ta:has(.ign-counselling-table-scope),
+    .fi-ta:has(.ign-study-india-table-scope),
+    .fi-ta:has(.ign-study-abroad-table-scope)
+) .fi-ta-content {
     background: #111c2c;
 }
 
-.dark .fi-ta:has(.ign-counselling-table-scope) .fi-ta-table thead th {
+
+/* ============================================================
+   20. DARK MODE - TABLE HEADINGS
+============================================================ */
+
+.dark :is(
+    .fi-ta:has(.ign-counselling-table-scope),
+    .fi-ta:has(.ign-study-india-table-scope),
+    .fi-ta:has(.ign-study-abroad-table-scope)
+) .fi-ta-table thead th {
     color: #e2e8f0 !important;
+
     background: #1e293b !important;
+
     border-color: #334155 !important;
 }
 
-.dark .fi-ta:has(.ign-counselling-table-scope) .fi-ta-table tbody td {
+
+/* Dark Heading Hover */
+
+.dark :is(
+    .fi-ta:has(.ign-counselling-table-scope),
+    .fi-ta:has(.ign-study-india-table-scope),
+    .fi-ta:has(.ign-study-abroad-table-scope)
+) .fi-ta-table thead th:hover {
+    background: #26364a !important;
+}
+
+
+/* ============================================================
+   21. DARK MODE - TABLE CELLS
+============================================================ */
+
+.dark :is(
+    .fi-ta:has(.ign-counselling-table-scope),
+    .fi-ta:has(.ign-study-india-table-scope),
+    .fi-ta:has(.ign-study-abroad-table-scope)
+) .fi-ta-table tbody td {
     color: #e2e8f0;
+
     background: #111c2c;
+
     border-color: #334155 !important;
 }
 
-.dark .fi-ta:has(.ign-counselling-table-scope) .fi-ta-table tbody tr:hover td {
+
+/* Dark Row Hover */
+
+.dark :is(
+    .fi-ta:has(.ign-counselling-table-scope),
+    .fi-ta:has(.ign-study-india-table-scope),
+    .fi-ta:has(.ign-study-abroad-table-scope)
+) .fi-ta-table tbody tr:hover td {
     background: #263447 !important;
 }
 
-.dark .fi-ta:has(.ign-counselling-table-scope) .fi-ta-text-item {
+
+/* ============================================================
+   22. DARK MODE - TEXT
+============================================================ */
+
+.dark :is(
+    .fi-ta:has(.ign-counselling-table-scope),
+    .fi-ta:has(.ign-study-india-table-scope),
+    .fi-ta:has(.ign-study-abroad-table-scope)
+) .fi-ta-text-item {
     color: #f1f5f9;
 }
 
-.dark .fi-ta:has(.ign-counselling-table-scope) .fi-ta-pagination {
+.dark :is(
+    .fi-ta:has(.ign-counselling-table-scope),
+    .fi-ta:has(.ign-study-india-table-scope),
+    .fi-ta:has(.ign-study-abroad-table-scope)
+) .fi-ta-text-item-description {
+    color: #94a3b8;
+}
+
+
+/* ============================================================
+   23. DARK MODE - LINKS
+============================================================ */
+
+.dark :is(
+    .fi-ta:has(.ign-counselling-table-scope),
+    .fi-ta:has(.ign-study-india-table-scope),
+    .fi-ta:has(.ign-study-abroad-table-scope)
+) .fi-ta-table a {
+    color: #e2e8f0;
+}
+
+.dark :is(
+    .fi-ta:has(.ign-counselling-table-scope),
+    .fi-ta:has(.ign-study-india-table-scope),
+    .fi-ta:has(.ign-study-abroad-table-scope)
+) .fi-ta-table a:hover {
+    color: var(--ign-enq-orange) !important;
+}
+
+
+/* ============================================================
+   24. DARK MODE - SEARCH INPUT
+============================================================ */
+
+.dark :is(
+    .fi-ta:has(.ign-counselling-table-scope),
+    .fi-ta:has(.ign-study-india-table-scope),
+    .fi-ta:has(.ign-study-abroad-table-scope)
+) .fi-input-wrp {
+    background: #1e293b;
+
+    border-color: #475569 !important;
+
+    color: #e2e8f0;
+}
+
+
+/* ============================================================
+   25. DARK MODE - PAGINATION
+============================================================ */
+
+.dark :is(
+    .fi-ta:has(.ign-counselling-table-scope),
+    .fi-ta:has(.ign-study-india-table-scope),
+    .fi-ta:has(.ign-study-abroad-table-scope)
+) .fi-ta-pagination {
     background: #172437;
+
     border-color: #334155;
 }
 
-/* Reduced Motion */
-@media (prefers-reduced-motion: reduce) {
+
+/* ============================================================
+   26. DARK MODE - FILTER DROPDOWN
+============================================================ */
+
+.dark :is(
     .fi-ta:has(.ign-counselling-table-scope),
-    .fi-ta:has(.ign-counselling-table-scope) *,
-    .fi-ta:has(.ign-counselling-table-scope) *::before,
-    .fi-ta:has(.ign-counselling-table-scope) *::after {
+    .fi-ta:has(.ign-study-india-table-scope),
+    .fi-ta:has(.ign-study-abroad-table-scope)
+) .fi-dropdown-panel {
+    background: #1e293b;
+
+    border-color: #475569;
+}
+
+
+/* ============================================================
+   27. RESPONSIVE - TABLET AND MOBILE
+============================================================ */
+
+@media (max-width: 767px) {
+
+    :is(
+        .fi-ta:has(.ign-counselling-table-scope),
+        .fi-ta:has(.ign-study-india-table-scope),
+        .fi-ta:has(.ign-study-abroad-table-scope)
+    ) {
+        border-radius: 11px !important;
+    }
+
+
+    /* Toolbar */
+
+    :is(
+        .fi-ta:has(.ign-counselling-table-scope),
+        .fi-ta:has(.ign-study-india-table-scope),
+        .fi-ta:has(.ign-study-abroad-table-scope)
+    ) .fi-ta-header {
+        padding: 12px !important;
+    }
+
+
+    /* Table Width */
+
+    :is(
+        .fi-ta:has(.ign-counselling-table-scope),
+        .fi-ta:has(.ign-study-india-table-scope),
+        .fi-ta:has(.ign-study-abroad-table-scope)
+    ) .fi-ta-table {
+        min-width: 1000px;
+    }
+
+
+    /* Table Headings */
+
+    :is(
+        .fi-ta:has(.ign-counselling-table-scope),
+        .fi-ta:has(.ign-study-india-table-scope),
+        .fi-ta:has(.ign-study-abroad-table-scope)
+    ) .fi-ta-table thead th {
+        padding: 13px 11px !important;
+
+        font-size: 10px !important;
+    }
+
+
+    /* Table Cells */
+
+    :is(
+        .fi-ta:has(.ign-counselling-table-scope),
+        .fi-ta:has(.ign-study-india-table-scope),
+        .fi-ta:has(.ign-study-abroad-table-scope)
+    ) .fi-ta-table tbody td {
+        padding: 14px 11px !important;
+    }
+
+
+    /* Pagination */
+
+    :is(
+        .fi-ta:has(.ign-counselling-table-scope),
+        .fi-ta:has(.ign-study-india-table-scope),
+        .fi-ta:has(.ign-study-abroad-table-scope)
+    ) .fi-ta-pagination {
+        padding: 12px !important;
+    }
+}
+
+
+/* ============================================================
+   28. REDUCED MOTION ACCESSIBILITY
+============================================================ */
+
+@media (prefers-reduced-motion: reduce) {
+
+    :is(
+        .fi-ta:has(.ign-counselling-table-scope),
+        .fi-ta:has(.ign-study-india-table-scope),
+        .fi-ta:has(.ign-study-abroad-table-scope)
+    ),
+
+    :is(
+        .fi-ta:has(.ign-counselling-table-scope),
+        .fi-ta:has(.ign-study-india-table-scope),
+        .fi-ta:has(.ign-study-abroad-table-scope)
+    ) *,
+
+    :is(
+        .fi-ta:has(.ign-counselling-table-scope),
+        .fi-ta:has(.ign-study-india-table-scope),
+        .fi-ta:has(.ign-study-abroad-table-scope)
+    ) *::before,
+
+    :is(
+        .fi-ta:has(.ign-counselling-table-scope),
+        .fi-ta:has(.ign-study-india-table-scope),
+        .fi-ta:has(.ign-study-abroad-table-scope)
+    ) *::after {
         animation: none !important;
+
         transition: none !important;
     }
 }
 
-
+/* ============================================================
+   END - ENQUIRY TABLE STYLES
+============================================================ */
